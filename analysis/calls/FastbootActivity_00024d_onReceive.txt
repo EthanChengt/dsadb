@@ -1,0 +1,87 @@
+ab6e4    NewStringUTF               <android.content.Intent.getAction()Ljava.lang.String;> 
+ab744    CallBooleanMethodA         <java.lang.String.equals(Ljava.lang.Object;)Z> 
+ab780    MonitorEnter               <java.lang.String.equals(Ljava.lang.Object;)Z> 
+ab7c4    NewStringUTF               <java.lang.String.equals(Ljava.lang.Object;)Z> 
+ab820    CallObjectMethodA          <android.content.Intent.getParcelableExtra(Ljava.lang.String;)Landroid.os.Parcelable;> 
+ab87c    NewStringUTF               <android.content.Intent.getParcelableExtra(Ljava.lang.String;)Landroid.os.Parcelable;> 
+ab8dc    CallBooleanMethodA         <java.lang.String.equals(Ljava.lang.Object;)Z> 
+ab918    MonitorEnter               <java.lang.String.equals(Ljava.lang.Object;)Z> 
+ab95c    NewStringUTF               <java.lang.String.equals(Ljava.lang.Object;)Z> 
+ab990    NewStringUTF               <java.lang.String.equals(Ljava.lang.Object;)Z> 
+ab9ec    CallStaticIntMethodA       <android.util.Log.d(Ljava.lang.String;Ljava.lang.String;)I> 
+aba34    NewStringUTF               <android.util.Log.d(Ljava.lang.String;Ljava.lang.String;)I> 
+aba90    CallObjectMethodA          <android.content.Intent.getParcelableExtra(Ljava.lang.String;)Landroid.os.Parcelable;> 
+abb18    MonitorExit                <android.content.Intent.getParcelableExtra(Ljava.lang.String;)Landroid.os.Parcelable;> 
+abb9c    NewStringUTF               <android.content.Intent.getParcelableExtra(Ljava.lang.String;)Landroid.os.Parcelable;> 
+abbfc    CallBooleanMethodA         <java.lang.String.equals(Ljava.lang.Object;)Z> 
+abc48    MonitorEnter               <java.lang.String.equals(Ljava.lang.Object;)Z> 
+abc90    NewStringUTF               <java.lang.String.equals(Ljava.lang.Object;)Z> 
+abcec    CallObjectMethodA          <android.content.Intent.getParcelableExtra(Ljava.lang.String;)Landroid.os.Parcelable;> 
+abd74    MonitorExit                <android.content.Intent.getParcelableExtra(Ljava.lang.String;)Landroid.os.Parcelable;> 
+abe7c    GetObjectField             <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class a>
+abeec    GetStaticIntField          <com.didjdk.adbhelper.FastbootActivity.e0I> <class e0>
+abfd0    CallBooleanMethodA         <com.didjdk.adbhelper.FastbootActivity.B(Landroid.hardware.usb.UsbDevice;)Z> <class android.hardware.usb.UsbDevice>
+ac044    GetObjectField             <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class a>
+ac0c8    GetBooleanField            <com.didjdk.adbhelper.FastbootActivity.sZ> <class s>
+ac104    NewStringUTF               <com.didjdk.adbhelper.FastbootActivity.sZ> <class s>
+ac160    CallStaticVoidMethodA      <b.s.m.H(Landroid.content.Context;Ljava.lang.CharSequence;)V> <class s>
+ac1c8    GetObjectField             <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class a>
+ac24c    GetObjectField             <com.didjdk.adbhelper.FastbootActivity.c0android.os.Handler> <class c0>
+ac2dc    CallBooleanMethodA         <android.os.Handler.sendEmptyMessage(I)Z> <class c0>
+ac46c    NewStringUTF               <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class a>
+ac50c    CallObjectMethodA          <android.hardware.usb.UsbDevice.getDeviceName()Ljava.lang.String;> <class a>
+ac594    GetObjectField             <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class a>
+ac634    CallBooleanMethodA         <com.didjdk.adbhelper.FastbootActivity.e0I> <class e0>
+ac6a8    NewStringUTF               <com.didjdk.adbhelper.FastbootActivity.e0I> <class e0>
+ac6dc    NewStringUTF               <com.didjdk.adbhelper.FastbootActivity.e0I> <class e0>
+ac738    GetStaticIntField          <android.util.Log.d(Ljava.lang.String;Ljava.lang.String;)I> <class e0>
+ac7bc    CallStaticIntMethodA       <com.didjdk.adbhelper.FastbootActivity.B(Landroid.hardware.usb.UsbDevice;)Z> <class e0>
+ac83c    CallBooleanMethodA         <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class a>
+ac8c0    GetObjectField             <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class a>
+ac9b8    GetObjectField             <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class a>
+aca50    GetObjectField             <com.didjdk.adbhelper.FastbootActivity.c0android.os.Handler> <class c0>
+acae4    GetObjectField             <com.didjdk.adbhelper.FastbootActivity.uZ> <class u>
+acb78    GetObjectField             <android.hardware.usb.UsbDevice.getDeviceName()Ljava.lang.String;> <class u>
+acbe0    NewStringUTF               <android.hardware.usb.UsbDevice.getDeviceName()Ljava.lang.String;> <class u>
+acc3c    CallStaticVoidMethodA      <b.s.m.H(Landroid.content.Context;Ljava.lang.CharSequence;)V> <class u>
+acc6c    MonitorExit                <b.s.m.H(Landroid.content.Context;Ljava.lang.CharSequence;)V> <class u>
+accb0    GetObjectField             <b.s.m.H(Landroid.content.Context;Ljava.lang.CharSequence;)V> <class u>
+acd44    GetBooleanField            <android.os.Handler.sendEmptyMessage(I)Z> <class u>
+acdcc    CallObjectMethodA          <com.didjdk.adbhelper.FastbootActivity.Rc.c.a.r3> <class R>
+ace94    NewStringUTF               <java.lang.String.equals(Ljava.lang.Object;)Z> <class R>
+acefc    CallBooleanMethodA         <android.content.Intent.getBooleanExtra(Ljava.lang.String;Z)Z> <class R>
+acf74    GetObjectField             <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class a>
+acff8    AllocObject                <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class java.lang.StringBuilder>
+ad06c    CallVoidMethodA            <java.lang.StringBuilder.<init>()V> <class java.lang.StringBuilder>
+ad09c    NewStringUTF               <java.lang.StringBuilder.<init>()V> <class java.lang.StringBuilder>
+ad0f8    CallObjectMethodA          <java.lang.StringBuilder.append(Ljava.lang.String;)Ljava.lang.StringBuilder;> <class java.lang.StringBuilder>
+ad17c    GetObjectField             <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class a>
+ad204    GetObjectField             <com.didjdk.adbhelper.FastbootActivity.rjava.lang.String> <class r>
+ad28c    CallObjectMethodA          <java.lang.StringBuilder.append(Ljava.lang.String;)Ljava.lang.StringBuilder;> <class r>
+ad314    CallObjectMethodA          <java.lang.StringBuilder.toString()Ljava.lang.String;> <class r>
+ad3c4    CallBooleanMethodA         <c.c.a.r3.c(Ljava.lang.String;)V> <class r>
+ad440    GetObjectField             <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class a>
+ad4e8    CallStaticBooleanMethodA   <com.didjdk.adbhelper.FastbootActivity.x?> <class a>
+ad550    GetObjectField             <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class a>
+ad5c0    MonitorExit                <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class a>
+ad608    GetObjectField             <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class a>
+ad6c8    CallBooleanMethodA         <com.didjdk.adbhelper.FastbootActivity.y(Landroid.hardware.usb.UsbDevice;)V> <class a>
+ad7d0    CallVoidMethodA            <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class a>
+ad804    MonitorExit                <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class a>
+ad840    GetObjectField             <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class a>
+ad8d8    GetObjectField             <com.didjdk.adbhelper.FastbootActivity.c0android.os.Handler> <class c0>
+ad9ac    GetObjectField             <com.didjdk.adbhelper.FastbootActivity.Yc.c.a.v3> <class Y>
+ada34    CallVoidMethodA            <c.c.a.v3.c()V> <class Y>
+ada9c    GetObjectField             <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class a>
+adb28    SetObjectField             <com.didjdk.adbhelper.FastbootActivity.Yc.c.a.v3> <class Y>
+adb5c    GetObjectField             <com.didjdk.adbhelper.FastbootActivity.Yc.c.a.v3> <class Y>
+adbec    AllocObject                <android.os.Handler.sendEmptyMessage(I)Z> <class Y>
+adc28    NewStringUTF               <android.os.Handler.sendEmptyMessage(I)Z> <class Y>
+adcb4    CallBooleanMethodA         <android.content.Intent.<init>(Ljava.lang.String;)V> <class Y>
+add34    CallVoidMethodA            <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class a>
+addb4    GetObjectField             <android.app.PendingIntent.getBroadcast(Landroid.content.Context;ILandroid.content.Intent;I)Landroid.app.PendingIntent;> <class a>
+ade60    CallStaticObjectMethodA    <com.didjdk.adbhelper.FastbootActivity.y(Landroid.hardware.usb.UsbDevice;)V> <class a>
+adef4    GetObjectField             <com.didjdk.adbhelper.FastbootActivity$d.acom.didjdk.adbhelper.FastbootActivity> <class a>
+adf90    CallVoidMethodA            <com.didjdk.adbhelper.FastbootActivity.Wandroid.hardware.usb.UsbManager> <class W>
+adfc8    GetObjectField             <com.didjdk.adbhelper.FastbootActivity.Wandroid.hardware.usb.UsbManager> <class W>
+ae138    MonitorExit                <android.hardware.usb.UsbManager.requestPermission(Landroid.hardware.usb.UsbDevice;Landroid.app.PendingIntent;)V> <class W>

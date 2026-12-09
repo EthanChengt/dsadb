@@ -1,0 +1,317 @@
+# Java_com_didjdk_adbhelper_FastbootActivity_E___3BI  (423 insns)
+
+L_bf03c:
+  bf090    JNI NewLocalRef        
+
+L_bf098:
+  bf0a8    JNI NewLocalRef        
+
+L_bf0b0:
+  bf0b8    str "java/lang/String" 
+  bf0c4    _Z17d2c_resolve_class ['java/lang/String'] 
+
+L_bf0c8:
+  bf0c8    if (w0  #0) goto L_bf0fc 
+
+L_bf0cc:
+  bf0d8    JNI AllocObject        
+
+L_bf0e0:
+  bf0ec    JNI ExceptionCheck     
+
+L_bf0f4:
+  bf0f8    if (w8) goto L_bf128   
+
+L_bf0fc:
+  bf10c    if (#0xbf6d4 ne) goto L_bf6d4 
+
+L_bf128:
+  bf128    if (x23) goto L_bf6b8  
+
+L_bf12c:
+  bf130    if (x2) goto L_bf168   
+
+L_bf134:
+  bf140    str "java/lang/String" 
+  bf144    str "<init>"           
+  bf148    str "([BII)V"          
+  bf15c    _Z18d2c_resolve_method ['java/lang/String', '<init>', '([BII)V'] 
+
+L_bf160:
+  bf160    if (w0  #0) goto L_bf0fc 
+
+L_bf168:
+  bf184    JNI CallVoidMethodA    
+
+L_bf18c:
+  bf194    JNI ExceptionCheck     
+
+L_bf19c:
+  bf1a0    if (w8) goto L_bf0fc   
+
+L_bf1a4:
+  bf1a8    if (x2) goto L_bf1e0   
+
+L_bf1ac:
+  bf1b8    str "java/nio/ByteBuffer" 
+  bf1bc    str "allocate"         
+  bf1c0    str "(I)Ljava/nio/ByteBuffer;" 
+  bf1cc    const 1                
+  bf1d4    _Z18d2c_resolve_method ['java/nio/ByteBuffer', 'allocate', '(I)Ljava/nio/ByteBuffer;'] 
+
+L_bf1d8:
+  bf1d8    if (w0  #0) goto L_bf0fc 
+
+L_bf1e0:
+  bf1e0    const 0x1d290000       
+  bf1e4    const 31024            
+  bf208    JNI CallStaticObjectMethodA 
+
+L_bf210:
+  bf21c    JNI ExceptionCheck     
+
+L_bf224:
+  bf228    if (w8) goto L_bf0fc   
+
+L_bf22c:
+  bf238    JNI DeleteLocalRef     
+
+L_bf240:
+  bf244    if (x2) goto L_bf27c   
+
+L_bf248:
+  bf254    str "java/nio/ByteOrder" 
+  bf258    str "BIG_ENDIAN"       
+  bf25c    str "Ljava/nio/ByteOrder;" 
+  bf268    const 1                
+  bf270    _Z17d2c_resolve_field ['java/nio/ByteOrder', 'BIG_ENDIAN', 'Ljava/nio/ByteOrder;'] 
+
+L_bf274:
+  bf274    if (w0  #0) goto L_bf0fc 
+
+L_bf27c:
+  bf288    JNI GetStaticObjectField 
+
+L_bf290:
+  bf29c    JNI ExceptionCheck     
+
+L_bf2a4:
+  bf2a8    if (w8) goto L_bf0fc   
+
+L_bf2ac:
+  bf2ac    if (x24) goto L_bf6b8  
+
+L_bf2b0:
+  bf2b4    if (x2) goto L_bf2ec   
+
+L_bf2b8:
+  bf2c4    str "java/nio/ByteBuffer" 
+  bf2c8    str "order"            
+  bf2cc    str "(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;" 
+  bf2e0    _Z18d2c_resolve_method ['java/nio/ByteBuffer', 'order', '(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;'] 
+
+L_bf2e4:
+  bf2e4    if (w0  #0) goto L_bf0fc 
+
+L_bf2ec:
+  bf300    JNI CallObjectMethodA  
+
+L_bf308:
+  bf314    JNI ExceptionCheck     
+
+L_bf31c:
+  bf320    if (w8) goto L_bf0fc   
+
+L_bf324:
+  bf330    JNI DeleteLocalRef     
+
+L_bf338:
+  bf338    if (x23) goto L_bf6b8  
+
+L_bf33c:
+  bf340    if (x2) goto L_bf378   
+
+L_bf344:
+  bf350    str "java/nio/ByteBuffer" 
+  bf354    str "putLong"          
+  bf358    str "(J)Ljava/nio/ByteBuffer;" 
+  bf36c    _Z18d2c_resolve_method ['java/nio/ByteBuffer', 'putLong', '(J)Ljava/nio/ByteBuffer;'] 
+
+L_bf370:
+  bf370    if (w0  #0) goto L_bf0fc 
+
+L_bf378:
+  bf390    JNI CallObjectMethodA  
+
+L_bf398:
+  bf3a4    JNI ExceptionCheck     
+
+L_bf3ac:
+  bf3b0    if (w8) goto L_bf0fc   
+
+L_bf3b4:
+  bf3b4    if (x24) goto L_bf3cc  
+
+L_bf3b8:
+  bf3c4    JNI DeleteLocalRef     
+
+L_bf3cc:
+  bf3d0    if (x2) goto L_bf408   
+
+L_bf3d4:
+  bf3e0    str "java/nio/ByteBuffer" 
+  bf3e4    str "put"              
+  bf3e8    str "([BII)Ljava/nio/ByteBuffer;" 
+  bf3fc    _Z18d2c_resolve_method ['java/nio/ByteBuffer', 'put', '([BII)Ljava/nio/ByteBuffer;'] 
+
+L_bf400:
+  bf400    if (w0  #0) goto L_bf0fc 
+
+L_bf408:
+  bf424    JNI CallObjectMethodA  
+
+L_bf42c:
+  bf438    JNI ExceptionCheck     
+
+L_bf440:
+  bf444    if (w8) goto L_bf0fc   
+
+L_bf448:
+  bf448    if (x22) goto L_bf460  
+
+L_bf44c:
+  bf458    JNI DeleteLocalRef     
+
+L_bf460:
+  bf460    if (x20) goto L_bf6b8  
+
+L_bf464:
+  bf468    if (x2) goto L_bf4a0   
+
+L_bf46c:
+  bf478    str "com/didjdk/adbhelper/FastbootActivity" 
+  bf47c    str "a0"               
+  bf480    str "Ljava/io/OutputStream;" 
+  bf494    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity', 'a0', 'Ljava/io/OutputStream;'] 
+
+L_bf498:
+  bf498    if (w0  #0) goto L_bf0fc 
+
+L_bf4a0:
+  bf4ac    JNI GetObjectField     
+
+L_bf4b4:
+  bf4c0    JNI ExceptionCheck     
+
+L_bf4c8:
+  bf4cc    if (w8) goto L_bf0fc   
+
+L_bf4d0:
+  bf4d0    if (x21) goto L_bf4e8  
+
+L_bf4d4:
+  bf4e0    JNI DeleteLocalRef     
+
+L_bf4e8:
+  bf4ec    if (x2) goto L_bf524   
+
+L_bf4f0:
+  bf4fc    str "java/nio/ByteBuffer" 
+  bf500    str "array"            
+  bf504    str "()[B"             
+  bf518    _Z18d2c_resolve_method ['java/nio/ByteBuffer', 'array', '()[B'] 
+
+L_bf51c:
+  bf51c    if (w0  #0) goto L_bf0fc 
+
+L_bf524:
+  bf534    JNI CallObjectMethodA  
+
+L_bf53c:
+  bf548    JNI ExceptionCheck     
+
+L_bf550:
+  bf554    if (w8) goto L_bf0fc   
+
+L_bf558:
+  bf558    if (x22) goto L_bf6b8  
+
+L_bf55c:
+  bf560    if (x2) goto L_bf598   
+
+L_bf564:
+  bf570    str "java/io/OutputStream" 
+  bf574    str "write"            
+  bf578    str "([B)V"            
+  bf58c    _Z18d2c_resolve_method ['java/io/OutputStream', 'write', '([B)V'] 
+
+L_bf590:
+  bf590    if (w0  #0) goto L_bf0fc 
+
+L_bf598:
+  bf5ac    JNI CallVoidMethodA    
+
+L_bf5b4:
+  bf5bc    JNI ExceptionCheck     
+
+L_bf5c4:
+  bf5c8    if (w8) goto L_bf0fc   
+
+L_bf5cc:
+  bf5d0    if (x2) goto L_bf608   
+
+L_bf5d4:
+  bf5e0    str "com/didjdk/adbhelper/FastbootActivity" 
+  bf5e4    str "a0"               
+  bf5e8    str "Ljava/io/OutputStream;" 
+  bf5fc    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity', 'a0', 'Ljava/io/OutputStream;'] 
+
+L_bf600:
+  bf600    if (w0  #0) goto L_bf0fc 
+
+L_bf608:
+  bf614    JNI GetObjectField     
+
+L_bf61c:
+  bf628    JNI ExceptionCheck     
+
+L_bf630:
+  bf634    if (w8) goto L_bf0fc   
+
+L_bf638:
+  bf644    JNI DeleteLocalRef     
+
+L_bf64c:
+  bf64c    if (x20) goto L_bf6b8  
+
+L_bf650:
+  bf654    if (x2) goto L_bf68c   
+
+L_bf658:
+  bf664    str "java/io/OutputStream" 
+  bf668    str "flush"            
+  bf66c    str "()V"              
+  bf680    _Z18d2c_resolve_method ['java/io/OutputStream', 'flush', '()V'] 
+
+L_bf684:
+  bf684    if (w0  #0) goto L_bf0fc 
+
+L_bf68c:
+  bf69c    JNI CallVoidMethodA    
+
+L_bf6a4:
+  bf6ac    JNI ExceptionCheck     
+
+L_bf6b4:
+  bf6b4    goto L_bf0fc           
+
+L_bf6b8:
+  bf6c0    str "java/lang/NullPointerException" 
+  bf6c4    str "NullPointerException" 
+  bf6cc    _Z19d2c_throw_exception ['NullPointerException'] 
+
+L_bf6d0:
+  bf6d0    goto L_bf0fc           
+
+L_bf6d4:
+  bf6d4    __stack_chk_fail       

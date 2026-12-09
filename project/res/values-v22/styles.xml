@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="b_" parent="@style/s9" />
+    <style name="bg" parent="@style/s_" />
+    <style name="s9" parent="@style/s0">
+        <item name="z">?android:actionModeShareDrawable</item>
+        <item name="g7">?android:editTextBackground</item>
+    </style>
+    <style name="s_" parent="@style/s2">
+        <item name="z">?android:actionModeShareDrawable</item>
+        <item name="g7">?android:editTextBackground</item>
+    </style>
+</resources>

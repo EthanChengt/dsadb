@@ -1,0 +1,71 @@
+# function 7e964 size=280 insns=70
+  7e964     sub      sp, sp, #0x70                               
+  7e968     str      x23, [sp, #0x30]                            
+  7e96c     stp      x22, x21, [sp, #0x40]                       
+  7e970     stp      x20, x19, [sp, #0x50]                       
+  7e974     stp      x29, x30, [sp, #0x60]                       
+  7e978     add      x29, sp, #0x60                              
+  7e97c     mrs      x8, tpidr_el0                               
+  7e980     ldr      x8, [x8, #0x28]                             
+  7e984     mov      x19, x0                                     
+  7e988     mov      x23, x4                                     
+  7e98c     mov      w20, w3                                     
+  7e990     str      x8, [sp, #0x28]                             
+  7e994     stp      xzr, xzr, [sp]                              
+  7e998     ldr      x8, [x19]                                   
+  7e99c     mov      w21, w2                                     
+  7e9a0     ldr      x8, [x8, #0xc8]                             
+  7e9a4     blr      x8                                          
+  7e9a8     ldr      x8, [x19]                                   
+  7e9ac     mov      x22, x0                                     
+  7e9b0     mov      x0, x19                                     
+  7e9b4     mov      x1, x23                                     
+  7e9b8     ldr      x8, [x8, #0xc8]                             
+  7e9bc     blr      x8                                          
+  7e9c0     mov      x23, x0                                     
+  7e9c4     cbz      x22, #0x7ea34                               
+  7e9c8     adrp     x4, #0x17d000                               
+  7e9cc     adrp     x5, #0x17d000                               
+  7e9d0     adrp     x6, #0x17d000                               
+  7e9d4     add      x4, x4, #0xee8                              
+  7e9d8     add      x5, x5, #0xef0                              
+  7e9dc     add      x6, x6, #0xf10                              
+  7e9e0     add      x1, sp, #8                                  
+  7e9e4     mov      x2, sp                                      
+  7e9e8     mov      x0, x19                                     
+  7e9ec     mov      w3, wzr                                     
+  7e9f0     bl       #0xd390                                     
+  7e9f4     tbnz     w0, #0, #0x7ea4c                            
+  7e9f8     str      w21, [sp, #0x10]                            
+  7e9fc     str      w20, [sp, #0x18]                            
+  7ea00     str      x23, [sp, #0x20]                            
+  7ea04     ldr      x8, [x19]                                   
+  7ea08     ldp      x3, x2, [sp]                                
+  7ea0c     add      x4, sp, #0x10                               
+  7ea10     mov      x0, x19                                     
+  7ea14     ldr      x8, [x8, #0x2e8]                            
+  7ea18     mov      x1, x22                                     
+  7ea1c     blr      x8                                          
+  7ea20     ldr      x8, [x19]                                   
+  7ea24     mov      x0, x19                                     
+  7ea28     ldr      x8, [x8, #0x720]                            
+  7ea2c     blr      x8                                          
+  7ea30     b        #0x7ea4c                                    
+  7ea34     adrp     x1, #0x17d000                               
+  7ea38     adrp     x2, #0x17d000                               
+  7ea3c     add      x1, x1, #0xeb0                              
+  7ea40     add      x2, x2, #0xed0                              
+  7ea44     mov      x0, x19                                     
+  7ea48     bl       #0xd6f0                                     
+  7ea4c     mrs      x8, tpidr_el0                               
+  7ea50     ldr      x8, [x8, #0x28]                             
+  7ea54     ldr      x9, [sp, #0x28]                             
+  7ea58     cmp      x8, x9                                      
+  7ea5c     b.ne     #0x7ea78                                    
+  7ea60     ldp      x29, x30, [sp, #0x60]                       
+  7ea64     ldp      x20, x19, [sp, #0x50]                       
+  7ea68     ldp      x22, x21, [sp, #0x40]                       
+  7ea6c     ldr      x23, [sp, #0x30]                            
+  7ea70     add      sp, sp, #0x70                               
+  7ea74     ret                                                  
+  7ea78     bl       #0xd420                                     

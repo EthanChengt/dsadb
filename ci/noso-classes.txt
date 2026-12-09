@@ -1,0 +1,47 @@
+# 已还原到「可注入 APK」程度的类（相对 java-recovered/ 的路径，不含 .java）
+# 每加一个类，先在 java-recovered/ 里补齐到能编译，再追加到这里。
+#
+# ConnectActivity 的四个内部类拆成了独立顶层文件（见 docs/noso-pipeline.md）：
+# Java 源码里内部类名 a/b/c/d 会把根包 c/b/d 遮蔽，c.c.a.* / b.s.m 就写不出来了。
+# 新增类（原 APK 里不存在，纯粹为了让上面这些类能编译）：不注入就运行期 NoClassDefFoundError
+b/s/m
+c/a/a/a/a
+c/c/a/m0
+c/c/a/r3
+c/c/a/s3
+c/c/a/x3/g0
+c/c/a/x3/i0/p
+c/c/a/z3/a
+c/c/a/z3/f
+c/c/a/z3/g
+com/didjdk/adbhelper/AdbRef
+com/didjdk/adbhelper/ConnectActivity
+com/didjdk/adbhelper/ConnectActivity$a
+com/didjdk/adbhelper/ConnectActivity$b
+com/didjdk/adbhelper/ConnectActivity$c
+com/didjdk/adbhelper/ConnectActivity$d
+com/didjdk/adbhelper/ConnectImpl
+com/didjdk/adbhelper/Smu
+com/didjdk/adbhelper/UnlockActivity
+com/didjdk/adbhelper/UnlockActivity$a
+com/didjdk/adbhelper/MainActivity
+com/didjdk/adbhelper/MainActivity$a
+com/didjdk/adbhelper/MainActivity$b
+com/didjdk/adbhelper/MainActivity$c
+com/didjdk/adbhelper/FeedbackActivity
+com/didjdk/adbhelper/SettingsActivity
+com/didjdk/adbhelper/SettingsActivity$a
+com/didjdk/adbhelper/AboutActivity
+com/didjdk/adbhelper/AboutActivity$a
+com/didjdk/adbhelper/FastbootActivity
+com/didjdk/adbhelper/FastbootActivity$a
+com/didjdk/adbhelper/FastbootActivity$b
+com/didjdk/adbhelper/FastbootActivity$c
+com/didjdk/adbhelper/FastbootActivity$e
+com/didjdk/adbhelper/FastbootActivity$d
+com/didjdk/adbhelper/AppPickerActivity
+com/didjdk/adbhelper/FilePickerActivity
+com/didjdk/adbhelper/PickerClick
+com/didjdk/adbhelper/RemoteActivity
+c/c/a/d2
+c/c/a/m2

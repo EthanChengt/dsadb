@@ -1,0 +1,8804 @@
+# dex2c 还原清单（每行 = 该 native 方法用到的 Java 元素）
+
+## `Java_b_s_m_a__I_3B`  (1104 字节)
+
+涉及类：`java/lang/String`、`java/nio/charset/StandardCharsets`、`javax/crypto/Cipher`、`javax/crypto/spec/SecretKeySpec`
+
+Java 级调用：方法引用 5 处、字段引用 1 处、JNI 直调 21 处
+
+- 用字段 `java/nio/charset/StandardCharsets->UTF_8 : Ljava/nio/charset/Charset;`
+- JNI `NewStringUTF` 参数常量 `Km%e^jMrN8kZ(KhF`
+- 调方法 `java/lang/String->getBytes(Ljava/nio/charset/Charset;)[B`
+- JNI `NewStringUTF` 参数常量 `AES/ECB/PKCS5Padding`
+- 调方法 `javax/crypto/Cipher->getInstance(Ljava/lang/String;)Ljavax/crypto/Cipher;`
+- JNI `CallStaticObjectMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 引用类 `javax/crypto/spec/SecretKeySpec`
+- JNI `AllocObject` 参数常量 `javax/crypto/spec/SecretKeySpec`
+- JNI `ExceptionCheck` 参数常量 `javax/crypto/spec/SecretKeySpec`
+- JNI `NewStringUTF` 参数常量 `AES` `javax/crypto/spec/SecretKeySpec`
+- 调方法 `javax/crypto/spec/SecretKeySpec-><init>([BLjava/lang/String;)V`
+- 调方法 `javax/crypto/Cipher->init(ILjava/security/Key;)V`
+- 调方法 `javax/crypto/Cipher->doFinal([B)[B`
+
+## `Java_b_s_m_h__Landroid_content_Context_2ZILjava_lang_String_2`  (2396 字节)
+
+涉及类：`android/content/Context`、`android/content/res/Resources`、`java/io/File`、`java/io/FileOutputStream`、`java/io/InputStream`、`java/lang/Exception`、`java/lang/Integer`
+
+Java 级调用：方法引用 14 处、字段引用 0 处、JNI 直调 44 处
+
+- 引用类 `java/io/File`
+- JNI `AllocObject` 参数常量 `java/io/File`
+- JNI `ExceptionCheck` 参数常量 `java/io/File`
+- 调方法 `android/content/Context->getFilesDir()Ljava/io/File;`
+- 调方法 `java/io/File->getAbsolutePath()Ljava/lang/String;`
+- 调方法 `java/io/File-><init>(Ljava/lang/String;Ljava/lang/String;)V`
+- 调方法 `java/io/File->exists()Z`
+- 调方法 `android/content/Context->getResources()Landroid/content/res/Resources;`
+- 调方法 `android/content/res/Resources->openRawResource(I)Ljava/io/InputStream;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- 引用类 `java/io/FileOutputStream`
+- JNI `AllocObject` 参数常量 `java/lang/NullPointerException` `java/io/FileOutputStream`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/io/FileOutputStream`
+- 调方法 `java/io/FileOutputStream-><init>(Ljava/io/File;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 调方法 `java/io/InputStream->read()I`
+- JNI `NewStringUTF` 参数常量 `88`
+- 调方法 `java/lang/Integer->parseInt(Ljava/lang/String;)I`
+- 调方法 `java/io/FileOutputStream->write(I)V`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- instanceof `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Exception`
+- 调方法 `java/lang/Exception->printStackTrace()V`
+- 调方法 `java/io/FileOutputStream->flush()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 调方法 `java/io/InputStream->close()V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 调方法 `java/io/FileOutputStream->close()V`
+
+## `Java_b_s_m_J__Landroid_content_Context_2`  (2888 字节)
+
+涉及类：`android/content/Context`、`android/content/SharedPreferences`、`b/s/j`、`b/s/m`、`java/io/File`、`java/lang/Exception`、`java/lang/Long`、`java/lang/StringBuilder`
+
+Java 级调用：方法引用 17 处、字段引用 0 处、JNI 直调 58 处
+
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- 调方法 `b/s/m->x(Landroid/content/Context;)Ljava/lang/String;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `b/s/j->a(Landroid/content/Context;)Landroid/content/SharedPreferences;`
+- JNI `NewStringUTF` 参数常量 `verify_code`
+- 调方法 `android/content/SharedPreferences->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- 调方法 `b/s/j->a(Landroid/content/Context;)Landroid/content/SharedPreferences;`
+- JNI `NewStringUTF` 参数常量 `sign`
+- 调方法 `android/content/SharedPreferences->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `sign`
+- JNI `ExceptionCheck` 参数常量 `sign`
+- JNI `DeleteLocalRef` 参数常量 `sign`
+- JNI `DeleteLocalRef` 参数常量 `sign`
+- 引用类 `java/io/File`
+- JNI `AllocObject` 参数常量 `java/io/File`
+- JNI `ExceptionCheck` 参数常量 `java/io/File`
+- 调方法 `android/content/Context->getFilesDir()Ljava/io/File;`
+- 调方法 `java/io/File-><init>(Ljava/io/File;Ljava/lang/String;)V`
+- 调方法 `java/io/File->lastModified()J`
+- 调方法 `b/s/m->j(Ljava/lang/String;)Ljava/lang/String;`
+- 调方法 `java/lang/Long->parseLong(Ljava/lang/String;)J`
+- JNI `CallStaticLongMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `ExceptionOccurred` 参数常量 `@`
+- JNI `ExceptionClear` 参数常量 `@`
+- instanceof `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Exception`
+- 调方法 `java/lang/Exception->printStackTrace()V`
+- JNI `Throw` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- 调方法 `b/s/m->t(Ljava/io/File;)Ljava/lang/String;`
+- JNI `CallStaticObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 调方法 `b/s/m->K(Ljava/lang/String;Ljava/lang/String;)Z`
+- JNI `CallStaticBooleanMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+
+## `Java_b_s_m_K__Ljava_lang_String_2Ljava_lang_String_2`  (1976 字节)
+
+涉及类：`android/util/Base64`、`java/lang/String`、`java/nio/charset/StandardCharsets`、`java/security/KeyFactory`、`java/security/Signature`、`java/security/spec/X509EncodedKeySpec`
+
+Java 级调用：方法引用 10 处、字段引用 1 处、JNI 直调 40 处
+
+- 调方法 `android/util/Base64->decode(Ljava/lang/String;I)[B`
+- 用字段 `java/nio/charset/StandardCharsets->UTF_8 : Ljava/nio/charset/Charset;`
+- 调方法 `java/lang/String->getBytes(Ljava/nio/charset/Charset;)[B`
+- JNI `NewStringUTF` 参数常量 `MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCMaudvmDOhPufUqHl3ZFneMm5cXPFAOGWnQ4+8jtCDSGxkkK8Uob/jH9MqdODI/z/Od2SQBixe5dkP/0imhh1AT13AnAKov/UPCQjDV5hxBXdgpkdK5b3OO5mH9XVvh1ylNQoJhdvrg73RZbDL0orXM/yoQEmBcbKOipff56L8HwIDAQAB`
+- 调方法 `android/util/Base64->decode(Ljava/lang/String;I)[B`
+- JNI `CallStaticObjectMethodA` 参数常量 `MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCMaudvmDOhPufUqHl3ZFneMm5cXPFAOGWnQ4+8jtCDSGxkkK8Uob/jH9MqdODI/z/Od2SQBixe5dkP/0imhh1AT13AnAKov/UPCQjDV5hxBXdgpkdK5b3OO5mH9XVvh1ylNQoJhdvrg73RZbDL0orXM/yoQEmBcbKOipff56L8HwIDAQAB`
+- JNI `ExceptionCheck` 参数常量 `MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCMaudvmDOhPufUqHl3ZFneMm5cXPFAOGWnQ4+8jtCDSGxkkK8Uob/jH9MqdODI/z/Od2SQBixe5dkP/0imhh1AT13AnAKov/UPCQjDV5hxBXdgpkdK5b3OO5mH9XVvh1ylNQoJhdvrg73RZbDL0orXM/yoQEmBcbKOipff56L8HwIDAQAB`
+- JNI `DeleteLocalRef` 参数常量 `MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCMaudvmDOhPufUqHl3ZFneMm5cXPFAOGWnQ4+8jtCDSGxkkK8Uob/jH9MqdODI/z/Od2SQBixe5dkP/0imhh1AT13AnAKov/UPCQjDV5hxBXdgpkdK5b3OO5mH9XVvh1ylNQoJhdvrg73RZbDL0orXM/yoQEmBcbKOipff56L8HwIDAQAB`
+- 引用类 `java/security/spec/X509EncodedKeySpec`
+- JNI `AllocObject` 参数常量 `java/security/spec/X509EncodedKeySpec`
+- JNI `ExceptionCheck` 参数常量 `java/security/spec/X509EncodedKeySpec`
+- JNI `ExceptionOccurred` 参数常量 `java/security/spec/X509EncodedKeySpec`
+- JNI `ExceptionClear` 参数常量 `java/security/spec/X509EncodedKeySpec`
+- instanceof `java/lang/Exception`
+- JNI `Throw` 参数常量 `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Exception`
+- 调方法 `java/security/spec/X509EncodedKeySpec-><init>([B)V`
+- JNI `NewStringUTF` 参数常量 `RSA`
+- 调方法 `java/security/KeyFactory->getInstance(Ljava/lang/String;)Ljava/security/KeyFactory;`
+- 调方法 `java/security/KeyFactory->generatePublic(Ljava/security/spec/KeySpec;)Ljava/security/PublicKey;`
+- JNI `NewStringUTF` 参数常量 `SHA1withRSA`
+- 调方法 `java/security/Signature->getInstance(Ljava/lang/String;)Ljava/security/Signature;`
+- JNI `CallStaticObjectMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 调方法 `java/security/Signature->initVerify(Ljava/security/PublicKey;)V`
+- 调方法 `java/security/Signature->update([B)V`
+- 调方法 `java/security/Signature->verify([B)Z`
+
+## `Java_b_s_m_s__Ljava_lang_String_2`  (3044 字节)
+
+涉及类：`b/s/m`、`c/c/a/v2`、`java/io/File`、`java/io/InputStream`、`java/lang/String`、`java/security/cert/Certificate`、`java/util/ArrayList`、`java/util/jar/JarEntry`、`java/util/jar/JarFile`
+
+Java 级调用：方法引用 16 处、字段引用 0 处、JNI 直调 62 处
+
+- 引用类 `java/util/ArrayList`
+- JNI `AllocObject` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionOccurred` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionClear` 参数常量 `java/util/ArrayList`
+- instanceof `java/lang/Exception`
+- 调方法 `c/c/a/v2->a()V`
+- 调方法 `java/util/ArrayList-><init>()V`
+- 引用类 `java/util/jar/JarFile`
+- JNI `AllocObject` 参数常量 `java/util/jar/JarFile`
+- JNI `ExceptionCheck` 参数常量 `java/util/jar/JarFile`
+- 引用类 `java/io/File`
+- JNI `AllocObject` 参数常量 `java/io/File`
+- JNI `ExceptionCheck` 参数常量 `java/io/File`
+- 调方法 `java/io/File-><init>(Ljava/lang/String;)V`
+- 调方法 `java/util/jar/JarFile-><init>(Ljava/io/File;)V`
+- JNI `NewStringUTF` 参数常量 `AndroidManifest.xml`
+- 调方法 `java/util/jar/JarFile->getJarEntry(Ljava/lang/String;)Ljava/util/jar/JarEntry;`
+- JNI `CallObjectMethodA` 参数常量 `AndroidManifest.xml`
+- JNI `ExceptionCheck` 参数常量 `AndroidManifest.xml`
+- JNI `DeleteLocalRef` 参数常量 `AndroidManifest.xml`
+- JNI `NewByteArray` 参数常量 `AndroidManifest.xml`
+- JNI `ExceptionCheck` 参数常量 `AndroidManifest.xml`
+- 调方法 `java/util/jar/JarFile->getInputStream(Ljava/util/zip/ZipEntry;)Ljava/io/InputStream;`
+- JNI `CallObjectMethodA` 参数常量 `AndroidManifest.xml`
+- JNI `ExceptionCheck` 参数常量 `AndroidManifest.xml`
+- JNI `ExceptionOccurred` 参数常量 `AndroidManifest.xml`
+- JNI `ExceptionClear` 参数常量 `AndroidManifest.xml`
+- instanceof `java/io/IOException`
+- 调方法 `java/util/ArrayList->get(I)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `AndroidManifest.xml`
+- JNI `ExceptionCheck` 参数常量 `AndroidManifest.xml`
+- JNI `DeleteLocalRef` 参数常量 `AndroidManifest.xml`
+- 引用类 `java/lang/String`
+- 强转 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String` `java/lang/String`
+- 调方法 `b/s/m->y(II)Ljava/lang/String;`
+- JNI `CallStaticObjectMethodA` 参数常量 `@` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `@` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `@` `java/lang/String`
+- 调方法 `java/lang/String->contains(Ljava/lang/CharSequence;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- 调方法 `c/c/a/v2->a()V`
+- JNI `CallStaticVoidMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- instanceof `java/lang/Exception`
+- JNI `Throw` 参数常量 `java/lang/Exception` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Exception` `java/lang/String`
+- 调方法 `java/io/InputStream->read([BII)I`
+- JNI `CallIntMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- 调方法 `java/io/InputStream->close()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- 调方法 `java/util/jar/JarEntry->getCertificates()[Ljava/security/cert/Certificate;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `GetArrayLength` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `GetObjectArrayElement` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/security/cert/Certificate->getEncoded()[B`
+- JNI `CallObjectMethodA` 参数常量 `([BII)I` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `([BII)I` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `([BII)I` `java/lang/String`
+- 调方法 `b/s/m->I([B)Ljava/lang/String;`
+- JNI `CallStaticObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `read` `java/lang/String`
+- 调方法 `java/util/ArrayList->add(Ljava/lang/Object;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `read` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `read` `java/lang/String`
+
+## `Java_b_s_m_x__Landroid_content_Context_2`  (4120 字节)
+
+涉及类：`android/content/Context`、`android/media/MediaDrm`、`android/os/Build`、`android/provider/Settings$System`、`c/a/a/a/a`、`java/lang/String`、`java/lang/StringBuilder`、`java/util/Arrays`、`java/util/UUID`
+
+Java 级调用：方法引用 21 处、字段引用 4 处、JNI 直调 83 处
+
+- 引用类 `java/util/UUID`
+- JNI `AllocObject` 参数常量 `java/util/UUID`
+- JNI `ExceptionCheck` 参数常量 `java/util/UUID`
+- JNI `ExceptionOccurred` 参数常量 `java/util/UUID`
+- JNI `ExceptionClear` 参数常量 `java/util/UUID`
+- instanceof `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Exception`
+- JNI `NewStringUTF` 参数常量 `X` `java/lang/Exception`
+- 调方法 `c/a/a/a/a->e(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallStaticObjectMethodA` 参数常量 `X`
+- JNI `ExceptionCheck` 参数常量 `X`
+- JNI `DeleteLocalRef` 参数常量 `X`
+- JNI `DeleteLocalRef` 参数常量 `X`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `X` `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `X` `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `X`
+- JNI `ExceptionCheck` 参数常量 `X`
+- 用字段 `android/os/Build->MANUFACTURER : Ljava/lang/String;`
+- JNI `GetStaticObjectField` 参数常量 `X`
+- JNI `ExceptionCheck` 参数常量 `X`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `X`
+- JNI `ExceptionCheck` 参数常量 `X`
+- JNI `DeleteLocalRef` 参数常量 `X`
+- JNI `DeleteLocalRef` 参数常量 `X`
+- 用字段 `android/os/Build->PRODUCT : Ljava/lang/String;`
+- JNI `GetStaticObjectField` 参数常量 `X`
+- JNI `ExceptionCheck` 参数常量 `X`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `X`
+- JNI `ExceptionCheck` 参数常量 `X`
+- JNI `DeleteLocalRef` 参数常量 `X`
+- JNI `DeleteLocalRef` 参数常量 `X`
+- 用字段 `android/os/Build->BOARD : Ljava/lang/String;`
+- JNI `GetStaticObjectField` 参数常量 `X`
+- JNI `ExceptionCheck` 参数常量 `X`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `X`
+- JNI `ExceptionCheck` 参数常量 `X`
+- JNI `DeleteLocalRef` 参数常量 `X`
+- JNI `DeleteLocalRef` 参数常量 `X`
+- 用字段 `android/os/Build->SERIAL : Ljava/lang/String;`
+- JNI `GetStaticObjectField` 参数常量 `X`
+- JNI `ExceptionCheck` 参数常量 `X`
+- 调方法 `android/content/Context->getContentResolver()Landroid/content/ContentResolver;`
+- JNI `CallObjectMethodA` 参数常量 `X`
+- JNI `ExceptionCheck` 参数常量 `X`
+- JNI `DeleteLocalRef` 参数常量 `X`
+- JNI `NewStringUTF` 参数常量 `android_id`
+- 调方法 `android/provider/Settings$System->getString(Landroid/content/ContentResolver;Ljava/lang/String;)Ljava/lang/String;`
+- 调方法 `java/lang/String->toLowerCase()Ljava/lang/String;`
+- JNI `NewStringUTF` 参数常量 `unknown`
+- 调方法 `java/lang/String->equals(Ljava/lang/Object;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `unknown`
+- JNI `ExceptionCheck` 参数常量 `unknown`
+- 调方法 `java/lang/String->isEmpty()Z`
+- JNI `CallBooleanMethodA` 参数常量 `unknown` `@`
+- JNI `ExceptionCheck` 参数常量 `unknown` `@`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `unknown`
+- JNI `ExceptionCheck` 参数常量 `unknown`
+- JNI `Throw` 参数常量 `unknown`
+- JNI `DeleteLocalRef` 参数常量 `unknown`
+- 调方法 `java/util/UUID-><init>(JJ)V`
+- JNI `CallVoidMethodA` 参数常量 `unknown`
+- JNI `ExceptionCheck` 参数常量 `unknown`
+- 引用类 `android/media/MediaDrm`
+- JNI `AllocObject` 参数常量 `unknown` `android/media/MediaDrm`
+- JNI `ExceptionCheck` 参数常量 `unknown` `android/media/MediaDrm`
+- 调方法 `android/media/MediaDrm-><init>(Ljava/util/UUID;)V`
+- JNI `CallVoidMethodA` 参数常量 `unknown`
+- JNI `ExceptionCheck` 参数常量 `unknown`
+- JNI `DeleteLocalRef` 参数常量 `unknown`
+- JNI `NewStringUTF` 参数常量 `deviceUniqueId`
+- 调方法 `android/media/MediaDrm->getPropertyByteArray(Ljava/lang/String;)[B`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- 调方法 `java/util/Arrays->hashCode([B)I`
+- JNI `CallStaticIntMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 调方法 `java/lang/String->valueOf(I)Ljava/lang/String;`
+- JNI `CallStaticObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 调方法 `java/lang/String->hashCode()I`
+- JNI `CallIntMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 调方法 `java/lang/StringBuilder->append(I)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+
+## `Java_c_a_a_a_a_g__Ljava_lang_StringBuilder_2Ljava_lang_String_2Lc_c_a_r3_2`  (572 字节)
+
+涉及类：`c/c/a/r3`、`java/lang/StringBuilder`
+
+Java 级调用：方法引用 3 处、字段引用 0 处、JNI 直调 10 处
+
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+
+## `Java_c_c_a_d2_run__`  (17072 字节)
+
+涉及类：`android/app/Activity`、`android/content/SharedPreferences`、`android/content/SharedPreferences$Editor`、`b/s/j`、`b/s/m`、`c/c/a/d2`、`c/c/a/h2`、`c/c/a/i2`、`c/c/a/j2`、`c/c/a/k2`、`c/c/a/l2`、`c/c/a/u2`
+
+Java 级调用：方法引用 90 处、字段引用 6 处、JNI 直调 328 处
+
+- 用字段 `c/c/a/d2->b : Lcom/didjdk/adbhelper/UnlockActivity;`
+- 调方法 `java/util/Objects->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;`
+- JNI `NewStringUTF` 参数常量 ` `
+- 调方法 `b/s/j->a(Landroid/content/Context;)Landroid/content/SharedPreferences;`
+- JNI `CallStaticObjectMethodA` 参数常量 `server_url`
+- JNI `ExceptionCheck` 参数常量 `server_url`
+- 调方法 `android/content/SharedPreferences->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `server_url`
+- JNI `ExceptionCheck` 参数常量 `server_url`
+- JNI `DeleteLocalRef` 参数常量 `server_url`
+- 用字段 `com/didjdk/adbhelper/UnlockActivity->r : Ljava/lang/String;`
+- JNI `SetObjectField` 参数常量 `server_url`
+- JNI `ExceptionCheck` 参数常量 `server_url`
+- 调方法 `java/lang/String->isEmpty()Z`
+- JNI `CallBooleanMethodA` 参数常量 `server_url`
+- JNI `ExceptionCheck` 参数常量 `server_url`
+- JNI `DeleteLocalRef` 参数常量 `server_url`
+- JNI `NewStringUTF` 参数常量 `https://didjdk.github.io/adbhelper/pro/10/server_url`
+- 调方法 `com/didjdk/adbhelper/UnlockActivity->x(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `https://didjdk.github.io/adbhelper/pro/10/server_url`
+- JNI `ExceptionCheck` 参数常量 `https://didjdk.github.io/adbhelper/pro/10/server_url`
+- JNI `DeleteLocalRef` 参数常量 `https://didjdk.github.io/adbhelper/pro/10/server_url`
+- 调方法 `b/s/m->j(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallStaticObjectMethodA` 参数常量 `https://didjdk.github.io/adbhelper/pro/10/server_url`
+- JNI `ExceptionCheck` 参数常量 `https://didjdk.github.io/adbhelper/pro/10/server_url`
+- JNI `DeleteLocalRef` 参数常量 `https://didjdk.github.io/adbhelper/pro/10/server_url`
+- 用字段 `com/didjdk/adbhelper/UnlockActivity->r : Ljava/lang/String;`
+- JNI `SetObjectField` 参数常量 `https://didjdk.github.io/adbhelper/pro/10/server_url`
+- JNI `ExceptionCheck` 参数常量 `https://didjdk.github.io/adbhelper/pro/10/server_url`
+- 调方法 `b/s/j->a(Landroid/content/Context;)Landroid/content/SharedPreferences;`
+- JNI `CallStaticObjectMethodA` 参数常量 `https://didjdk.github.io/adbhelper/pro/10/server_url`
+- JNI `ExceptionCheck` 参数常量 `https://didjdk.github.io/adbhelper/pro/10/server_url`
+- JNI `DeleteLocalRef` 参数常量 `https://didjdk.github.io/adbhelper/pro/10/server_url`
+- 调方法 `android/content/SharedPreferences->edit()Landroid/content/SharedPreferences$Editor;`
+- JNI `CallObjectMethodA` 参数常量 `https://didjdk.github.io/adbhelper/pro/10/server_url`
+- JNI `ExceptionCheck` 参数常量 `https://didjdk.github.io/adbhelper/pro/10/server_url`
+- JNI `DeleteLocalRef` 参数常量 `https://didjdk.github.io/adbhelper/pro/10/server_url`
+- 用字段 `com/didjdk/adbhelper/UnlockActivity->r : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `https://didjdk.github.io/adbhelper/pro/10/server_url`
+- JNI `ExceptionCheck` 参数常量 `https://didjdk.github.io/adbhelper/pro/10/server_url`
+- 调方法 `android/content/SharedPreferences$Editor->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;`
+- JNI `CallObjectMethodA` 参数常量 `https://didjdk.github.io/adbhelper/pro/10/server_url`
+- JNI `ExceptionCheck` 参数常量 `https://didjdk.github.io/adbhelper/pro/10/server_url`
+- JNI `DeleteLocalRef` 参数常量 `https://didjdk.github.io/adbhelper/pro/10/server_url`
+- 调方法 `android/content/SharedPreferences$Editor->apply()V`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- instanceof `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Exception`
+- JNI `NewLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Exception`
+- 调方法 `java/lang/Exception->printStackTrace()V`
+- 引用类 `c/c/a/j2`
+- JNI `AllocObject` 参数常量 `c/c/a/j2`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/j2`
+- 调方法 `c/c/a/j2-><init>(Lcom/didjdk/adbhelper/UnlockActivity;)V`
+- 调方法 `android/app/Activity->runOnUiThread(Ljava/lang/Runnable;)V`
+- JNI `CallVoidMethodA` 参数常量 `6`
+- JNI `ExceptionCheck` 参数常量 `6`
+- 调方法 `java/io/BufferedReader->close()V`
+- JNI `CallVoidMethodA` 参数常量 `6`
+- JNI `ExceptionCheck` 参数常量 `6`
+- JNI `ExceptionOccurred` 参数常量 `6`
+- JNI `ExceptionClear` 参数常量 `6`
+- instanceof `java/io/IOException`
+- 调方法 `java/io/IOException->printStackTrace()V`
+- instanceof `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable`
+- JNI `NewLocalRef` 参数常量 `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable`
+- 引用类 `java/net/URL`
+- JNI `AllocObject` 参数常量 `java/net/URL`
+- JNI `ExceptionCheck` 参数常量 `java/net/URL`
+- 调方法 `javax/net/ssl/HttpsURLConnection->disconnect()V`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- 用字段 `com/didjdk/adbhelper/UnlockActivity->r : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- JNI `NewStringUTF` 参数常量 `/v`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `/v`
+- JNI `ExceptionCheck` 参数常量 `/v`
+- JNI `DeleteLocalRef` 参数常量 `/v`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `/v`
+- JNI `ExceptionCheck` 参数常量 `/v`
+- JNI `DeleteLocalRef` 参数常量 `/v`
+- 调方法 `java/net/URL-><init>(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- 调方法 `java/net/URL->openConnection()Ljava/net/URLConnection;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 引用类 `javax/net/ssl/HttpsURLConnection`
+- 强转 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewStringUTF` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->setRequestMethod(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->setConnectTimeout(I)V`
+- JNI `CallVoidMethodA` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->setReadTimeout(I)V`
+- JNI `CallVoidMethodA` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->setDoOutput(Z)V`
+- JNI `CallVoidMethodA` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->setDoInput(Z)V`
+- JNI `CallVoidMethodA` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewStringUTF` 参数常量 `Content-Type` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `com/didjdk/adbhelper/UnlockActivity->z(Ljavax/net/ssl/HttpsURLConnection;)V`
+- JNI `CallVoidMethodA` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `b/s/j->a(Landroid/content/Context;)Landroid/content/SharedPreferences;`
+- JNI `CallStaticObjectMethodA` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewStringUTF` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `android/content/SharedPreferences->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `c/c/a/z3/f`
+- JNI `AllocObject` 参数常量 `payment` `c/c/a/z3/f` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `payment` `c/c/a/z3/f` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `c/c/a/z3/f-><init>(I)V`
+- JNI `CallVoidMethodA` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `c/c/a/z3/f->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `payment` `java/lang/StringBuilder` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `payment` `java/lang/StringBuilder` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `b/s/m->x(Landroid/content/Context;)Ljava/lang/String;`
+- JNI `CallStaticObjectMethodA` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `payment` `java/lang/StringBuilder` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `payment` `java/lang/StringBuilder` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewStringUTF` 参数常量 `version=10&code=2&msg=` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `b/s/m->m(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallStaticObjectMethodA` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `java/io/BufferedWriter`
+- JNI `AllocObject` 参数常量 `version=10&code=2&msg=` `java/io/BufferedWriter` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=2&msg=` `java/io/BufferedWriter` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=2&msg=` `java/io/BufferedWriter` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `java/io/OutputStreamWriter`
+- JNI `AllocObject` 参数常量 `version=10&code=2&msg=` `java/io/OutputStreamWriter` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=2&msg=` `java/io/OutputStreamWriter` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->getOutputStream()Ljava/io/OutputStream;`
+- JNI `CallObjectMethodA` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- 用字段 `java/nio/charset/StandardCharsets->UTF_8 : Ljava/nio/charset/Charset;`
+- JNI `GetStaticObjectField` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/OutputStreamWriter-><init>(Ljava/io/OutputStream;Ljava/nio/charset/Charset;)V`
+- JNI `CallVoidMethodA` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/BufferedWriter-><init>(Ljava/io/Writer;)V`
+- JNI `CallVoidMethodA` 参数常量 `version=10&code=2&msg=` `$` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=2&msg=` `$` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/BufferedWriter->write(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `version=10&code=2&msg=` `$` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=2&msg=` `$` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/BufferedWriter->flush()V`
+- JNI `CallVoidMethodA` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/BufferedWriter->close()V`
+- JNI `CallVoidMethodA` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->getResponseCode()I`
+- JNI `CallIntMethodA` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->getInputStream()Ljava/io/InputStream;`
+- JNI `CallObjectMethodA` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `java/io/BufferedReader`
+- JNI `AllocObject` 参数常量 `version=10&code=2&msg=` `java/io/BufferedReader` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=2&msg=` `java/io/BufferedReader` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `java/io/InputStreamReader`
+- JNI `AllocObject` 参数常量 `version=10&code=2&msg=` `java/io/InputStreamReader` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/InputStreamReader-><init>(Ljava/io/InputStream;)V`
+- JNI `CallVoidMethodA` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/BufferedReader-><init>(Ljava/io/Reader;)V`
+- JNI `CallVoidMethodA` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=2&msg=` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `java/lang/StringBuilder`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=2&msg=` `java/lang/StringBuilder` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `c/c/a/l2`
+- JNI `AllocObject` 参数常量 `c/c/a/l2` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/l2` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `c/c/a/l2-><init>(Lcom/didjdk/adbhelper/UnlockActivity;)V`
+- JNI `AllocObject` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `c/c/a/k2`
+- JNI `AllocObject` 参数常量 `c/c/a/k2` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/k2` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `c/c/a/k2-><init>(Lcom/didjdk/adbhelper/UnlockActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- 调方法 `android/app/Activity->runOnUiThread(Ljava/lang/Runnable;)V`
+- JNI `CallVoidMethodA` 参数常量 `6` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `6` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- instanceof `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Exception` `javax/net/ssl/HttpsURLConnection`
+- instanceof `java/lang/Throwable`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/BufferedReader->readLine()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `org/json/JSONObject`
+- JNI `AllocObject` 参数常量 `java/lang/NullPointerException` `org/json/JSONObject` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `org/json/JSONObject` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `org/json/JSONObject-><init>(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewStringUTF` 参数常量 `result_code` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `org/json/JSONObject->optInt(Ljava/lang/String;)I`
+- JNI `CallIntMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewStringUTF` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `org/json/JSONObject->optString(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `java/io/File`
+- JNI `AllocObject` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `java/io/File` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `java/io/File` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `android/app/Activity->getFilesDir()Ljava/io/File;`
+- JNI `CallObjectMethodA` 参数常量 `6` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `6` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `6` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/File->getAbsolutePath()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `6` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `6` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `6` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `6` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewStringUTF` 参数常量 `sign` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/File-><init>(Ljava/lang/String;Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/File->delete()Z`
+- JNI `CallBooleanMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `c/c/a/i2`
+- JNI `AllocObject` 参数常量 `c/c/a/i2` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `c/c/a/i2-><init>(Lcom/didjdk/adbhelper/UnlockActivity;Ljava/lang/String;)V`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/NullPointerException` `java/lang/StringBuilder` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `b/s/m->x(Landroid/content/Context;)Ljava/lang/String;`
+- JNI `CallStaticObjectMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `b/s/m->K(Ljava/lang/String;Ljava/lang/String;)Z`
+- JNI `CallStaticBooleanMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `b/s/j->a(Landroid/content/Context;)Landroid/content/SharedPreferences;`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `c/c/a/u2`
+- JNI `CallStaticObjectMethodA` 参数常量 `c/c/a/u2` `javax/net/ssl/HttpsURLConnection`
+- JNI `AllocObject` 参数常量 `c/c/a/u2` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `c/c/a/u2-><init>(Lcom/didjdk/adbhelper/UnlockActivity;)V`
+- JNI `DeleteLocalRef` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- 调方法 `android/content/SharedPreferences->edit()Landroid/content/SharedPreferences$Editor;`
+- JNI `CallObjectMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewStringUTF` 参数常量 `verify_code` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `android/content/SharedPreferences$Editor->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;`
+- JNI `CallObjectMethodA` 参数常量 `verify_code` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `verify_code` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `android/content/SharedPreferences$Editor->apply()V`
+- JNI `CallVoidMethodA` 参数常量 `verify_code` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `verify_code` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `verify_code` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `c/c/a/h2`
+- JNI `AllocObject` 参数常量 `c/c/a/h2` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `c/c/a/h2-><init>(Lcom/didjdk/adbhelper/UnlockActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- 调方法 `android/app/Activity->runOnUiThread(Ljava/lang/Runnable;)V`
+- JNI `CallVoidMethodA` 参数常量 `6` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `6` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/BufferedReader->close()V`
+- JNI `CallVoidMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionOccurred` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionClear` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `javax/net/ssl/HttpsURLConnection`
+- instanceof `java/io/IOException`
+- 调方法 `java/io/IOException->printStackTrace()V`
+- JNI `CallVoidMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- instanceof `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Exception` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `java/lang/Exception` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `java/lang/Exception` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- instanceof `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Throwable` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/BufferedReader->close()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- instanceof `java/io/IOException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/io/IOException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/IOException->printStackTrace()V`
+- JNI `CallVoidMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->disconnect()V`
+- JNI `CallVoidMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `Throw` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `Throw` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- instanceof `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `java/lang/Throwable` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `java/lang/Throwable` `javax/net/ssl/HttpsURLConnection`
+
+## `Java_c_c_a_m0_handleMessage__Landroid_os_Message_2`  (19160 字节)
+
+涉及类：`android/app/Activity`、`android/os/Handler`、`android/os/Message`、`android/view/View`、`android/widget/FrameLayout`、`android/widget/TextView`、`android/widget/Toast`、`b/b/c/j`、`b/s/m`、`c/a/a/a/a`、`c/c/a/k3`、`c/c/a/m0`
+
+Java 级调用：方法引用 81 处、字段引用 48 处、JNI 直调 395 处
+
+- 用字段 `c/c/a/m0->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->S : Ljava/lang/StringBuilder;`
+- 用字段 `android/os/Message->obj : Ljava/lang/Object;`
+- 引用类 `java/lang/String`
+- 强转 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String` `java/lang/String`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->s : Z`
+- JNI `GetBooleanField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- JNI `NewStringUTF` 参数常量 `# ` `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->S : Ljava/lang/StringBuilder;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `$` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `$` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `$` `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->q : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- 调方法 `java/lang/String->contains(Ljava/lang/CharSequence;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `$` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `$` `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->L : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- JNI `NewStringUTF` 参数常量 `java/lang/String`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->w : Z`
+- JNI `SetBooleanField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->S : Ljava/lang/StringBuilder;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `$` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `$` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `$` `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->q : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/String->split(Ljava/lang/String;)[Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->N : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- JNI `GetObjectArrayElement` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- 调方法 `android/widget/TextView->append(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `GetObjectArrayElement` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- JNI `GetObjectArrayElement` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/String->length()I`
+- JNI `CallIntMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- 调方法 `java/lang/String->substring(II)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/String->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/String->contains(Ljava/lang/CharSequence;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `$` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `$` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `$` `java/lang/String`
+- JNI `NewLocalRef` 参数常量 `$` `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->N : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity->z(Ljava/lang/String;I)Landroid/text/SpannableString;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->S : Ljava/lang/StringBuilder;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `$` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `$` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `$` `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->r : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- 调方法 `java/lang/String->contains(Ljava/lang/CharSequence;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `$` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `$` `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->S : Ljava/lang/StringBuilder;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `$` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `$` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `$` `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->A : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- JNI `NewStringUTF` 参数常量 `java/lang/String`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->S : Ljava/lang/StringBuilder;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `$` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `$` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `$` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `$` `java/lang/String`
+- JNI `NewStringUTF` 参数常量 `$` `java/lang/String`
+- 调方法 `java/lang/String->split(Ljava/lang/String;)[Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- JNI `GetArrayLength` 参数常量 `java/lang/String`
+- JNI `GetObjectArrayElement` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->u : Z`
+- JNI `GetBooleanField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->v : Z`
+- JNI `GetBooleanField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- JNI `NewStringUTF` 参数常量 `fastboot` `java/lang/String`
+- 调方法 `java/lang/String->contains(Ljava/lang/CharSequence;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `fastboot` `$` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `fastboot` `$` `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->s : Z`
+- JNI `SetBooleanField` 参数常量 `fastboot` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `fastboot` `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->c0 : Landroid/os/Handler;`
+- JNI `GetObjectField` 参数常量 `fastboot` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `fastboot` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `fastboot` `java/lang/String`
+- 调方法 `android/os/Handler->sendEmptyMessage(I)Z`
+- JNI `CallBooleanMethodA` 参数常量 `fastboot` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `fastboot` `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->z : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `fastboot` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `fastboot` `java/lang/String`
+- 调方法 `java/lang/String->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `fastboot` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `fastboot` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `fastboot` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `fastboot` `java/lang/String`
+- JNI `NewStringUTF` 参数常量 `serialno:` `java/lang/String`
+- 调方法 `java/lang/String->contains(Ljava/lang/CharSequence;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `serialno:` `$` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `serialno:` `$` `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->s : Z`
+- JNI `SetBooleanField` 参数常量 `serialno:` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `serialno:` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `serialno:` `java/lang/String`
+- JNI `NewStringUTF` 参数常量 `:` `java/lang/String`
+- 调方法 `java/lang/String->split(Ljava/lang/String;)[Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `:` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `:` `java/lang/String`
+- JNI `GetArrayLength` 参数常量 `:` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `:` `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->z : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `:` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `:` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `:` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `:` `java/lang/String`
+- JNI `NewStringUTF` 参数常量 `java/lang/String`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->z : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/String->split(Ljava/lang/String;)[Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- JNI `GetObjectArrayElement` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/String->trim()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->S : Ljava/lang/StringBuilder;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/StringBuilder->length()I`
+- JNI `CallIntMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- 调方法 `java/lang/StringBuilder->delete(II)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->S : Ljava/lang/StringBuilder;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `$` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `$` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `$` `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->q : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/String->contains(Ljava/lang/CharSequence;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `$` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `$` `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->S : Ljava/lang/StringBuilder;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `$` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `$` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `$` `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->q : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/String->split(Ljava/lang/String;)[Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- JNI `GetObjectArrayElement` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- JNI `GetObjectArrayElement` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/String->length()I`
+- JNI `CallIntMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- 调方法 `java/lang/String->substring(II)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/String->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/String->contains(Ljava/lang/CharSequence;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `$` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `$` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `$` `java/lang/String`
+- JNI `NewLocalRef` 参数常量 `$` `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->t : Z`
+- JNI `GetBooleanField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->S : Ljava/lang/StringBuilder;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/StringBuilder->length()I`
+- JNI `CallIntMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- 调方法 `java/lang/StringBuilder->delete(II)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->S : Ljava/lang/StringBuilder;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `$` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `$` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `$` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `$` `java/lang/String`
+- JNI `NewStringUTF` 参数常量 `waiting for tcp:localhost` `$` `java/lang/String`
+- 调方法 `java/lang/String->contains(Ljava/lang/CharSequence;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `waiting for tcp:localhost` `$` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `waiting for tcp:localhost` `$` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `waiting for tcp:localhost` `$` `java/lang/String`
+- 引用类 `android/widget/Toast`
+- JNI `AllocObject` 参数常量 `waiting for tcp:localhost` `android/widget/Toast` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `waiting for tcp:localhost` `android/widget/Toast` `java/lang/String`
+- 调方法 `android/widget/Toast-><init>(Landroid/content/Context;)V`
+- JNI `CallVoidMethodA` 参数常量 `waiting for tcp:localhost` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `waiting for tcp:localhost` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `waiting for tcp:localhost` `java/lang/String`
+- 调方法 `android/view/View->inflate(Landroid/content/Context;ILandroid/view/ViewGroup;)Landroid/view/View;`
+- JNI `CallStaticObjectMethodA` 参数常量 `waiting for tcp:localhost` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `waiting for tcp:localhost` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `waiting for tcp:localhost` `java/lang/String`
+- 调方法 `android/view/View->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `waiting for tcp:localhost` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `waiting for tcp:localhost` `java/lang/String`
+- 引用类 `android/widget/TextView`
+- 强转 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `waiting for tcp:localhost` `android/widget/TextView` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `waiting for tcp:localhost` `android/widget/TextView` `android/widget/TextView`
+- JNI `NewStringUTF` 参数常量 `android/widget/TextView` `android/widget/TextView`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `android/widget/Toast->setView(Landroid/view/View;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `android/widget/Toast->setDuration(I)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `android/widget/Toast->show()V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->S : Ljava/lang/StringBuilder;`
+- JNI `GetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `$` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `$` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `$` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `$` `android/widget/TextView`
+- JNI `NewStringUTF` 参数常量 `not support TCP fastboot` `$` `android/widget/TextView`
+- 调方法 `java/lang/String->contains(Ljava/lang/CharSequence;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `not support TCP fastboot` `$` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `not support TCP fastboot` `$` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->N : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->S : Ljava/lang/StringBuilder;`
+- JNI `GetObjectField` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `not support TCP fastboot` `$` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `not support TCP fastboot` `$` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `not support TCP fastboot` `$` `android/widget/TextView`
+- 调方法 `android/widget/TextView->append(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->w : Z`
+- JNI `GetBooleanField` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->J : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->S : Ljava/lang/StringBuilder;`
+- JNI `GetObjectField` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `not support TCP fastboot` `$` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `not support TCP fastboot` `$` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `not support TCP fastboot` `$` `android/widget/TextView`
+- 调方法 `android/widget/TextView->append(Ljava/lang/CharSequence;)V`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->S : Ljava/lang/StringBuilder;`
+- JNI `GetObjectField` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- 调方法 `java/lang/StringBuilder->length()I`
+- JNI `CallIntMethodA` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- 调方法 `java/lang/StringBuilder->delete(II)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `not support TCP fastboot` `android/widget/TextView`
+- 引用类 `androidx/core/widget/NestedScrollView`
+- 强转 `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `not support TCP fastboot` `androidx/core/widget/NestedScrollView` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `not support TCP fastboot` `androidx/core/widget/NestedScrollView` `androidx/core/widget/NestedScrollView`
+- 引用类 `c/c/a/k3`
+- JNI `AllocObject` 参数常量 `not support TCP fastboot` `c/c/a/k3` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `not support TCP fastboot` `c/c/a/k3` `androidx/core/widget/NestedScrollView`
+- 调方法 `c/c/a/k3-><init>(Lcom/didjdk/adbhelper/FastbootActivity;Landroidx/core/widget/NestedScrollView;)V`
+- JNI `CallVoidMethodA` 参数常量 `not support TCP fastboot` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `not support TCP fastboot` `androidx/core/widget/NestedScrollView`
+- 调方法 `android/widget/FrameLayout->post(Ljava/lang/Runnable;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `not support TCP fastboot` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `not support TCP fastboot` `androidx/core/widget/NestedScrollView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->t : Z`
+- JNI `SetBooleanField` 参数常量 `not support TCP fastboot` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `not support TCP fastboot` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `not support TCP fastboot` `androidx/core/widget/NestedScrollView`
+- JNI `NewStringUTF` 参数常量 `#` `androidx/core/widget/NestedScrollView`
+- 调方法 `java/lang/String->contains(Ljava/lang/CharSequence;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `#` `$` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `#` `$` `androidx/core/widget/NestedScrollView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->v : Z`
+- JNI `SetBooleanField` 参数常量 `#` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `#` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `#` `androidx/core/widget/NestedScrollView`
+- JNI `NewStringUTF` 参数常量 `androidx/core/widget/NestedScrollView`
+- 调方法 `b/s/m->H(Landroid/content/Context;Ljava/lang/CharSequence;)V`
+- JNI `CallStaticVoidMethodA` 参数常量 `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `androidx/core/widget/NestedScrollView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->R : Lc/c/a/r3;`
+- JNI `GetObjectField` 参数常量 `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `androidx/core/widget/NestedScrollView`
+- JNI `NewStringUTF` 参数常量 `alias fastboot=` `androidx/core/widget/NestedScrollView`
+- 调方法 `c/a/a/a/a->e(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallStaticObjectMethodA` 参数常量 `alias fastboot=` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `alias fastboot=` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `alias fastboot=` `androidx/core/widget/NestedScrollView`
+- 调方法 `android/app/Activity->getFilesDir()Ljava/io/File;`
+- JNI `CallObjectMethodA` 参数常量 `alias fastboot=` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `alias fastboot=` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `alias fastboot=` `androidx/core/widget/NestedScrollView`
+- 调方法 `java/io/File->getPath()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `alias fastboot=` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `alias fastboot=` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `alias fastboot=` `androidx/core/widget/NestedScrollView`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `alias fastboot=` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `alias fastboot=` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `alias fastboot=` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `alias fastboot=` `androidx/core/widget/NestedScrollView`
+- JNI `NewStringUTF` 参数常量 `/fastboot` `androidx/core/widget/NestedScrollView`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `/fastboot` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `/fastboot` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `/fastboot` `androidx/core/widget/NestedScrollView`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `/fastboot` `$` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `/fastboot` `$` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `/fastboot` `$` `androidx/core/widget/NestedScrollView`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+- 调方法 `b/s/m->J(Landroid/content/Context;)Z`
+- JNI `CallStaticBooleanMethodA` 参数常量 `/fastboot` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `/fastboot` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `/fastboot` `androidx/core/widget/NestedScrollView`
+- JNI `NewStringUTF` 参数常量 `androidx/core/widget/NestedScrollView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->R : Lc/c/a/r3;`
+- JNI `GetObjectField` 参数常量 `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `androidx/core/widget/NestedScrollView`
+- JNI `NewStringUTF` 参数常量 `alias fastboot='` `androidx/core/widget/NestedScrollView`
+- 调方法 `c/a/a/a/a->e(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallStaticObjectMethodA` 参数常量 `alias fastboot='` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `alias fastboot='` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `alias fastboot='` `androidx/core/widget/NestedScrollView`
+- 调方法 `android/app/Activity->getFilesDir()Ljava/io/File;`
+- JNI `CallObjectMethodA` 参数常量 `alias fastboot='` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `alias fastboot='` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `alias fastboot='` `androidx/core/widget/NestedScrollView`
+- 调方法 `java/io/File->getPath()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `alias fastboot='` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `alias fastboot='` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `alias fastboot='` `androidx/core/widget/NestedScrollView`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `alias fastboot='` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `alias fastboot='` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `alias fastboot='` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `alias fastboot='` `androidx/core/widget/NestedScrollView`
+- JNI `NewStringUTF` 参数常量 `/fastboot -s tcp:localhost:5007'` `androidx/core/widget/NestedScrollView`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `/fastboot -s tcp:localhost:5007'` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `/fastboot -s tcp:localhost:5007'` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `/fastboot -s tcp:localhost:5007'` `androidx/core/widget/NestedScrollView`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `/fastboot -s tcp:localhost:5007'` `$` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `/fastboot -s tcp:localhost:5007'` `$` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `/fastboot -s tcp:localhost:5007'` `$` `androidx/core/widget/NestedScrollView`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `/fastboot -s tcp:localhost:5007'` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `/fastboot -s tcp:localhost:5007'` `androidx/core/widget/NestedScrollView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->u : Z`
+- JNI `GetBooleanField` 参数常量 `/fastboot -s tcp:localhost:5007'` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `/fastboot -s tcp:localhost:5007'` `androidx/core/widget/NestedScrollView`
+- 调方法 `b/s/m->H(Landroid/content/Context;Ljava/lang/CharSequence;)V`
+- JNI `CallStaticVoidMethodA` 参数常量 `/fastboot -s tcp:localhost:5007'` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `/fastboot -s tcp:localhost:5007'` `androidx/core/widget/NestedScrollView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->u : Z`
+- JNI `SetBooleanField` 参数常量 `/fastboot -s tcp:localhost:5007'` `androidx/core/widget/NestedScrollView`
+- 调方法 `b/s/m->H(Landroid/content/Context;Ljava/lang/CharSequence;)V`
+- JNI `CallStaticVoidMethodA` 参数常量 `java/lang/NullPointerException` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `androidx/core/widget/NestedScrollView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->B : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `androidx/core/widget/NestedScrollView`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `androidx/core/widget/NestedScrollView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->N : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `androidx/core/widget/NestedScrollView`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity->z(Ljava/lang/String;I)Landroid/text/SpannableString;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `androidx/core/widget/NestedScrollView`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `androidx/core/widget/NestedScrollView`
+- 调方法 `android/widget/TextView->append(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `androidx/core/widget/NestedScrollView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `androidx/core/widget/NestedScrollView`
+
+## `Java_c_c_a_m2_run__`  (15212 字节)
+
+涉及类：`android/app/Activity`、`android/content/SharedPreferences`、`android/content/SharedPreferences$Editor`、`b/s/j`、`b/s/m`、`c/c/a/c2`、`c/c/a/e2`、`c/c/a/f2`、`c/c/a/m2`、`c/c/a/p2`、`c/c/a/s2`、`c/c/a/t2`
+
+Java 级调用：方法引用 84 处、字段引用 5 处、JNI 直调 307 处
+
+- 用字段 `c/c/a/m2->b : Lcom/didjdk/adbhelper/UnlockActivity;`
+- 用字段 `c/c/a/m2->c : Ljava/lang/String;`
+- 用字段 `c/c/a/m2->d : Lb/b/c/i;`
+- 调方法 `java/util/Objects->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;`
+- JNI `NewStringUTF` 参数常量 ` `
+- 引用类 `java/net/URL`
+- JNI `AllocObject` 参数常量 ` ` `java/net/URL`
+- JNI `ExceptionCheck` 参数常量 ` ` `java/net/URL`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 ` ` `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 ` ` `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 ` `
+- JNI `ExceptionCheck` 参数常量 ` `
+- 用字段 `com/didjdk/adbhelper/UnlockActivity->r : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 ` `
+- JNI `ExceptionCheck` 参数常量 ` `
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 ` `
+- JNI `ExceptionCheck` 参数常量 ` `
+- JNI `DeleteLocalRef` 参数常量 ` `
+- JNI `DeleteLocalRef` 参数常量 ` `
+- JNI `NewStringUTF` 参数常量 `/v`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `/v`
+- JNI `ExceptionCheck` 参数常量 `/v`
+- JNI `DeleteLocalRef` 参数常量 `/v`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `/v`
+- JNI `ExceptionCheck` 参数常量 `/v`
+- JNI `DeleteLocalRef` 参数常量 `/v`
+- 调方法 `java/net/URL-><init>(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `/v`
+- JNI `ExceptionCheck` 参数常量 `/v`
+- 调方法 `java/net/URL->openConnection()Ljava/net/URLConnection;`
+- JNI `CallObjectMethodA` 参数常量 `/v`
+- JNI `ExceptionCheck` 参数常量 `/v`
+- JNI `DeleteLocalRef` 参数常量 `/v`
+- 引用类 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- instanceof `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Exception`
+- JNI `NewLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Exception`
+- 调方法 `java/lang/Exception->printStackTrace()V`
+- 引用类 `c/c/a/p2`
+- JNI `AllocObject` 参数常量 `c/c/a/p2`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/p2`
+- 调方法 `c/c/a/p2-><init>(Lcom/didjdk/adbhelper/UnlockActivity;)V`
+- 调方法 `android/app/Activity->runOnUiThread(Ljava/lang/Runnable;)V`
+- 调方法 `java/io/BufferedReader->close()V`
+- instanceof `java/io/IOException`
+- 调方法 `java/io/IOException->printStackTrace()V`
+- instanceof `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable`
+- JNI `NewLocalRef` 参数常量 `java/lang/Throwable`
+- 调方法 `javax/net/ssl/HttpsURLConnection->disconnect()V`
+- 强转 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `NewStringUTF` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->setRequestMethod(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->setConnectTimeout(I)V`
+- JNI `CallVoidMethodA` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->setReadTimeout(I)V`
+- JNI `CallVoidMethodA` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->setDoOutput(Z)V`
+- JNI `CallVoidMethodA` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->setDoInput(Z)V`
+- JNI `CallVoidMethodA` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `POST` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewStringUTF` 参数常量 `Content-Type` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `com/didjdk/adbhelper/UnlockActivity->z(Ljavax/net/ssl/HttpsURLConnection;)V`
+- JNI `CallVoidMethodA` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `c/c/a/z3/f`
+- JNI `AllocObject` 参数常量 `application/x-www-form-urlencoded` `c/c/a/z3/f` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `application/x-www-form-urlencoded` `c/c/a/z3/f` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `c/c/a/z3/f-><init>(I)V`
+- JNI `CallVoidMethodA` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `c/c/a/z3/f->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `application/x-www-form-urlencoded` `java/lang/StringBuilder` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `application/x-www-form-urlencoded` `java/lang/StringBuilder` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `b/s/m->x(Landroid/content/Context;)Ljava/lang/String;`
+- JNI `CallStaticObjectMethodA` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `application/x-www-form-urlencoded` `java/lang/StringBuilder` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `application/x-www-form-urlencoded` `java/lang/StringBuilder` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `application/x-www-form-urlencoded` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewStringUTF` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `b/s/m->m(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallStaticObjectMethodA` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `java/io/BufferedWriter`
+- JNI `AllocObject` 参数常量 `version=10&code=1&msg=` `java/io/BufferedWriter` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=1&msg=` `java/io/BufferedWriter` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=1&msg=` `java/io/BufferedWriter` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `java/io/OutputStreamWriter`
+- JNI `AllocObject` 参数常量 `version=10&code=1&msg=` `java/io/OutputStreamWriter` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->getOutputStream()Ljava/io/OutputStream;`
+- JNI `CallObjectMethodA` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- 用字段 `java/nio/charset/StandardCharsets->UTF_8 : Ljava/nio/charset/Charset;`
+- JNI `GetStaticObjectField` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/OutputStreamWriter-><init>(Ljava/io/OutputStream;Ljava/nio/charset/Charset;)V`
+- JNI `CallVoidMethodA` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/BufferedWriter-><init>(Ljava/io/Writer;)V`
+- JNI `CallVoidMethodA` 参数常量 `version=10&code=1&msg=` `$` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=1&msg=` `$` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/BufferedWriter->write(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `version=10&code=1&msg=` `$` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=1&msg=` `$` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/BufferedWriter->flush()V`
+- JNI `CallVoidMethodA` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/BufferedWriter->close()V`
+- JNI `CallVoidMethodA` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->getResponseCode()I`
+- JNI `CallIntMethodA` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->getInputStream()Ljava/io/InputStream;`
+- JNI `CallObjectMethodA` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `java/io/BufferedReader`
+- JNI `AllocObject` 参数常量 `version=10&code=1&msg=` `java/io/BufferedReader` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=1&msg=` `java/io/BufferedReader` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `java/io/InputStreamReader`
+- JNI `AllocObject` 参数常量 `version=10&code=1&msg=` `java/io/InputStreamReader` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/InputStreamReader-><init>(Ljava/io/InputStream;)V`
+- JNI `CallVoidMethodA` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/BufferedReader-><init>(Ljava/io/Reader;)V`
+- JNI `CallVoidMethodA` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=1&msg=` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `java/lang/StringBuilder`
+- JNI `DeleteLocalRef` 参数常量 `version=10&code=1&msg=` `java/lang/StringBuilder` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `c/c/a/s2`
+- JNI `AllocObject` 参数常量 `c/c/a/s2` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/s2` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `c/c/a/s2-><init>(Lcom/didjdk/adbhelper/UnlockActivity;)V`
+- JNI `AllocObject` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- 引用类 `c/c/a/f2`
+- JNI `AllocObject` 参数常量 `c/c/a/f2` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/f2` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `c/c/a/f2-><init>(Lcom/didjdk/adbhelper/UnlockActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- 调方法 `android/app/Activity->runOnUiThread(Ljava/lang/Runnable;)V`
+- JNI `CallVoidMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- instanceof `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Exception` `javax/net/ssl/HttpsURLConnection`
+- instanceof `java/lang/Throwable`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/BufferedReader->readLine()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `org/json/JSONObject`
+- JNI `AllocObject` 参数常量 `java/lang/NullPointerException` `org/json/JSONObject` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `org/json/JSONObject` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `org/json/JSONObject-><init>(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewStringUTF` 参数常量 `result_code` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `org/json/JSONObject->optInt(Ljava/lang/String;)I`
+- JNI `CallIntMethodA` 参数常量 `result_code` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `result_code` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `result_code` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewStringUTF` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `org/json/JSONObject->optString(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `c/c/a/e2`
+- JNI `AllocObject` 参数常量 `result` `c/c/a/e2` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `result` `c/c/a/e2` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `c/c/a/e2-><init>(Lcom/didjdk/adbhelper/UnlockActivity;Ljava/lang/String;)V`
+- JNI `DeleteLocalRef` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `result` `java/lang/StringBuilder` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `result` `java/lang/StringBuilder` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `b/s/m->x(Landroid/content/Context;)Ljava/lang/String;`
+- JNI `CallStaticObjectMethodA` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `b/s/m->K(Ljava/lang/String;Ljava/lang/String;)Z`
+- JNI `CallStaticBooleanMethodA` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `b/s/j->a(Landroid/content/Context;)Landroid/content/SharedPreferences;`
+- JNI `CallStaticObjectMethodA` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `android/content/SharedPreferences->edit()Landroid/content/SharedPreferences$Editor;`
+- JNI `CallObjectMethodA` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `result` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewStringUTF` 参数常量 `verify_code` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `android/content/SharedPreferences$Editor->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;`
+- JNI `CallObjectMethodA` 参数常量 `verify_code` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `verify_code` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `verify_code` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `android/content/SharedPreferences$Editor->apply()V`
+- JNI `CallVoidMethodA` 参数常量 `verify_code` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `verify_code` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `b/s/j->a(Landroid/content/Context;)Landroid/content/SharedPreferences;`
+- JNI `CallStaticObjectMethodA` 参数常量 `verify_code` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `verify_code` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `verify_code` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `android/content/SharedPreferences->edit()Landroid/content/SharedPreferences$Editor;`
+- JNI `CallObjectMethodA` 参数常量 `verify_code` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `verify_code` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `verify_code` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `verify_code` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewStringUTF` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `android/content/SharedPreferences$Editor->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;`
+- JNI `CallObjectMethodA` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `android/content/SharedPreferences$Editor->apply()V`
+- JNI `DeleteLocalRef` 参数常量 `payment` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `c/c/a/c2`
+- JNI `AllocObject` 参数常量 `c/c/a/c2` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/c2` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `c/c/a/c2-><init>(Lcom/didjdk/adbhelper/UnlockActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- 调方法 `b/s/j->a(Landroid/content/Context;)Landroid/content/SharedPreferences;`
+- JNI `CallStaticObjectMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- 调方法 `android/content/SharedPreferences->edit()Landroid/content/SharedPreferences$Editor;`
+- JNI `CallObjectMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `NewStringUTF` 参数常量 `signed_id` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `android/content/SharedPreferences$Editor->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `android/content/SharedPreferences$Editor->apply()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `com/didjdk/adbhelper/UnlockActivity->y(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `c/c/a/t2`
+- JNI `AllocObject` 参数常量 `java/lang/NullPointerException` `c/c/a/t2` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `c/c/a/t2` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `c/c/a/t2-><init>(Lcom/didjdk/adbhelper/UnlockActivity;Lb/b/c/i;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `android/app/Activity->runOnUiThread(Ljava/lang/Runnable;)V`
+- JNI `CallVoidMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `NewLocalRef` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/BufferedReader->close()V`
+- JNI `CallVoidMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionOccurred` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionClear` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- instanceof `java/io/IOException`
+- 调方法 `java/io/IOException->printStackTrace()V`
+- JNI `CallVoidMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- instanceof `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Exception` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Exception` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Exception` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- instanceof `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Throwable` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/BufferedReader->close()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- instanceof `java/io/IOException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/io/IOException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/IOException->printStackTrace()V`
+- JNI `CallVoidMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->disconnect()V`
+- JNI `CallVoidMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `Throw` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `Throw` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- instanceof `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Throwable` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Throwable` `javax/net/ssl/HttpsURLConnection`
+
+## `Java_c_c_a_r3_a__`  (7464 字节)
+
+涉及类：`android/os/Handler`、`android/os/Message`、`c/c/a/r3`、`java/io/DataInputStream`、`java/io/IOException`、`java/lang/Byte`、`java/lang/String`、`java/lang/StringBuilder`、`java/util/ArrayList`
+
+Java 级调用：方法引用 26 处、字段引用 21 处、JNI 直调 148 处
+
+- 用字段 `c/c/a/r3->c : Ljava/io/DataInputStream;`
+- 调方法 `java/io/DataInputStream->available()I`
+- JNI `NewStringUTF` 参数常量 `utf-8`
+- 用字段 `c/c/a/r3->c : Ljava/io/DataInputStream;`
+- 调方法 `java/io/DataInputStream->available()I`
+- 用字段 `c/c/a/r3->c : Ljava/io/DataInputStream;`
+- 调方法 `java/io/DataInputStream->available()I`
+- 用字段 `c/c/a/r3->c : Ljava/io/DataInputStream;`
+- 调方法 `java/io/DataInputStream->read([B)I`
+- 用字段 `c/c/a/r3->f : Ljava/util/ArrayList;`
+- 调方法 `java/lang/Byte->valueOf(B)Ljava/lang/Byte;`
+- 调方法 `java/util/ArrayList->add(Ljava/lang/Object;)Z`
+- 用字段 `c/c/a/r3->f : Ljava/util/ArrayList;`
+- 调方法 `java/util/ArrayList->size()I`
+- 用字段 `c/c/a/r3->f : Ljava/util/ArrayList;`
+- 调方法 `java/util/ArrayList->size()I`
+- 用字段 `c/c/a/r3->f : Ljava/util/ArrayList;`
+- 调方法 `java/util/ArrayList->get(I)Ljava/lang/Object;`
+- 引用类 `java/lang/Byte`
+- 强转 `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Byte` `java/lang/Byte`
+- 调方法 `java/lang/Byte->byteValue()B`
+- JNI `CallByteMethodA` 参数常量 `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Byte`
+- 用字段 `c/c/a/r3->f : Ljava/util/ArrayList;`
+- JNI `GetObjectField` 参数常量 `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Byte`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Byte`
+- 调方法 `java/util/ArrayList->clear()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Byte`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Byte`
+- 引用类 `java/lang/String`
+- JNI `AllocObject` 参数常量 `java/lang/String` `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String` `java/lang/Byte`
+- 调方法 `java/lang/String-><init>([BLjava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Byte`
+- 用字段 `c/c/a/r3->j : Landroid/os/Handler;`
+- JNI `GetObjectField` 参数常量 `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Byte`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Byte`
+- 调方法 `android/os/Handler->obtainMessage()Landroid/os/Message;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Byte`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Byte`
+- 用字段 `android/os/Message->what : I`
+- JNI `SetIntField` 参数常量 `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Byte`
+- 用字段 `android/os/Message->obj : Ljava/lang/Object;`
+- JNI `SetObjectField` 参数常量 `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Byte`
+- 用字段 `c/c/a/r3->j : Landroid/os/Handler;`
+- JNI `GetObjectField` 参数常量 `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Byte`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Byte`
+- 调方法 `android/os/Handler->sendMessage(Landroid/os/Message;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Byte`
+- 用字段 `c/c/a/r3->d : Ljava/io/DataInputStream;`
+- JNI `GetObjectField` 参数常量 `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Byte`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Byte`
+- 调方法 `java/io/DataInputStream->available()I`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Byte`
+- JNI `NewLocalRef` 参数常量 `java/lang/Byte`
+- JNI `CallIntMethodA` 参数常量 `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Byte`
+- 用字段 `c/c/a/r3->j : Landroid/os/Handler;`
+- JNI `GetObjectField` 参数常量 `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Byte`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Byte`
+- 调方法 `android/os/Handler->obtainMessage()Landroid/os/Message;`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException` `java/lang/Byte`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException` `java/lang/Byte`
+- instanceof `java/io/IOException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/io/IOException` `java/lang/Byte`
+- 调方法 `java/io/IOException->printStackTrace()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `Throw` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `NullPointerException` `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `java/lang/Byte`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException` `java/lang/Byte`
+- 用字段 `android/os/Message->what : I`
+- JNI `SetIntField` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- 用字段 `c/c/a/r3->d : Ljava/io/DataInputStream;`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- 调方法 `java/io/DataInputStream->available()I`
+- JNI `CallIntMethodA` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- 用字段 `c/c/a/r3->d : Ljava/io/DataInputStream;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- 调方法 `java/io/DataInputStream->available()I`
+- JNI `CallIntMethodA` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `NewByteArray` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- 用字段 `c/c/a/r3->d : Ljava/io/DataInputStream;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- 调方法 `java/io/DataInputStream->read([B)I`
+- JNI `CallIntMethodA` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/NullPointerException` `java/lang/StringBuilder` `java/lang/Byte`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- 引用类 `java/lang/String`
+- JNI `AllocObject` 参数常量 `java/lang/NullPointerException` `java/lang/String` `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/String` `java/lang/Byte`
+- 调方法 `java/lang/String-><init>([BLjava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Byte`
+- 用字段 `android/os/Message->obj : Ljava/lang/Object;`
+- JNI `SetObjectField` 参数常量 `java/lang/NegativeArraySizeException` `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NegativeArraySizeException` `java/lang/Byte`
+- 用字段 `c/c/a/r3->j : Landroid/os/Handler;`
+- JNI `GetObjectField` 参数常量 `java/lang/NegativeArraySizeException` `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NegativeArraySizeException` `java/lang/Byte`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NegativeArraySizeException` `java/lang/Byte`
+- 调方法 `android/os/Handler->sendMessage(Landroid/os/Message;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `java/lang/NegativeArraySizeException` `java/lang/Byte`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NegativeArraySizeException` `java/lang/Byte`
+
+## `Java_c_c_a_r3_b__`  (7176 字节)
+
+涉及类：`android/os/Handler`、`android/os/Message`、`c/c/a/r3`、`java/io/DataInputStream`、`java/io/IOException`、`java/lang/String`、`java/lang/StringBuilder`
+
+Java 级调用：方法引用 29 处、字段引用 16 处、JNI 直调 144 处
+
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionClear` 参数常量 `java/lang/StringBuilder`
+- instanceof `java/io/IOException`
+- JNI `DeleteLocalRef` 参数常量 `java/io/IOException`
+- 调方法 `java/io/IOException->printStackTrace()V`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- 用字段 `c/c/a/r3->c : Ljava/io/DataInputStream;`
+- 调方法 `java/io/DataInputStream->available()I`
+- 用字段 `c/c/a/r3->d : Ljava/io/DataInputStream;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 调方法 `java/io/DataInputStream->available()I`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 用字段 `c/c/a/r3->c : Ljava/io/DataInputStream;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 调方法 `java/io/DataInputStream->available()I`
+- JNI `CallIntMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 用字段 `c/c/a/r3->c : Ljava/io/DataInputStream;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 调方法 `java/io/DataInputStream->available()I`
+- JNI `CallIntMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- JNI `NewByteArray` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 用字段 `c/c/a/r3->c : Ljava/io/DataInputStream;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 调方法 `java/io/DataInputStream->read([B)I`
+- JNI `CallIntMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 引用类 `java/lang/String`
+- JNI `AllocObject` 参数常量 `java/lang/NullPointerException` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/String`
+- 调方法 `java/lang/String-><init>([BLjava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 用字段 `c/c/a/r3->j : Landroid/os/Handler;`
+- JNI `CallIntMethodA` 参数常量 `java/lang/NegativeArraySizeException` `negative array size`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NegativeArraySizeException` `negative array size`
+- 用字段 `c/c/a/r3->j : Landroid/os/Handler;`
+- JNI `GetObjectField` 参数常量 `java/lang/NegativeArraySizeException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NegativeArraySizeException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NegativeArraySizeException`
+- 调方法 `android/os/Handler->obtainMessage()Landroid/os/Message;`
+- JNI `GetObjectField` 参数常量 `java/lang/NegativeArraySizeException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NegativeArraySizeException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NegativeArraySizeException`
+- 调方法 `android/os/Handler->obtainMessage()Landroid/os/Message;`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/r3` `NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r3` `NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/r3` `NullPointerException`
+- 用字段 `android/os/Message->what : I`
+- 用字段 `android/os/Message->what : I`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- 用字段 `c/c/a/r3->d : Ljava/io/DataInputStream;`
+- 调方法 `java/io/DataInputStream->available()I`
+- 用字段 `c/c/a/r3->d : Ljava/io/DataInputStream;`
+- 调方法 `java/io/DataInputStream->available()I`
+- 用字段 `c/c/a/r3->d : Ljava/io/DataInputStream;`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/r3`
+- 调方法 `java/io/DataInputStream->read([B)I`
+- JNI `CallIntMethodA` 参数常量 `c/c/a/r3`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r3`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/r3`
+- 引用类 `java/lang/String`
+- JNI `AllocObject` 参数常量 `c/c/a/r3` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r3` `java/lang/String`
+- 调方法 `java/lang/String-><init>([BLjava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `c/c/a/r3`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r3`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/r3`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r3`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/r3`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r3`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/r3`
+- 用字段 `android/os/Message->obj : Ljava/lang/Object;`
+- 引用类 `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- 用字段 `android/os/Message->obj : Ljava/lang/Object;`
+- JNI `SetObjectField` 参数常量 `c/c/a/r3`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r3`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/r3`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `c/c/a/r3` `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r3` `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `c/c/a/r3`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r3`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/r3`
+- JNI `NewStringUTF` 参数常量 `TT: stdErr: `
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `TT: stdErr: `
+- JNI `ExceptionCheck` 参数常量 `TT: stdErr: `
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/r3`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/r3`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r3`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/r3`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/r3`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r3`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/r3`
+- 用字段 `c/c/a/r3->j : Landroid/os/Handler;`
+- JNI `GetObjectField` 参数常量 `c/c/a/r3`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r3`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/r3`
+- 调方法 `android/os/Handler->sendMessage(Landroid/os/Message;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `c/c/a/r3` `@`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r3` `@`
+- JNI `AllocObject` 参数常量 `java/lang/NegativeArraySizeException` `negative array size`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NegativeArraySizeException` `negative array size`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `c/c/a/r3` `NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r3` `NullPointerException`
+- JNI `NewStringUTF` 参数常量 `TT: stdOUT: ` `NullPointerException`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/r3`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r3`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/r3`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/r3`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r3`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/r3`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/r3`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r3`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/r3`
+- 用字段 `c/c/a/r3->j : Landroid/os/Handler;`
+- JNI `GetObjectField` 参数常量 `c/c/a/r3`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r3`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/r3`
+- 调方法 `android/os/Handler->sendMessage(Landroid/os/Message;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `c/c/a/r3` `@`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r3` `@`
+
+## `Java_c_c_a_r3_c__Ljava_lang_String_2`  (1924 字节)
+
+涉及类：`c/c/a/r3`、`java/io/DataOutputStream`、`java/io/IOException`、`java/lang/String`、`java/lang/StringBuilder`
+
+Java 级调用：方法引用 8 处、字段引用 2 处、JNI 直调 38 处
+
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionClear` 参数常量 `java/lang/StringBuilder`
+- instanceof `java/io/IOException`
+- JNI `DeleteLocalRef` 参数常量 `java/io/IOException`
+- 调方法 `java/io/IOException->printStackTrace()V`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- 用字段 `c/c/a/r3->b : Ljava/io/DataOutputStream;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `NewStringUTF` 参数常量 `utf-8` `NullPointerException`
+- 调方法 `java/lang/String->getBytes(Ljava/lang/String;)[B`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- 调方法 `java/io/DataOutputStream->write([B)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- 用字段 `c/c/a/r3->b : Ljava/io/DataOutputStream;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 调方法 `java/io/DataOutputStream->flush()V`
+
+## `Java_c_c_a_r3_d__`  (1536 字节)
+
+涉及类：`c/c/a/r3`、`java/io/DataInputStream`、`java/io/DataOutputStream`、`java/io/IOException`、`java/lang/Process`
+
+Java 级调用：方法引用 5 处、字段引用 5 处、JNI 直调 28 处
+
+- 用字段 `c/c/a/r3->g : Z`
+- 用字段 `c/c/a/r3->b : Ljava/io/DataOutputStream;`
+- instanceof `java/io/IOException`
+- JNI `DeleteLocalRef` 参数常量 `java/io/IOException`
+- 调方法 `java/io/IOException->printStackTrace()V`
+- 用字段 `c/c/a/r3->e : Ljava/lang/Process;`
+- JNI `GetObjectField` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 调方法 `java/lang/Process->destroy()V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `Throw` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- 调方法 `java/io/DataOutputStream->close()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 用字段 `c/c/a/r3->d : Ljava/io/DataInputStream;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 调方法 `java/io/DataInputStream->close()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- 用字段 `c/c/a/r3->c : Ljava/io/DataInputStream;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 调方法 `java/io/DataInputStream->close()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+
+## `Java_c_c_a_r3_e__`  (4420 字节)
+
+涉及类：`android/content/Context`、`c/c/a/r3`、`java/io/File`、`java/lang/StringBuilder`
+
+Java 级调用：方法引用 26 处、字段引用 2 处、JNI 直调 97 处
+
+- 用字段 `c/c/a/r3->i : Landroid/content/Context;`
+- 调方法 `android/content/Context->getFilesDir()Ljava/io/File;`
+- 调方法 `java/io/File->getParent()Ljava/lang/String;`
+- 用字段 `c/c/a/r3->i : Landroid/content/Context;`
+- 调方法 `android/content/Context->getFilesDir()Ljava/io/File;`
+- 调方法 `java/io/File->getAbsolutePath()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `NewStringUTF` 参数常量 `chmod 755 `
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `NewStringUTF` 参数常量 `/adb 2>/dev/null`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `NewStringUTF` 参数常量 `alias adb=`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `NewStringUTF` 参数常量 `/adb`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `NewStringUTF` 参数常量 `export HOME=`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `NewStringUTF` 参数常量 `export TMPDIR=`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+
+## `Java_c_c_a_r3_run__`  (1664 字节)
+
+涉及类：`c/c/a/r3`、`java/io/DataInputStream`、`java/lang/Exception`、`java/lang/Thread`
+
+Java 级调用：方法引用 7 处、字段引用 4 处、JNI 直调 27 处
+
+- 调方法 `java/lang/Thread->sleep(J)V`
+- 用字段 `c/c/a/r3->g : Z`
+- 调方法 `java/lang/Thread->sleep(J)V`
+- 用字段 `c/c/a/r3->c : Ljava/io/DataInputStream;`
+- 调方法 `java/io/DataInputStream->available()I`
+- JNI `CallIntMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 用字段 `c/c/a/r3->d : Ljava/io/DataInputStream;`
+- 调方法 `java/io/DataInputStream->available()I`
+- JNI `CallIntMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 用字段 `c/c/a/r3->h : Z`
+- 调方法 `c/c/a/r3->b()V`
+- 调方法 `c/c/a/r3->a()V`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- instanceof `java/lang/InterruptedException`
+- instanceof `java/io/IOException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/io/IOException`
+- 调方法 `java/lang/Exception->printStackTrace()V`
+- JNI `Throw` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+
+## `Java_c_c_a_s3_run__`  (2168 字节)
+
+涉及类：`c/a/a/a/a`、`c/c/a/s3`、`c/c/a/v3`、`com/didjdk/adbhelper/ConnectActivity`、`java/lang/InterruptedException`、`java/lang/StringBuilder`、`java/lang/Thread`
+
+Java 级调用：方法引用 6 处、字段引用 8 处、JNI 直调 45 处
+
+- 调方法 `java/lang/Thread->sleep(J)V`
+- instanceof `java/lang/InterruptedException`
+- 调方法 `java/lang/InterruptedException->printStackTrace()V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `Throw` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 用字段 `c/c/a/s3->b : Lc/c/a/v3;`
+- 用字段 `c/c/a/v3->h : Lc/c/a/r3;`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- 用字段 `c/c/a/s3->b : Lc/c/a/v3;`
+- 用字段 `c/c/a/v3->i : Lcom/didjdk/adbhelper/ConnectActivity;`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->w : Ljava/lang/String;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `NewStringUTF` 参数常量 `connect localhost:5008 2>&1;echo `
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 用字段 `c/c/a/s3->b : Lc/c/a/v3;`
+- 用字段 `c/c/a/v3->i : Lcom/didjdk/adbhelper/ConnectActivity;`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->U : Ljava/lang/String;`
+- 调方法 `c/a/a/a/a->g(Ljava/lang/StringBuilder;Ljava/lang/String;Lc/c/a/r3;)V`
+
+## `Java_c_c_a_x3_g0_G0__`  (328 字节)
+
+涉及类：`androidx/fragment/app/Fragment`
+
+Java 级调用：方法引用 1 处、字段引用 0 处、JNI 直调 3 处
+
+- 调方法 `androidx/fragment/app/Fragment->h()Lb/m/b/e;`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 引用类 `com/didjdk/adbhelper/MainActivity`
+- 强转 `com/didjdk/adbhelper/MainActivity`
+- JNI `ExceptionCheck` 参数常量 `com/didjdk/adbhelper/MainActivity` `com/didjdk/adbhelper/MainActivity`
+
+## `Java_c_c_a_x3_i0_p_c__Lc_c_a_r3_2`  (3936 字节)
+
+涉及类：`c/a/a/a/a`、`c/c/a/x3/i0/p`、`java/lang/StringBuilder`
+
+Java 级调用：方法引用 16 处、字段引用 10 处、JNI 直调 85 处
+
+- 用字段 `c/c/a/x3/i0/p->o : Z`
+- 用字段 `c/c/a/x3/i0/p->s : Z`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- 用字段 `c/c/a/x3/i0/p->j : Ljava/lang/String;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `NewStringUTF` 参数常量 `shell pm list packages -f -e -s;echo `
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 用字段 `c/c/a/x3/i0/p->c : Ljava/lang/String;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `NewStringUTF` 参数常量 `;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 用字段 `c/c/a/x3/i0/p->j : Ljava/lang/String;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `NewStringUTF` 参数常量 `shell pm list packages -f -e -3;echo `
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 用字段 `c/c/a/x3/i0/p->d : Ljava/lang/String;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 用字段 `c/c/a/x3/i0/p->j : Ljava/lang/String;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `NewStringUTF` 参数常量 `shell pm list packages -f -d -s;echo `
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 用字段 `c/c/a/x3/i0/p->e : Ljava/lang/String;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 用字段 `c/c/a/x3/i0/p->j : Ljava/lang/String;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `NewStringUTF` 参数常量 `shell pm list packages -f -d -3;echo `
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 用字段 `c/c/a/x3/i0/p->f : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 调方法 `c/a/a/a/a->g(Ljava/lang/StringBuilder;Ljava/lang/String;Lc/c/a/r3;)V`
+
+## `Java_c_c_a_z3_a_a__Ljava_lang_String_2`  (1216 字节)
+
+涉及类：`android/util/Base64`、`c/c/a/z3/a`、`java/lang/Exception`、`java/lang/String`、`java/nio/charset/StandardCharsets`、`javax/crypto/Cipher`
+
+Java 级调用：方法引用 4 处、字段引用 2 处、JNI 直调 23 处
+
+- 调方法 `android/util/Base64->decode(Ljava/lang/String;I)[B`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 引用类 `java/lang/String`
+- JNI `AllocObject` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- 用字段 `c/c/a/z3/a->a : Ljavax/crypto/Cipher;`
+- 调方法 `javax/crypto/Cipher->doFinal([B)[B`
+- 用字段 `java/nio/charset/StandardCharsets->UTF_8 : Ljava/nio/charset/Charset;`
+- 调方法 `java/lang/String-><init>([BLjava/nio/charset/Charset;)V`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- instanceof `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Exception`
+- 调方法 `java/lang/Exception->printStackTrace()V`
+
+## `Java_c_c_a_z3_a_b__Landroid_content_Context_2`  (1844 字节)
+
+涉及类：`android/content/Context`、`c/c/a/z3/a`、`java/lang/String`、`java/nio/charset/StandardCharsets`、`javax/crypto/Cipher`、`javax/crypto/spec/IvParameterSpec`、`javax/crypto/spec/SecretKeySpec`
+
+Java 级调用：方法引用 7 处、字段引用 4 处、JNI 直调 36 处
+
+- 调方法 `android/content/Context->getPackageName()Ljava/lang/String;`
+- 调方法 `java/lang/String->substring(II)Ljava/lang/String;`
+- 用字段 `java/nio/charset/StandardCharsets->UTF_8 : Ljava/nio/charset/Charset;`
+- 调方法 `java/lang/String->getBytes(Ljava/nio/charset/Charset;)[B`
+- 引用类 `javax/crypto/spec/SecretKeySpec`
+- JNI `AllocObject` 参数常量 `javax/crypto/spec/SecretKeySpec`
+- JNI `ExceptionCheck` 参数常量 `javax/crypto/spec/SecretKeySpec`
+- JNI `NewStringUTF` 参数常量 `AES` `javax/crypto/spec/SecretKeySpec`
+- 调方法 `javax/crypto/spec/SecretKeySpec-><init>([BLjava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 用字段 `c/c/a/z3/a->a : Ljavax/crypto/Cipher;`
+- 用字段 `c/c/a/z3/a->b : I`
+- 引用类 `javax/crypto/spec/IvParameterSpec`
+- JNI `AllocObject` 参数常量 `javax/crypto/spec/IvParameterSpec`
+- JNI `ExceptionCheck` 参数常量 `javax/crypto/spec/IvParameterSpec`
+- 用字段 `c/c/a/z3/a->a : Ljavax/crypto/Cipher;`
+- 调方法 `javax/crypto/Cipher->getBlockSize()I`
+- 调方法 `javax/crypto/spec/IvParameterSpec-><init>([B)V`
+- 调方法 `javax/crypto/Cipher->init(ILjava/security/Key;Ljava/security/spec/AlgorithmParameterSpec;)V`
+
+## `Java_c_c_a_z3_f_a__Ljava_lang_String_2`  (2788 字节)
+
+涉及类：`c/a/a/a/a`、`c/c/a/z3/f`、`java/lang/String`、`java/lang/StringBuilder`
+
+Java 级调用：方法引用 18 处、字段引用 0 处、JNI 直调 54 处
+
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- 调方法 `c/c/a/z3/f->b()Ljava/lang/String;`
+- 调方法 `java/lang/String->toUpperCase()Ljava/lang/String;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `c/c/a/z3/f->b()Ljava/lang/String;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `NewStringUTF` 参数常量 `QWERTYUIOPASDFGHJKLZXCVBNM`
+- 调方法 `c/a/a/a/a->e(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/String->toLowerCase()Ljava/lang/String;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- 调方法 `java/lang/String->charAt(I)C`
+- 调方法 `java/lang/String->indexOf(I)I`
+- 调方法 `java/lang/String->charAt(I)C`
+- 调方法 `java/lang/StringBuilder->append(C)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/String->length()I`
+- JNI `CallIntMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+
+## `Java_c_c_a_z3_f_b__`  (664 字节)
+
+涉及类：`java/lang/StringBuilder`
+
+Java 级调用：方法引用 3 处、字段引用 0 处、JNI 直调 10 处
+
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 调方法 `java/lang/StringBuilder->append(C)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+
+## `Java_c_c_a_z3_f_toString__`  (380 字节)
+
+涉及类：`c/c/a/z3/f`、`java/lang/StringBuilder`
+
+Java 级调用：方法引用 1 处、字段引用 1 处、JNI 直调 6 处
+
+- 用字段 `c/c/a/z3/f->a : Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+
+## `Java_c_c_a_z3_g_a__Ljava_lang_String_2`  (9924 字节)
+
+涉及类：`android/os/Build$VERSION`、`c/c/a/z3/b`、`c/c/a/z3/c`、`c/c/a/z3/e`、`c/c/a/z3/f`、`c/c/a/z3/g`、`java/io/File`、`java/lang/Boolean`、`java/lang/Class`、`java/lang/Exception`、`java/lang/Integer`、`java/lang/Object`
+
+Java 级调用：方法引用 39 处、字段引用 12 处、JNI 直调 213 处
+
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `NewStringUTF` 参数常量 `jrhss`
+- 调方法 `c/c/a/z3/f->a(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallStaticObjectMethodA` 参数常量 `jrhss`
+- JNI `ExceptionCheck` 参数常量 `jrhss`
+- JNI `DeleteLocalRef` 参数常量 `jrhss`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `jrhss`
+- JNI `ExceptionCheck` 参数常量 `jrhss`
+- JNI `DeleteLocalRef` 参数常量 `jrhss`
+- JNI `DeleteLocalRef` 参数常量 `jrhss`
+- JNI `NewStringUTF` 参数常量 ` -u $(`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 ` -u $(`
+- JNI `ExceptionCheck` 参数常量 ` -u $(`
+- JNI `DeleteLocalRef` 参数常量 ` -u $(`
+- JNI `DeleteLocalRef` 参数常量 ` -u $(`
+- JNI `NewStringUTF` 参数常量 `bpikzh`
+- 调方法 `c/c/a/z3/f->a(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallStaticObjectMethodA` 参数常量 `bpikzh`
+- JNI `ExceptionCheck` 参数常量 `bpikzh`
+- JNI `DeleteLocalRef` 参数常量 `bpikzh`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `bpikzh`
+- JNI `ExceptionCheck` 参数常量 `bpikzh`
+- JNI `DeleteLocalRef` 参数常量 `bpikzh`
+- JNI `DeleteLocalRef` 参数常量 `bpikzh`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- 引用类 `c/c/a/z3/b`
+- JNI `AllocObject` 参数常量 `c/c/a/z3/b`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/z3/b`
+- 用字段 `c/c/a/z3/g->b : Ljava/lang/String;`
+- JNI `GetStaticObjectField` 参数常量 `c/c/a/z3/b`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/z3/b`
+- JNI `ExceptionOccurred` 参数常量 `c/c/a/z3/b`
+- JNI `ExceptionClear` 参数常量 `c/c/a/z3/b`
+- instanceof `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Exception`
+- 调方法 `java/lang/Exception->printStackTrace()V`
+- JNI `Throw` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- 调方法 `c/c/a/z3/b-><init>(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 用字段 `c/c/a/z3/b->b : I`
+- JNI `GetIntField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 用字段 `c/c/a/z3/b->a : Ljava/lang/Class;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException`
+- instanceof `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Exception`
+- 调方法 `java/lang/Exception->printStackTrace()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- JNI `NewLocalRef` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 用字段 `c/c/a/z3/g->c : Ljava/lang/String;`
+- JNI `GetStaticObjectField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 引用类 `java/lang/Class`
+- JNI `NewObjectArray` 参数常量 `java/lang/NullPointerException` `java/lang/Class`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Class`
+- 引用类 `java/io/File`
+- JNI `NewLocalRef` 参数常量 `java/lang/NullPointerException` `java/io/File`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/io/File`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/io/File`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/io/File`
+- 用字段 `java/lang/Integer->TYPE : Ljava/lang/Class;`
+- JNI `GetStaticObjectField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 调方法 `c/c/a/z3/b->a(Ljava/lang/String;[Ljava/lang/Class;)Lc/c/a/z3/e;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 引用类 `java/lang/Object`
+- JNI `NewObjectArray` 参数常量 `java/lang/NullPointerException` `java/lang/Object`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Object`
+- 引用类 `java/io/File`
+- JNI `AllocObject` 参数常量 `java/lang/NullPointerException` `java/io/File`
+- 调方法 `java/io/File-><init>(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 调方法 `java/lang/Integer->valueOf(I)Ljava/lang/Integer;`
+- JNI `CallStaticObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `Throw` 参数常量 `java/lang/NullPointerException`
+- 引用类 `java/lang/Class`
+- JNI `NewObjectArray` 参数常量 `java/lang/NullPointerException` `java/lang/Class`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Class`
+- 调方法 `java/lang/Class->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 引用类 `java/lang/Object`
+- JNI `NewObjectArray` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- 调方法 `java/lang/reflect/Constructor->newInstance([Ljava/lang/Object;)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- 调方法 `c/c/a/z3/e->a(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 用字段 `android/os/Build$VERSION->SDK_INT : I`
+- JNI `GetStaticIntField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 用字段 `c/c/a/z3/g->d : Ljava/lang/String;`
+- JNI `GetStaticObjectField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 引用类 `java/lang/Class`
+- JNI `NewObjectArray` 参数常量 `java/lang/NullPointerException` `java/lang/Class`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Class`
+- 调方法 `java/lang/Object->getClass()Ljava/lang/Class;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 用字段 `java/lang/Boolean->TYPE : Ljava/lang/Class;`
+- JNI `GetStaticObjectField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 调方法 `c/c/a/z3/b->a(Ljava/lang/String;[Ljava/lang/Class;)Lc/c/a/z3/e;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 引用类 `java/lang/Object`
+- JNI `NewObjectArray` 参数常量 `java/lang/NullPointerException` `java/lang/Object`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Object`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Object`
+- 用字段 `java/lang/Boolean->TRUE : Ljava/lang/Boolean;`
+- JNI `GetStaticObjectField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 调方法 `c/c/a/z3/e->a(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 调方法 `java/lang/Object->getClass()Ljava/lang/Class;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 用字段 `c/c/a/z3/g->e : Ljava/lang/String;`
+- JNI `GetStaticObjectField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 引用类 `c/c/a/z3/c`
+- JNI `AllocObject` 参数常量 `java/lang/NullPointerException` `c/c/a/z3/c`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `c/c/a/z3/c`
+- 调方法 `c/c/a/z3/c-><init>(Ljava/lang/Class;Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 调方法 `c/c/a/z3/c->a(Ljava/lang/Object;)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 调方法 `c/c/a/z3/c->b(Ljava/lang/Object;)I`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- 用字段 `c/c/a/z3/g->d : Ljava/lang/String;`
+- JNI `GetStaticObjectField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 引用类 `java/lang/Class`
+- JNI `NewObjectArray` 参数常量 `java/lang/NullPointerException` `java/lang/Class`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Class`
+- 调方法 `java/lang/Object->getClass()Ljava/lang/Class;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 调方法 `c/c/a/z3/b->a(Ljava/lang/String;[Ljava/lang/Class;)Lc/c/a/z3/e;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 引用类 `java/lang/Object`
+- JNI `NewObjectArray` 参数常量 `java/lang/NullPointerException` `java/lang/Object`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Object`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Object`
+- 调方法 `java/lang/Integer->valueOf(I)Ljava/lang/Integer;`
+- JNI `CallStaticObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 调方法 `c/c/a/z3/e->a(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 调方法 `c/c/a/z3/c->c(Ljava/lang/Object;)I`
+- JNI `CallStaticIntMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `CallStaticIntMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 用字段 `c/c/a/z3/g->a : I`
+- JNI `GetStaticIntField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/NullPointerException` `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- JNI `NewStringUTF` 参数常量 `cvpi`
+- 调方法 `c/c/a/z3/f->a(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallStaticObjectMethodA` 参数常量 `cvpi`
+- JNI `ExceptionCheck` 参数常量 `cvpi`
+- JNI `DeleteLocalRef` 参数常量 `cvpi`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `cvpi`
+- JNI `ExceptionCheck` 参数常量 `cvpi`
+- JNI `DeleteLocalRef` 参数常量 `cvpi`
+- JNI `DeleteLocalRef` 参数常量 `cvpi`
+- JNI `NewStringUTF` 参数常量 ` `
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 ` `
+- JNI `ExceptionCheck` 参数常量 ` `
+- JNI `DeleteLocalRef` 参数常量 ` `
+- JNI `DeleteLocalRef` 参数常量 ` `
+- 引用类 `c/c/a/z3/f`
+- JNI `AllocObject` 参数常量 ` ` `c/c/a/z3/f`
+- JNI `ExceptionCheck` 参数常量 ` ` `c/c/a/z3/f`
+- 调方法 `c/c/a/z3/f-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 ` `
+- JNI `ExceptionCheck` 参数常量 ` `
+- 调方法 `c/c/a/z3/f->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 ` `
+- JNI `ExceptionCheck` 参数常量 ` `
+- JNI `DeleteLocalRef` 参数常量 ` `
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 ` `
+- JNI `ExceptionCheck` 参数常量 ` `
+- JNI `DeleteLocalRef` 参数常量 ` `
+- JNI `DeleteLocalRef` 参数常量 ` `
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `NewStringUTF` 参数常量 `utf-8`
+- 调方法 `java/lang/String->getBytes(Ljava/lang/String;)[B`
+- JNI `CallObjectMethodA` 参数常量 `utf-8` `@`
+- JNI `ExceptionCheck` 参数常量 `utf-8` `@`
+- JNI `DeleteLocalRef` 参数常量 `utf-8` `@`
+
+## `Java_com_didjdk_adbhelper_AboutActivity_onCreate__Landroid_os_Bundle_2`  (2000 字节)
+
+涉及类：`android/view/View`、`android/widget/TextView`、`b/b/c/a`、`b/b/c/j`、`c/c/a/a`、`c/c/a/y2`、`com/didjdk/adbhelper/AboutActivity$a`
+
+Java 级调用：方法引用 12 处、字段引用 0 处、JNI 直调 37 处
+
+- 调方法 `c/c/a/y2->onCreate(Landroid/os/Bundle;)V`
+- 调方法 `b/b/c/j->setContentView(I)V`
+- 调方法 `b/b/c/j->r()Lb/b/c/a;`
+- 调方法 `b/b/c/a->m(Z)V`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 引用类 `android/widget/TextView`
+- 强转 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView` `android/widget/TextView`
+- JNI `NewStringUTF` 参数常量 `1.2.9` `android/widget/TextView` `android/widget/TextView`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `@` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `@` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `@` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `@` `android/widget/TextView`
+- 引用类 `com/didjdk/adbhelper/AboutActivity$a`
+- JNI `AllocObject` 参数常量 `com/didjdk/adbhelper/AboutActivity$a` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `com/didjdk/adbhelper/AboutActivity$a` `android/widget/TextView`
+- 调方法 `com/didjdk/adbhelper/AboutActivity$a-><init>(Lcom/didjdk/adbhelper/AboutActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `android/view/View->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `@` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `@` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `@` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `@` `android/widget/TextView`
+- 引用类 `c/c/a/a`
+- JNI `AllocObject` 参数常量 `c/c/a/a` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/a` `android/widget/TextView`
+- 调方法 `c/c/a/a-><init>(Lcom/didjdk/adbhelper/AboutActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `c/c/a/a` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/a` `android/widget/TextView`
+- 调方法 `android/view/View->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+
+## `Java_com_didjdk_adbhelper_AppPickerActivity_onCreate__Landroid_os_Bundle_2`  (3004 字节)
+
+涉及类：`androidx/recyclerview/widget/LinearLayoutManager`、`androidx/recyclerview/widget/RecyclerView`、`b/b/c/a`、`b/b/c/j`、`c/c/a/w2`、`com/didjdk/adbhelper/AppPickerActivity`、`com/didjdk/adbhelper/AppPickerActivity$a`、`java/lang/Thread`、`java/util/ArrayList`
+
+Java 级调用：方法引用 13 处、字段引用 5 处、JNI 直调 57 处
+
+- 调方法 `b/b/c/j->onCreate(Landroid/os/Bundle;)V`
+- 调方法 `b/b/c/j->setContentView(I)V`
+- 调方法 `b/b/c/j->r()Lb/b/c/a;`
+- 调方法 `b/b/c/a->m(Z)V`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- 引用类 `android/widget/ProgressBar`
+- 强转 `android/widget/ProgressBar`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ProgressBar` `android/widget/ProgressBar`
+- 用字段 `com/didjdk/adbhelper/AppPickerActivity->t : Landroid/widget/ProgressBar;`
+- JNI `SetObjectField` 参数常量 `android/widget/ProgressBar`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ProgressBar`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/ProgressBar`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ProgressBar`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ProgressBar`
+- 引用类 `androidx/recyclerview/widget/RecyclerView`
+- 强转 `androidx/recyclerview/widget/RecyclerView`
+- JNI `ExceptionCheck` 参数常量 `androidx/recyclerview/widget/RecyclerView` `androidx/recyclerview/widget/RecyclerView`
+- 用字段 `com/didjdk/adbhelper/AppPickerActivity->q : Landroidx/recyclerview/widget/RecyclerView;`
+- JNI `SetObjectField` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- JNI `ExceptionCheck` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- JNI `DeleteLocalRef` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- 引用类 `androidx/recyclerview/widget/LinearLayoutManager`
+- JNI `AllocObject` 参数常量 `androidx/recyclerview/widget/LinearLayoutManager` `androidx/recyclerview/widget/RecyclerView`
+- JNI `ExceptionCheck` 参数常量 `androidx/recyclerview/widget/LinearLayoutManager` `androidx/recyclerview/widget/RecyclerView`
+- 调方法 `androidx/recyclerview/widget/LinearLayoutManager-><init>(IZ)V`
+- JNI `CallVoidMethodA` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- JNI `ExceptionCheck` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- 用字段 `com/didjdk/adbhelper/AppPickerActivity->q : Landroidx/recyclerview/widget/RecyclerView;`
+- JNI `GetObjectField` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- JNI `ExceptionCheck` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- 调方法 `androidx/recyclerview/widget/RecyclerView->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$o;)V`
+- JNI `CallVoidMethodA` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- JNI `ExceptionCheck` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- JNI `DeleteLocalRef` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- 引用类 `com/didjdk/adbhelper/AppPickerActivity$a`
+- JNI `AllocObject` 参数常量 `com/didjdk/adbhelper/AppPickerActivity$a` `androidx/recyclerview/widget/RecyclerView`
+- JNI `ExceptionCheck` 参数常量 `com/didjdk/adbhelper/AppPickerActivity$a` `androidx/recyclerview/widget/RecyclerView`
+- 调方法 `com/didjdk/adbhelper/AppPickerActivity$a-><init>(Lcom/didjdk/adbhelper/AppPickerActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- JNI `ExceptionCheck` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- 用字段 `com/didjdk/adbhelper/AppPickerActivity->r : Lcom/didjdk/adbhelper/AppPickerActivity$a;`
+- JNI `SetObjectField` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- JNI `ExceptionCheck` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- JNI `DeleteLocalRef` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- 引用类 `java/util/ArrayList`
+- JNI `AllocObject` 参数常量 `java/util/ArrayList` `androidx/recyclerview/widget/RecyclerView`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList` `androidx/recyclerview/widget/RecyclerView`
+- 调方法 `java/util/ArrayList-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `@` `androidx/recyclerview/widget/RecyclerView`
+- JNI `ExceptionCheck` 参数常量 `@` `androidx/recyclerview/widget/RecyclerView`
+- 用字段 `com/didjdk/adbhelper/AppPickerActivity->s : Ljava/util/List;`
+- JNI `SetObjectField` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- JNI `ExceptionCheck` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- JNI `DeleteLocalRef` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- 引用类 `java/lang/Thread`
+- JNI `AllocObject` 参数常量 `java/lang/Thread` `androidx/recyclerview/widget/RecyclerView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Thread` `androidx/recyclerview/widget/RecyclerView`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Thread` `androidx/recyclerview/widget/RecyclerView`
+- 引用类 `c/c/a/w2`
+- JNI `AllocObject` 参数常量 `c/c/a/w2` `androidx/recyclerview/widget/RecyclerView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/w2` `androidx/recyclerview/widget/RecyclerView`
+- 调方法 `c/c/a/w2-><init>(Lcom/didjdk/adbhelper/AppPickerActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- JNI `ExceptionCheck` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- 调方法 `java/lang/Thread-><init>(Ljava/lang/Runnable;)V`
+- JNI `CallVoidMethodA` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- JNI `ExceptionCheck` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- 调方法 `java/lang/Thread->start()V`
+- JNI `CallVoidMethodA` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+- JNI `ExceptionCheck` 参数常量 `androidx/recyclerview/widget/RecyclerView`
+
+## `Java_com_didjdk_adbhelper_ConnectActivity_00024a_run__`  (1692 字节)
+
+涉及类：`android/hardware/usb/UsbDevice`、`android/hardware/usb/UsbInterface`、`com/didjdk/adbhelper/ConnectActivity`、`com/didjdk/adbhelper/ConnectActivity$a`、`java/util/Objects`
+
+Java 级调用：方法引用 7 处、字段引用 5 处、JNI 直调 30 处
+
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$a->c : Lcom/didjdk/adbhelper/ConnectActivity;`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$a->b : Landroid/hardware/usb/UsbDevice;`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->U : Ljava/lang/String;`
+- 调方法 `java/util/Objects->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;`
+- 调方法 `android/hardware/usb/UsbDevice->getInterfaceCount()I`
+- 调方法 `android/hardware/usb/UsbDevice->getInterface(I)Landroid/hardware/usb/UsbInterface;`
+- 调方法 `android/hardware/usb/UsbInterface->getInterfaceClass()I`
+- JNI `CallIntMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 调方法 `android/hardware/usb/UsbInterface->getInterfaceSubclass()I`
+- 调方法 `android/hardware/usb/UsbInterface->getInterfaceProtocol()I`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$a->c : Lcom/didjdk/adbhelper/ConnectActivity;`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$a->b : Landroid/hardware/usb/UsbDevice;`
+- 调方法 `com/didjdk/adbhelper/ConnectActivity->x(Lcom/didjdk/adbhelper/ConnectActivity;Landroid/hardware/usb/UsbDevice;Landroid/hardware/usb/UsbInterface;)Z`
+
+## `Java_com_didjdk_adbhelper_ConnectActivity_00024b_getView__ILandroid_view_View_2Landroid_view_ViewGroup_2`  (3116 字节)
+
+涉及类：`android/view/LayoutInflater`、`android/view/View`、`android/widget/ArrayAdapter`、`android/widget/ImageView`、`android/widget/TextView`、`c/c/a/w3/a`、`com/didjdk/adbhelper/ConnectActivity`、`com/didjdk/adbhelper/ConnectActivity$b`、`java/lang/String`
+
+Java 级调用：方法引用 12 处、字段引用 7 处、JNI 直调 56 处
+
+- 调方法 `android/widget/ArrayAdapter->getItem(I)Ljava/lang/Object;`
+- 引用类 `c/c/a/w3/a`
+- 强转 `c/c/a/w3/a`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/w3/a` `c/c/a/w3/a`
+- 调方法 `android/widget/ArrayAdapter->getContext()Landroid/content/Context;`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/w3/a`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/w3/a`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/w3/a`
+- 调方法 `android/view/LayoutInflater->from(Landroid/content/Context;)Landroid/view/LayoutInflater;`
+- JNI `CallStaticObjectMethodA` 参数常量 `c/c/a/w3/a`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/w3/a`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/w3/a`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$b->b : I`
+- JNI `GetIntField` 参数常量 `c/c/a/w3/a`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/w3/a`
+- 调方法 `android/view/LayoutInflater->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/w3/a`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/w3/a`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/w3/a`
+- 调方法 `android/view/View->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/w3/a`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/w3/a`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/w3/a`
+- 引用类 `android/widget/ImageView`
+- 强转 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView` `android/widget/ImageView`
+- 用字段 `c/c/a/w3/a->a : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$b->c : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `GetObjectField` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->r : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ImageView`
+- 调方法 `java/lang/String->equals(Ljava/lang/Object;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `@` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `@` `android/widget/ImageView`
+- 调方法 `android/widget/ImageView->setImageResource(I)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 调方法 `android/view/View->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ImageView`
+- 引用类 `android/widget/TextView`
+- 强转 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView` `android/widget/TextView`
+- 调方法 `android/view/View->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `android/widget/TextView`
+- 强转 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView` `android/widget/TextView`
+- 用字段 `c/c/a/w3/a->c : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$b->c : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `GetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->r : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 调方法 `java/lang/String->equals(Ljava/lang/Object;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `@` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `@` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `@` `android/widget/TextView`
+- JNI `NewStringUTF` 参数常量 `USB` `@` `android/widget/TextView`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+
+## `Java_com_didjdk_adbhelper_ConnectActivity_00024c_getView__ILandroid_view_View_2Landroid_view_ViewGroup_2`  (1892 字节)
+
+涉及类：`android/view/LayoutInflater`、`android/view/View`、`android/widget/ArrayAdapter`、`android/widget/ImageView`、`android/widget/TextView`、`c/c/a/h`、`com/didjdk/adbhelper/ConnectActivity$c`
+
+Java 级调用：方法引用 9 处、字段引用 1 处、JNI 直调 31 处
+
+- 调方法 `android/widget/ArrayAdapter->getItem(I)Ljava/lang/Object;`
+- 引用类 `java/lang/String`
+- 强转 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String` `java/lang/String`
+- 调方法 `android/widget/ArrayAdapter->getContext()Landroid/content/Context;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `android/view/LayoutInflater->from(Landroid/content/Context;)Landroid/view/LayoutInflater;`
+- JNI `CallStaticObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$c->b : I`
+- JNI `GetIntField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- 调方法 `android/view/LayoutInflater->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `android/view/View->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `@` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `@` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `@` `java/lang/String`
+- 引用类 `android/widget/TextView`
+- 强转 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView` `android/widget/TextView`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `android/view/View->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `@` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `@` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `@` `android/widget/TextView`
+- 引用类 `android/widget/ImageView`
+- 强转 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView` `android/widget/ImageView`
+- 引用类 `c/c/a/h`
+- JNI `AllocObject` 参数常量 `c/c/a/h` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/h` `android/widget/ImageView`
+- 调方法 `c/c/a/h-><init>(Lcom/didjdk/adbhelper/ConnectActivity$c;Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 调方法 `android/widget/ImageView->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+
+## `Java_com_didjdk_adbhelper_ConnectActivity_00024d_onReceive__Landroid_content_Context_2Landroid_content_Intent_2`  (13844 字节)
+
+涉及类：`android/app/PendingIntent`、`android/content/Intent`、`android/hardware/usb/UsbDevice`、`android/hardware/usb/UsbManager`、`android/os/Handler`、`b/q/a/a`、`b/s/m`、`c/c/a/r3`、`c/c/a/v3`、`com/didjdk/adbhelper/ConnectActivity`、`com/didjdk/adbhelper/ConnectActivity$d`、`java/lang/Exception`
+
+Java 级调用：方法引用 42 处、字段引用 36 处、JNI 直调 282 处
+
+- 调方法 `android/content/Intent->getAction()Ljava/lang/String;`
+- JNI `NewStringUTF` 参数常量 `android.hardware.usb.action.USB_DEVICE_DETACHED`
+- 调方法 `java/lang/String->equals(Ljava/lang/Object;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `android.hardware.usb.action.USB_DEVICE_DETACHED`
+- JNI `ExceptionCheck` 参数常量 `android.hardware.usb.action.USB_DEVICE_DETACHED`
+- JNI `MonitorEnter` 参数常量 `android.hardware.usb.action.USB_DEVICE_DETACHED`
+- JNI `ExceptionCheck` 参数常量 `android.hardware.usb.action.USB_DEVICE_DETACHED`
+- JNI `DeleteLocalRef` 参数常量 `android.hardware.usb.action.USB_DEVICE_DETACHED`
+- JNI `NewStringUTF` 参数常量 `device`
+- 调方法 `android/content/Intent->getParcelableExtra(Ljava/lang/String;)Landroid/os/Parcelable;`
+- JNI `CallObjectMethodA` 参数常量 `device`
+- JNI `ExceptionCheck` 参数常量 `device`
+- JNI `ExceptionOccurred` 参数常量 `device`
+- JNI `ExceptionClear` 参数常量 `device`
+- instanceof `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `device` `java/lang/Throwable`
+- 引用类 `android/hardware/usb/UsbDevice`
+- 强转 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `device` `android/hardware/usb/UsbDevice` `android/hardware/usb/UsbDevice`
+- 调方法 `android/hardware/usb/UsbDevice->getDeviceName()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->Q : Landroid/hardware/usb/UsbDevice;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- 调方法 `android/hardware/usb/UsbDevice->getDeviceName()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/String->equals(Ljava/lang/Object;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->P : Lc/c/a/v3;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- 调方法 `c/c/a/v3->c()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->I : Lc/c/a/r3;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- 调方法 `com/didjdk/adbhelper/ConnectActivity->x(Lcom/didjdk/adbhelper/ConnectActivity;Landroid/hardware/usb/UsbDevice;Landroid/hardware/usb/UsbInterface;)Z`
+- JNI `CallStaticBooleanMethodA` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- instanceof `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Exception` `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/Exception->printStackTrace()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/NullPointerException` `java/lang/StringBuilder` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/StringBuilder` `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->w : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `GetObjectField` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->r : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `GetObjectField` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `disconnect ` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->I : Lc/c/a/r3;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/NullPointerException` `java/lang/StringBuilder` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/StringBuilder` `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->w : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `devices -l;echo ` `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `devices -l;echo ` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `devices -l;echo ` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `devices -l;echo ` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `devices -l;echo ` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->W : Ljava/lang/String;`
+- JNI `GetStaticObjectField` 参数常量 `devices -l;echo ` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `devices -l;echo ` `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `devices -l;echo ` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `devices -l;echo ` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `devices -l;echo ` `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `devices -l;echo ` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `devices -l;echo ` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `devices -l;echo ` `android/hardware/usb/UsbDevice`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `devices -l;echo ` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `devices -l;echo ` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `devices -l;echo ` `android/hardware/usb/UsbDevice`
+- 引用类 `android/content/Intent`
+- JNI `AllocObject` 参数常量 `devices -l;echo ` `android/content/Intent` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `devices -l;echo ` `android/content/Intent` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `devices -l;echo ` `android/content/Intent` `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/content/Intent` `android/hardware/usb/UsbDevice`
+- 调方法 `android/content/Intent-><init>(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `GetObjectField` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/hardware/usb/UsbDevice`
+- 调方法 `b/q/a/a->a(Landroid/content/Context;)Lb/q/a/a;`
+- JNI `CallStaticObjectMethodA` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/hardware/usb/UsbDevice`
+- 调方法 `b/q/a/a->b(Landroid/content/Intent;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/hardware/usb/UsbDevice`
+- JNI `MonitorExit` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `MonitorExit` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- instanceof `java/lang/Throwable`
+- JNI `Throw` 参数常量 `java/lang/NullPointerException` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `Throw` 参数常量 `java/lang/NullPointerException` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `android.hardware.usb.action.USB_DEVICE_ATTACHED` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/String->equals(Ljava/lang/Object;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `android.hardware.usb.action.USB_DEVICE_ATTACHED` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android.hardware.usb.action.USB_DEVICE_ATTACHED` `android/hardware/usb/UsbDevice`
+- JNI `MonitorEnter` 参数常量 `android.hardware.usb.action.USB_DEVICE_ATTACHED` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android.hardware.usb.action.USB_DEVICE_ATTACHED` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `GetObjectField` 参数常量 `android.hardware.usb.action.USB_DEVICE_ATTACHED` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android.hardware.usb.action.USB_DEVICE_ATTACHED` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android.hardware.usb.action.USB_DEVICE_ATTACHED` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->E : Ljava/util/ArrayList;`
+- JNI `GetObjectField` 参数常量 `android.hardware.usb.action.USB_DEVICE_ATTACHED` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android.hardware.usb.action.USB_DEVICE_ATTACHED` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android.hardware.usb.action.USB_DEVICE_ATTACHED` `android/hardware/usb/UsbDevice`
+- 调方法 `java/util/ArrayList->size()I`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- instanceof `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `MonitorExit` 参数常量 `java/lang/NullPointerException` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `Throw` 参数常量 `java/lang/NullPointerException` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `com.didjdk.adbhelper.usb.permission` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/String->equals(Ljava/lang/Object;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `com.didjdk.adbhelper.usb.permission` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `com.didjdk.adbhelper.usb.permission` `android/hardware/usb/UsbDevice`
+- JNI `MonitorEnter` 参数常量 `com.didjdk.adbhelper.usb.permission` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `com.didjdk.adbhelper.usb.permission` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `GetObjectField` 参数常量 `com.didjdk.adbhelper.usb.permission` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `com.didjdk.adbhelper.usb.permission` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `com.didjdk.adbhelper.usb.permission` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->E : Ljava/util/ArrayList;`
+- JNI `Throw` 参数常量 `com.didjdk.adbhelper.usb.permission` `android/hardware/usb/UsbDevice`
+- JNI `CallIntMethodA` 参数常量 `com.didjdk.adbhelper.usb.permission` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `com.didjdk.adbhelper.usb.permission` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 调方法 `java/util/ArrayList->size()I`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- instanceof `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `MonitorExit` 参数常量 `java/lang/Throwable` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `Throw` 参数常量 `java/lang/Throwable` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `Throw` 参数常量 `java/lang/Throwable` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `CallIntMethodA` 参数常量 `java/lang/Throwable` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->u : Z`
+- JNI `GetBooleanField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `device` `android/hardware/usb/UsbDevice`
+- 调方法 `android/content/Intent->getParcelableExtra(Ljava/lang/String;)Landroid/os/Parcelable;`
+- JNI `CallObjectMethodA` 参数常量 `device` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `device` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 引用类 `android/hardware/usb/UsbDevice`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice` `android/hardware/usb/UsbDevice`
+- 调方法 `b/s/m->J(Landroid/content/Context;)Z`
+- JNI `CallStaticBooleanMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->u : Z`
+- JNI `GetBooleanField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `device` `android/hardware/usb/UsbDevice`
+- 调方法 `android/content/Intent->getParcelableExtra(Ljava/lang/String;)Landroid/os/Parcelable;`
+- JNI `CallObjectMethodA` 参数常量 `device` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `device` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 引用类 `android/hardware/usb/UsbDevice`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice` `android/hardware/usb/UsbDevice`
+- 调方法 `b/s/m->J(Landroid/content/Context;)Z`
+- JNI `CallStaticBooleanMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- 强转 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- 强转 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- 调方法 `com/didjdk/adbhelper/ConnectActivity->A(Landroid/hardware/usb/UsbDevice;)Z`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `CallBooleanMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `permission` `android/hardware/usb/UsbDevice`
+- 调方法 `android/content/Intent->getBooleanExtra(Ljava/lang/String;Z)Z`
+- JNI `GetObjectField` 参数常量 `permission` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `permission` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 调方法 `com/didjdk/adbhelper/ConnectActivity->A(Landroid/hardware/usb/UsbDevice;)Z`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `CallBooleanMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `CallBooleanMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `permission` `android/hardware/usb/UsbDevice`
+- 调方法 `android/content/Intent->getBooleanExtra(Ljava/lang/String;Z)Z`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `CallBooleanMethodA` 参数常量 `permission` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `permission` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `GetObjectField` 参数常量 `permission` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `permission` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->x : Landroid/os/Handler;`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 引用类 `android/content/Intent`
+- JNI `AllocObject` 参数常量 `java/lang/Throwable` `android/content/Intent` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/content/Intent` `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `com.didjdk.adbhelper.usb.permission` `android/content/Intent` `android/hardware/usb/UsbDevice`
+- 调方法 `android/content/Intent-><init>(Ljava/lang/String;)V`
+- JNI `GetObjectField` 参数常量 `com.didjdk.adbhelper.usb.permission` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `com.didjdk.adbhelper.usb.permission` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `com.didjdk.adbhelper.usb.permission` `android/hardware/usb/UsbDevice`
+- 调方法 `com/didjdk/adbhelper/ConnectActivity->y(Landroid/hardware/usb/UsbDevice;)V`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- 调方法 `android/os/Handler->sendEmptyMessage(I)Z`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/Throwable` `@` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `@` `android/hardware/usb/UsbDevice`
+- 调方法 `android/app/PendingIntent->getBroadcast(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `CallBooleanMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `CallStaticObjectMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity$d->a : Lcom/didjdk/adbhelper/ConnectActivity;`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 调方法 `com/didjdk/adbhelper/ConnectActivity->y(Landroid/hardware/usb/UsbDevice;)V`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->R : Landroid/hardware/usb/UsbManager;`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 调方法 `android/hardware/usb/UsbManager->requestPermission(Landroid/hardware/usb/UsbDevice;Landroid/app/PendingIntent;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `MonitorExit` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+
+## `Java_com_didjdk_adbhelper_ConnectActivity_A__Landroid_hardware_usb_UsbDevice_2`  (892 字节)
+
+涉及类：`android/hardware/usb/UsbDevice`、`android/hardware/usb/UsbInterface`
+
+Java 级调用：方法引用 5 处、字段引用 0 处、JNI 直调 12 处
+
+- 调方法 `android/hardware/usb/UsbDevice->getInterfaceCount()I`
+- 调方法 `android/hardware/usb/UsbDevice->getInterface(I)Landroid/hardware/usb/UsbInterface;`
+- JNI `CallObjectMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 调方法 `android/hardware/usb/UsbInterface->getInterfaceClass()I`
+- 调方法 `android/hardware/usb/UsbInterface->getInterfaceSubclass()I`
+- 调方法 `android/hardware/usb/UsbInterface->getInterfaceProtocol()I`
+
+## `Java_com_didjdk_adbhelper_ConnectActivity_B__`  (2012 字节)
+
+涉及类：`android/content/SharedPreferences`、`android/content/SharedPreferences$Editor`、`com/didjdk/adbhelper/ConnectActivity`、`java/lang/StringBuilder`、`java/util/Iterator`、`java/util/List`
+
+Java 级调用：方法引用 10 处、字段引用 2 处、JNI 直调 40 处
+
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->O : Ljava/util/List;`
+- 调方法 `java/util/List->iterator()Ljava/util/Iterator;`
+- 调方法 `java/util/Iterator->hasNext()Z`
+- 调方法 `java/util/Iterator->next()Ljava/lang/Object;`
+- 引用类 `java/lang/String`
+- 强转 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String` `java/lang/String`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- JNI `NewStringUTF` 参数常量 `,` `java/lang/String`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `,` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `,` `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->q : Landroid/content/SharedPreferences;`
+- JNI `GetObjectField` 参数常量 `,` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `,` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `,` `java/lang/String`
+- 调方法 `android/content/SharedPreferences->edit()Landroid/content/SharedPreferences$Editor;`
+- JNI `CallObjectMethodA` 参数常量 `java/util/Iterator` `@` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/util/Iterator` `@` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/util/Iterator` `@` `java/lang/String`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/util/Iterator` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/util/Iterator` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/util/Iterator` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/util/Iterator` `java/lang/String`
+- JNI `NewStringUTF` 参数常量 `history` `java/lang/String`
+- 调方法 `android/content/SharedPreferences$Editor->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `android/content/SharedPreferences$Editor->apply()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+
+## `Java_com_didjdk_adbhelper_ConnectActivity_C__Ljava_lang_String_2`  (1556 字节)
+
+涉及类：`android/app/Activity`、`android/app/ProgressDialog`、`c/c/a/m`、`java/lang/String`、`java/lang/Thread`
+
+Java 级调用：方法引用 9 处、字段引用 0 处、JNI 直调 29 处
+
+- 引用类 `android/app/ProgressDialog`
+- JNI `AllocObject` 参数常量 `android/app/ProgressDialog`
+- JNI `ExceptionCheck` 参数常量 `android/app/ProgressDialog`
+- 调方法 `android/app/ProgressDialog-><init>(Landroid/content/Context;)V`
+- 调方法 `android/app/Activity->getString(I)Ljava/lang/String;`
+- 调方法 `android/app/ProgressDialog->setMessage(Ljava/lang/CharSequence;)V`
+- 调方法 `android/app/ProgressDialog->show()V`
+- JNI `NewStringUTF` 参数常量 `.`
+- 调方法 `java/lang/String->lastIndexOf(Ljava/lang/String;)I`
+- 调方法 `java/lang/String->substring(II)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 引用类 `java/lang/Thread`
+- JNI `AllocObject` 参数常量 `java/lang/Thread`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Thread`
+- 引用类 `c/c/a/m`
+- JNI `AllocObject` 参数常量 `c/c/a/m`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/m`
+- 调方法 `c/c/a/m-><init>(Lcom/didjdk/adbhelper/ConnectActivity;Ljava/lang/String;Ljava/lang/String;Landroid/app/ProgressDialog;)V`
+- 调方法 `java/lang/Thread-><init>(Ljava/lang/Runnable;)V`
+- 调方法 `java/lang/Thread->start()V`
+
+## `Java_com_didjdk_adbhelper_ConnectActivity_onActivityResult__IILandroid_content_Intent_2`  (280 字节)
+
+涉及类：`b/m/b/e`
+
+Java 级调用：方法引用 1 处、字段引用 0 处、JNI 直调 3 处
+
+- 调方法 `b/m/b/e->onActivityResult(IILandroid/content/Intent;)V`
+
+## `Java_com_didjdk_adbhelper_ConnectActivity_onBackPressed__`  (1440 字节)
+
+涉及类：`android/app/Activity`、`android/os/Handler`、`androidx/activity/ComponentActivity`、`androidx/activity/OnBackPressedDispatcher`、`b/s/m`、`c/c/a/n`、`com/didjdk/adbhelper/ConnectActivity`
+
+Java 级调用：方法引用 7 处、字段引用 3 处、JNI 直调 25 处
+
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->A : Z`
+- 调方法 `com/didjdk/adbhelper/ConnectActivity->B()V`
+- 用字段 `androidx/activity/ComponentActivity->f : Landroidx/activity/OnBackPressedDispatcher;`
+- 调方法 `androidx/activity/OnBackPressedDispatcher->a()V`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->A : Z`
+- 调方法 `android/app/Activity->getString(I)Ljava/lang/String;`
+- 调方法 `b/s/m->H(Landroid/content/Context;Ljava/lang/CharSequence;)V`
+- JNI `CallStaticVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 引用类 `android/os/Handler`
+- JNI `AllocObject` 参数常量 `android/os/Handler`
+- JNI `ExceptionCheck` 参数常量 `android/os/Handler`
+- 调方法 `android/os/Handler-><init>()V`
+- 引用类 `c/c/a/n`
+- JNI `AllocObject` 参数常量 `c/c/a/n`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/n`
+- 调方法 `c/c/a/n-><init>(Lcom/didjdk/adbhelper/ConnectActivity;)V`
+- 调方法 `android/os/Handler->postDelayed(Ljava/lang/Runnable;J)Z`
+
+## `Java_com_didjdk_adbhelper_ConnectActivity_onCreate__Landroid_os_Bundle_2`  (25612 字节)
+
+涉及类：`android/app/Activity`、`android/app/PendingIntent`、`android/content/Intent`、`android/content/IntentFilter`、`android/content/SharedPreferences`、`android/content/SharedPreferences$Editor`、`android/hardware/usb/UsbManager`、`android/os/Handler`、`android/view/View`、`android/widget/AutoCompleteTextView`、`android/widget/Button`、`android/widget/ImageView`
+
+Java 级调用：方法引用 112 处、字段引用 47 处、JNI 直调 523 处
+
+- 调方法 `c/c/a/y2->onCreate(Landroid/os/Bundle;)V`
+- 用字段 `b/b/i/c1->b : Z`
+- 调方法 `b/b/c/j->setContentView(I)V`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- 引用类 `androidx/appcompat/widget/Toolbar`
+- 强转 `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `androidx/appcompat/widget/Toolbar` `androidx/appcompat/widget/Toolbar`
+- 调方法 `b/b/c/j->w(Landroidx/appcompat/widget/Toolbar;)V`
+- JNI `CallVoidMethodA` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `androidx/appcompat/widget/Toolbar`
+- 调方法 `b/b/c/j->r()Lb/b/c/a;`
+- JNI `CallObjectMethodA` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `androidx/appcompat/widget/Toolbar`
+- 调方法 `b/b/c/a->n(Z)V`
+- JNI `CallVoidMethodA` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `NewByteArray` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `androidx/appcompat/widget/Toolbar`
+- 调方法 `android/app/Activity->getPackageName()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionOccurred` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionClear` 参数常量 `androidx/appcompat/widget/Toolbar`
+- instanceof `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Exception` `androidx/appcompat/widget/Toolbar`
+- 引用类 `c/c/a/z3/a`
+- JNI `AllocObject` 参数常量 `c/c/a/z3/a` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/z3/a` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionOccurred` 参数常量 `c/c/a/z3/a` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionClear` 参数常量 `c/c/a/z3/a` `androidx/appcompat/widget/Toolbar`
+- instanceof `java/lang/Exception`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->t : Lc/c/a/z3/a;`
+- JNI `GetObjectField` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `NewStringUTF` 参数常量 `smWBkeFvo/zBcBMtm/WKVA==` `androidx/appcompat/widget/Toolbar`
+- 调方法 `c/c/a/z3/a->a(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `smWBkeFvo/zBcBMtm/WKVA==` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `smWBkeFvo/zBcBMtm/WKVA==` `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `smWBkeFvo/zBcBMtm/WKVA==` `androidx/appcompat/widget/Toolbar`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->s : Ljava/lang/String;`
+- JNI `SetObjectField` 参数常量 `smWBkeFvo/zBcBMtm/WKVA==` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `smWBkeFvo/zBcBMtm/WKVA==` `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `smWBkeFvo/zBcBMtm/WKVA==` `androidx/appcompat/widget/Toolbar`
+- JNI `NewStringUTF` 参数常量 `localhost:5008` `androidx/appcompat/widget/Toolbar`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->r : Ljava/lang/String;`
+- JNI `SetObjectField` 参数常量 `localhost:5008` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `localhost:5008` `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `localhost:5008` `androidx/appcompat/widget/Toolbar`
+- JNI `NewStringUTF` 参数常量 `history` `androidx/appcompat/widget/Toolbar`
+- 调方法 `android/app/Activity->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;`
+- JNI `CallObjectMethodA` 参数常量 `history` `6` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `history` `6` `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `history` `6` `androidx/appcompat/widget/Toolbar`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->q : Landroid/content/SharedPreferences;`
+- JNI `SetObjectField` 参数常量 `history` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `history` `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `history` `androidx/appcompat/widget/Toolbar`
+- 引用类 `java/util/ArrayList`
+- JNI `AllocObject` 参数常量 `history` `java/util/ArrayList` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `history` `java/util/ArrayList` `androidx/appcompat/widget/Toolbar`
+- 调方法 `java/util/ArrayList-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `history` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `history` `androidx/appcompat/widget/Toolbar`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->O : Ljava/util/List;`
+- JNI `SetObjectField` 参数常量 `history` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `history` `androidx/appcompat/widget/Toolbar`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->q : Landroid/content/SharedPreferences;`
+- JNI `GetObjectField` 参数常量 `history` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `history` `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `history` `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `history` `androidx/appcompat/widget/Toolbar`
+- JNI `NewStringUTF` 参数常量 `androidx/appcompat/widget/Toolbar`
+- 调方法 `android/content/SharedPreferences->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `NewStringUTF` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- 调方法 `java/lang/String->split(Ljava/lang/String;)[Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- JNI `GetArrayLength` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- JNI `GetObjectArrayElement` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- 调方法 `java/lang/String->isEmpty()Z`
+- JNI `CallBooleanMethodA` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->O : Ljava/util/List;`
+- JNI `GetObjectField` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- 调方法 `java/util/List->add(Ljava/lang/Object;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- JNI `Throw` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- 引用类 `java/lang/String`
+- 调方法 `c/c/a/z3/a-><init>(I)V`
+- JNI `CallVoidMethodA` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->t : Lc/c/a/z3/a;`
+- JNI `SetObjectField` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- 调方法 `c/c/a/z3/a->b(Landroid/content/Context;)V`
+- JNI `CallVoidMethodA` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `,` `androidx/appcompat/widget/Toolbar`
+- JNI `AllocObject` 参数常量 `java/lang/NullPointerException` `NullPointerException` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `androidx/appcompat/widget/Toolbar`
+- 用字段 `java/nio/charset/StandardCharsets->UTF_8 : Ljava/nio/charset/Charset;`
+- JNI `GetStaticObjectField` 参数常量 `java/lang/NullPointerException` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `androidx/appcompat/widget/Toolbar`
+- 调方法 `java/lang/String-><init>([BLjava/nio/charset/Charset;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `androidx/appcompat/widget/Toolbar`
+- 调方法 `java/lang/String->equals(Ljava/lang/Object;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `java/lang/NullPointerException` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `androidx/appcompat/widget/Toolbar`
+- 调方法 `c/c/a/v2->a()V`
+- JNI `CallStaticVoidMethodA` 参数常量 `java/lang/NullPointerException` `W` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `W` `androidx/appcompat/widget/Toolbar`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `androidx/appcompat/widget/Toolbar`
+- 引用类 `android/widget/AutoCompleteTextView`
+- 强转 `android/widget/AutoCompleteTextView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView` `android/widget/AutoCompleteTextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->z : Landroid/widget/AutoCompleteTextView;`
+- JNI `SetObjectField` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- 引用类 `c/c/a/z2`
+- JNI `AllocObject` 参数常量 `java/lang/NullPointerException` `c/c/a/z2` `android/widget/AutoCompleteTextView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `c/c/a/z2` `android/widget/AutoCompleteTextView`
+- 调方法 `c/c/a/z2-><init>(Lcom/didjdk/adbhelper/ConnectActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- 调方法 `android/widget/AutoCompleteTextView->addTextChangedListener(Landroid/text/TextWatcher;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- 引用类 `com/didjdk/adbhelper/ConnectActivity$c`
+- JNI `AllocObject` 参数常量 `java/lang/NullPointerException` `com/didjdk/adbhelper/ConnectActivity$c` `android/widget/AutoCompleteTextView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `com/didjdk/adbhelper/ConnectActivity$c` `android/widget/AutoCompleteTextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->O : Ljava/util/List;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- 调方法 `com/didjdk/adbhelper/ConnectActivity$c-><init>(Lcom/didjdk/adbhelper/ConnectActivity;Landroid/content/Context;ILjava/util/List;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->N : Lcom/didjdk/adbhelper/ConnectActivity$c;`
+- JNI `SetObjectField` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->z : Landroid/widget/AutoCompleteTextView;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- 调方法 `android/widget/AutoCompleteTextView->setAdapter(Landroid/widget/ListAdapter;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->z : Landroid/widget/AutoCompleteTextView;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- 调方法 `android/widget/AutoCompleteTextView->setThreshold(I)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/widget/AutoCompleteTextView`
+- 引用类 `c/c/a/i`
+- JNI `AllocObject` 参数常量 `c/c/a/i` `android/widget/AutoCompleteTextView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/i` `android/widget/AutoCompleteTextView`
+- 调方法 `c/c/a/i-><init>(Lcom/didjdk/adbhelper/ConnectActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/AutoCompleteTextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/AutoCompleteTextView`
+- 调方法 `android/view/View->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/AutoCompleteTextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/AutoCompleteTextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/AutoCompleteTextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/AutoCompleteTextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/AutoCompleteTextView`
+- 引用类 `android/widget/ImageView`
+- 强转 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ImageView` `android/widget/ImageView`
+- 引用类 `c/c/a/g`
+- JNI `AllocObject` 参数常量 `c/c/a/g` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/g` `android/widget/ImageView`
+- 调方法 `c/c/a/g-><init>(Lcom/didjdk/adbhelper/ConnectActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 调方法 `android/widget/ImageView->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ImageView`
+- 引用类 `android/widget/Button`
+- 强转 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button` `android/widget/Button`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/Button` `android/widget/Button`
+- 引用类 `c/c/a/o`
+- JNI `AllocObject` 参数常量 `c/c/a/o` `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/o` `android/widget/Button`
+- 调方法 `c/c/a/o-><init>(Lcom/didjdk/adbhelper/ConnectActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button`
+- 调方法 `android/widget/Button->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/Button`
+- 引用类 `android/widget/TextView`
+- 强转 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->L : Landroid/widget/TextView;`
+- JNI `SetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `com/didjdk/adbhelper/ConnectActivity$b`
+- JNI `AllocObject` 参数常量 `com/didjdk/adbhelper/ConnectActivity$b` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `com/didjdk/adbhelper/ConnectActivity$b` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->E : Ljava/util/ArrayList;`
+- JNI `GetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 调方法 `com/didjdk/adbhelper/ConnectActivity$b-><init>(Lcom/didjdk/adbhelper/ConnectActivity;Landroid/content/Context;ILjava/util/List;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->M : Lcom/didjdk/adbhelper/ConnectActivity$b;`
+- JNI `SetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `android/widget/ListView`
+- 强转 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView` `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->M : Lcom/didjdk/adbhelper/ConnectActivity$b;`
+- JNI `GetObjectField` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- 调方法 `android/widget/ListView->setAdapter(Landroid/widget/ListAdapter;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- 引用类 `c/c/a/p`
+- JNI `AllocObject` 参数常量 `j` `c/c/a/p` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `j` `c/c/a/p` `android/widget/ListView`
+- 调方法 `c/c/a/p-><init>(Lcom/didjdk/adbhelper/ConnectActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `j` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `j` `android/widget/ListView`
+- 调方法 `android/widget/ListView->setOnItemClickListener(Landroid/widget/AdapterView$OnItemClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- 调方法 `b/s/m->C(Landroid/content/Context;)V`
+- JNI `CallStaticVoidMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- 引用类 `c/c/a/r`
+- JNI `AllocObject` 参数常量 `c/c/a/r` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r` `android/widget/ListView`
+- 调方法 `c/c/a/r-><init>(Lcom/didjdk/adbhelper/ConnectActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- 调方法 `android/app/Activity->runOnUiThread(Ljava/lang/Runnable;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- 引用类 `java/io/File`
+- JNI `AllocObject` 参数常量 `5` `java/io/File` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `5` `java/io/File` `android/widget/ListView`
+- 调方法 `android/app/Activity->getFilesDir()Ljava/io/File;`
+- JNI `CallObjectMethodA` 参数常量 `5` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `5` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `5` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `5` `android/widget/ListView`
+- JNI `NewStringUTF` 参数常量 `icons` `android/widget/ListView`
+- 调方法 `java/io/File-><init>(Ljava/io/File;Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `5` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `5` `android/widget/ListView`
+- 调方法 `java/io/File->isDirectory()Z`
+- JNI `CallBooleanMethodA` 参数常量 `5` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `5` `android/widget/ListView`
+- 调方法 `java/io/File->delete()Z`
+- JNI `CallBooleanMethodA` 参数常量 `5` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `5` `android/widget/ListView`
+- 调方法 `java/io/File->exists()Z`
+- JNI `CallBooleanMethodA` 参数常量 `5` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `5` `android/widget/ListView`
+- 调方法 `java/io/File->mkdir()Z`
+- JNI `CallBooleanMethodA` 参数常量 `5` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `5` `android/widget/ListView`
+- 调方法 `b/s/j->a(Landroid/content/Context;)Landroid/content/SharedPreferences;`
+- JNI `CallStaticObjectMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- JNI `NewStringUTF` 参数常量 `app_version` `android/widget/ListView`
+- 调方法 `android/content/SharedPreferences->getInt(Ljava/lang/String;I)I`
+- JNI `CallIntMethodA` 参数常量 `app_version` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `app_version` `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->t : Lc/c/a/z3/a;`
+- JNI `GetObjectField` 参数常量 `app_version` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `app_version` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `app_version` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `app_version` `android/widget/ListView`
+- JNI `NewStringUTF` 参数常量 `t2SV` `android/widget/ListView`
+- 调方法 `c/c/a/z3/a->a(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `t2SV` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `t2SV` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `t2SV` `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->t : Lc/c/a/z3/a;`
+- JNI `GetObjectField` 参数常量 `t2SV` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `t2SV` `android/widget/ListView`
+- 调方法 `c/c/a/z3/a->a(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `t2SV` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `t2SV` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `t2SV` `android/widget/ListView`
+- 调方法 `b/s/m->g(Landroid/content/Context;ZLjava/lang/String;Ljava/lang/String;)Z`
+- JNI `CallStaticBooleanMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->t : Lc/c/a/z3/a;`
+- JNI `GetObjectField` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- JNI `NewStringUTF` 参数常量 `pWOFm/Jzj6+Jbl4tig==` `android/widget/ListView`
+- 调方法 `c/c/a/z3/a->a(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `pWOFm/Jzj6+Jbl4tig==` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `pWOFm/Jzj6+Jbl4tig==` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `pWOFm/Jzj6+Jbl4tig==` `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->t : Lc/c/a/z3/a;`
+- JNI `GetObjectField` 参数常量 `pWOFm/Jzj6+Jbl4tig==` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `pWOFm/Jzj6+Jbl4tig==` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `pWOFm/Jzj6+Jbl4tig==` `android/widget/ListView`
+- 调方法 `c/c/a/z3/a->a(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `pWOFm/Jzj6+Jbl4tig==` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `pWOFm/Jzj6+Jbl4tig==` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `pWOFm/Jzj6+Jbl4tig==` `android/widget/ListView`
+- 调方法 `b/s/m->g(Landroid/content/Context;ZLjava/lang/String;Ljava/lang/String;)Z`
+- JNI `CallStaticBooleanMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->t : Lc/c/a/z3/a;`
+- JNI `GetObjectField` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- JNI `NewStringUTF` 参数常量 `pWWFjud4` `android/widget/ListView`
+- 调方法 `c/c/a/z3/a->a(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `pWWFjud4` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `pWWFjud4` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `pWWFjud4` `android/widget/ListView`
+- 调方法 `b/s/m->h(Landroid/content/Context;ZILjava/lang/String;)Z`
+- JNI `CallStaticBooleanMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->t : Lc/c/a/z3/a;`
+- JNI `GetObjectField` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- JNI `NewStringUTF` 参数常量 `tS6WiOk=` `android/widget/ListView`
+- 调方法 `c/c/a/z3/a->a(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `tS6WiOk=` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `tS6WiOk=` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `tS6WiOk=` `android/widget/ListView`
+- 调方法 `b/s/m->h(Landroid/content/Context;ZILjava/lang/String;)Z`
+- JNI `CallStaticBooleanMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- JNI `NewStringUTF` 参数常量 `fastboot` `android/widget/ListView`
+- 调方法 `b/s/m->g(Landroid/content/Context;ZLjava/lang/String;Ljava/lang/String;)Z`
+- JNI `CallStaticBooleanMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- 调方法 `b/s/j->a(Landroid/content/Context;)Landroid/content/SharedPreferences;`
+- JNI `CallStaticObjectMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- 调方法 `android/content/SharedPreferences->edit()Landroid/content/SharedPreferences$Editor;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- 调方法 `android/content/SharedPreferences$Editor->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- 调方法 `android/content/SharedPreferences$Editor->apply()V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- 引用类 `c/c/a/r3`
+- JNI `AllocObject` 参数常量 `2` `c/c/a/r3` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `2` `c/c/a/r3` `android/widget/ListView`
+- 调方法 `c/c/a/r3-><init>(Landroid/content/Context;)V`
+- JNI `CallVoidMethodA` 参数常量 `2` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `2` `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->I : Lc/c/a/r3;`
+- JNI `SetObjectField` 参数常量 `2` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `2` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `2` `android/widget/ListView`
+- 引用类 `android/os/Handler`
+- JNI `AllocObject` 参数常量 `android/os/Handler` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/os/Handler` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/os/Handler` `android/widget/ListView`
+- 引用类 `c/c/a/t`
+- JNI `AllocObject` 参数常量 `c/c/a/t` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/t` `android/widget/ListView`
+- 调方法 `c/c/a/t-><init>(Lcom/didjdk/adbhelper/ConnectActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- 调方法 `android/os/Handler-><init>(Landroid/os/Handler$Callback;)V`
+- JNI `CallVoidMethodA` 参数常量 `$` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `$` `android/widget/ListView`
+- 用字段 `c/c/a/r3->j : Landroid/os/Handler;`
+- JNI `SetObjectField` 参数常量 `2` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `2` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `2` `android/widget/ListView`
+- 引用类 `c/c/a/r3`
+- JNI `AllocObject` 参数常量 `2` `c/c/a/r3` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `2` `c/c/a/r3` `android/widget/ListView`
+- 调方法 `c/c/a/r3-><init>(Landroid/content/Context;)V`
+- JNI `CallVoidMethodA` 参数常量 `2` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `2` `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->J : Lc/c/a/r3;`
+- JNI `SetObjectField` 参数常量 `2` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `2` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `2` `android/widget/ListView`
+- 引用类 `android/os/Handler`
+- JNI `AllocObject` 参数常量 `android/os/Handler` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/os/Handler` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/os/Handler` `android/widget/ListView`
+- 引用类 `c/c/a/k`
+- JNI `AllocObject` 参数常量 `c/c/a/k` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/k` `android/widget/ListView`
+- 调方法 `c/c/a/k-><init>(Lcom/didjdk/adbhelper/ConnectActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `$` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `$` `android/widget/ListView`
+- 调方法 `android/os/Handler-><init>(Landroid/os/Handler$Callback;)V`
+- JNI `CallVoidMethodA` 参数常量 `$` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `$` `android/widget/ListView`
+- 用字段 `c/c/a/r3->j : Landroid/os/Handler;`
+- JNI `SetObjectField` 参数常量 `2` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `2` `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->J : Lc/c/a/r3;`
+- JNI `GetObjectField` 参数常量 `2` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `2` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `2` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `2` `android/widget/ListView`
+- JNI `NewStringUTF` 参数常量 `pm path com.didjdk.adbhelper 2>/dev/null;echo ` `android/widget/ListView`
+- 调方法 `c/a/a/a/a->e(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallStaticObjectMethodA` 参数常量 `s` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `s` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `s` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `s` `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->X : Ljava/lang/String;`
+- JNI `GetStaticObjectField` 参数常量 `s` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `s` `android/widget/ListView`
+- 调方法 `c/a/a/a/a->g(Ljava/lang/StringBuilder;Ljava/lang/String;Lc/c/a/r3;)V`
+- JNI `CallStaticVoidMethodA` 参数常量 `s` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `s` `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->t : Lc/c/a/z3/a;`
+- JNI `GetObjectField` 参数常量 `s` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `s` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `s` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `s` `android/widget/ListView`
+- JNI `NewStringUTF` 参数常量 `t2SV2A==` `android/widget/ListView`
+- 调方法 `c/c/a/z3/a->a(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `t2SV2A==` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `t2SV2A==` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `t2SV2A==` `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->w : Ljava/lang/String;`
+- JNI `SetObjectField` 参数常量 `t2SV2A==` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `t2SV2A==` `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->I : Lc/c/a/r3;`
+- JNI `GetObjectField` 参数常量 `t2SV2A==` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `t2SV2A==` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `t2SV2A==` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `t2SV2A==` `android/widget/ListView`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder` `android/widget/ListView`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->w : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- JNI `NewStringUTF` 参数常量 `kill-server 2>&1;` `android/widget/ListView`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->w : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- JNI `NewStringUTF` 参数常量 `start-server 2>&1;echo ` `android/widget/ListView`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->V : Ljava/lang/String;`
+- JNI `GetStaticObjectField` 参数常量 `android/widget/ListView`
+- 调方法 `c/a/a/a/a->g(Ljava/lang/StringBuilder;Ljava/lang/String;Lc/c/a/r3;)V`
+- JNI `CallStaticVoidMethodA` 参数常量 `s` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `s` `android/widget/ListView`
+- 调方法 `b/s/j->a(Landroid/content/Context;)Landroid/content/SharedPreferences;`
+- JNI `CallStaticObjectMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- JNI `NewStringUTF` 参数常量 `accept_policy` `android/widget/ListView`
+- 调方法 `android/content/SharedPreferences->getBoolean(Ljava/lang/String;Z)Z`
+- JNI `CallBooleanMethodA` 参数常量 `accept_policy` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `accept_policy` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `accept_policy` `android/widget/ListView`
+- 引用类 `java/lang/Thread`
+- JNI `AllocObject` 参数常量 `java/lang/Thread` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Thread` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Thread` `android/widget/ListView`
+- 引用类 `c/c/a/l`
+- JNI `AllocObject` 参数常量 `c/c/a/l` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/l` `android/widget/ListView`
+- 调方法 `c/c/a/l-><init>(Lcom/didjdk/adbhelper/ConnectActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- 调方法 `java/lang/Thread-><init>(Ljava/lang/Runnable;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- 调方法 `java/lang/Thread->start()V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- 引用类 `android/os/Handler`
+- JNI `AllocObject` 参数常量 `android/os/Handler` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/os/Handler` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/os/Handler` `android/widget/ListView`
+- 引用类 `c/c/a/y`
+- JNI `AllocObject` 参数常量 `c/c/a/y` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/y` `android/widget/ListView`
+- 调方法 `c/c/a/y-><init>(Lcom/didjdk/adbhelper/ConnectActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- 调方法 `android/os/Handler-><init>(Landroid/os/Handler$Callback;)V`
+- JNI `CallVoidMethodA` 参数常量 `$` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `$` `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->x : Landroid/os/Handler;`
+- JNI `SetObjectField` 参数常量 `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ListView`
+- 引用类 `android/content/IntentFilter`
+- JNI `AllocObject` 参数常量 `v` `android/content/IntentFilter` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `v` `android/content/IntentFilter` `android/widget/ListView`
+- 调方法 `android/content/IntentFilter-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `v` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `v` `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->S : Landroid/content/IntentFilter;`
+- JNI `SetObjectField` 参数常量 `v` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `v` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `v` `android/widget/ListView`
+- JNI `NewStringUTF` 参数常量 `android.hardware.usb.action.USB_DEVICE_ATTACHED` `android/widget/ListView`
+- 调方法 `android/content/IntentFilter->addAction(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `v` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `v` `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->S : Landroid/content/IntentFilter;`
+- JNI `GetObjectField` 参数常量 `v` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `v` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `v` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `v` `android/widget/ListView`
+- JNI `NewStringUTF` 参数常量 `android.hardware.usb.action.USB_DEVICE_DETACHED` `android/widget/ListView`
+- 调方法 `android/content/IntentFilter->addAction(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `v` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `v` `android/widget/ListView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->S : Landroid/content/IntentFilter;`
+- JNI `GetObjectField` 参数常量 `v` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `v` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `v` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `v` `android/widget/ListView`
+- JNI `NewStringUTF` 参数常量 `com.didjdk.adbhelper.usb.permission` `android/widget/ListView`
+- 调方法 `android/content/IntentFilter->addAction(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `v` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `v` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `v` `android/widget/ListView`
+- JNI `NewStringUTF` 参数常量 `usb` `android/widget/ListView`
+- 调方法 `android/app/Activity->getSystemService(Ljava/lang/String;)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `usb` `android/widget/ListView`
+- JNI `ExceptionCheck` 参数常量 `usb` `android/widget/ListView`
+- JNI `DeleteLocalRef` 参数常量 `usb` `android/widget/ListView`
+- 引用类 `android/hardware/usb/UsbManager`
+- 强转 `android/hardware/usb/UsbManager`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbManager` `android/hardware/usb/UsbManager`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->R : Landroid/hardware/usb/UsbManager;`
+- JNI `SetObjectField` 参数常量 `android/hardware/usb/UsbManager`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbManager`
+- 调方法 `android/app/Activity->getIntent()Landroid/content/Intent;`
+- JNI `CallObjectMethodA` 参数常量 `android/hardware/usb/UsbManager`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbManager`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbManager`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbManager`
+- JNI `NewStringUTF` 参数常量 `device` `android/hardware/usb/UsbManager`
+- 调方法 `android/content/Intent->getParcelableExtra(Ljava/lang/String;)Landroid/os/Parcelable;`
+- JNI `CallObjectMethodA` 参数常量 `android/hardware/usb/UsbManager`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbManager`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbManager`
+- 引用类 `android/hardware/usb/UsbDevice`
+- 强转 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice` `android/hardware/usb/UsbDevice`
+- 调方法 `com/didjdk/adbhelper/ConnectActivity->A(Landroid/hardware/usb/UsbDevice;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `com/didjdk/adbhelper/ConnectActivity->y(Landroid/hardware/usb/UsbDevice;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->R : Landroid/hardware/usb/UsbManager;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- 调方法 `android/hardware/usb/UsbManager->getDeviceList()Ljava/util/HashMap;`
+- JNI `CallObjectMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `java/util/HashMap->keySet()Ljava/util/Set;`
+- JNI `CallObjectMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `java/util/Set->iterator()Ljava/util/Iterator;`
+- JNI `CallObjectMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `java/util/Iterator->hasNext()Z`
+- JNI `CallBooleanMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `java/util/Iterator->next()Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 引用类 `java/lang/String`
+- 强转 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String` `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->R : Landroid/hardware/usb/UsbManager;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `android/hardware/usb/UsbManager->getDeviceList()Ljava/util/HashMap;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/util/HashMap->get(Ljava/lang/Object;)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 引用类 `android/hardware/usb/UsbDevice`
+- 强转 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice` `android/hardware/usb/UsbDevice`
+- 调方法 `com/didjdk/adbhelper/ConnectActivity->A(Landroid/hardware/usb/UsbDevice;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->x : Landroid/os/Handler;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/os/Handler->sendEmptyMessage(I)Z`
+- JNI `CallBooleanMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->R : Landroid/hardware/usb/UsbManager;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/hardware/usb/UsbManager->hasPermission(Landroid/hardware/usb/UsbDevice;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `com/didjdk/adbhelper/ConnectActivity->y(Landroid/hardware/usb/UsbDevice;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->R : Landroid/hardware/usb/UsbManager;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/app/Activity->getApplicationContext()Landroid/content/Context;`
+- JNI `CallObjectMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 引用类 `android/content/Intent`
+- JNI `AllocObject` 参数常量 `android/content/Intent` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/content/Intent` `android/hardware/usb/UsbDevice`
+- 调方法 `android/content/Intent-><init>(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/app/PendingIntent->getBroadcast(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;`
+- JNI `CallStaticObjectMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/hardware/usb/UsbManager->requestPermission(Landroid/hardware/usb/UsbDevice;Landroid/app/PendingIntent;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+
+## `Java_com_didjdk_adbhelper_ConnectActivity_onCreateOptionsMenu__Landroid_view_Menu_2`  (416 字节)
+
+涉及类：`android/view/MenuInflater`、`b/b/c/j`
+
+Java 级调用：方法引用 2 处、字段引用 0 处、JNI 直调 5 处
+
+- 调方法 `b/b/c/j->getMenuInflater()Landroid/view/MenuInflater;`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 调方法 `android/view/MenuInflater->inflate(ILandroid/view/Menu;)V`
+
+## `Java_com_didjdk_adbhelper_ConnectActivity_onDestroy__`  (1680 字节)
+
+涉及类：`android/app/Activity`、`android/os/Process`、`b/s/m`、`c/c/a/y2`、`c/c/a/z3/a`、`com/didjdk/adbhelper/ConnectActivity`、`java/io/File`
+
+Java 级调用：方法引用 10 处、字段引用 2 处、JNI 直调 30 处
+
+- 调方法 `c/c/a/y2->onDestroy()V`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->T : Landroid/content/BroadcastReceiver;`
+- 调方法 `android/app/Activity->unregisterReceiver(Landroid/content/BroadcastReceiver;)V`
+- 引用类 `java/io/File`
+- JNI `AllocObject` 参数常量 `java/io/File`
+- JNI `ExceptionCheck` 参数常量 `java/io/File`
+- 调方法 `android/app/Activity->getFilesDir()Ljava/io/File;`
+- 调方法 `java/io/File->getAbsolutePath()Ljava/lang/String;`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->t : Lc/c/a/z3/a;`
+- JNI `NewStringUTF` 参数常量 `pWWFjud4`
+- 调方法 `c/c/a/z3/a->a(Ljava/lang/String;)Ljava/lang/String;`
+- 调方法 `java/io/File-><init>(Ljava/lang/String;Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 调方法 `java/io/File->delete()Z`
+- 调方法 `b/s/m->c(Landroid/content/Context;)V`
+- 调方法 `android/os/Process->myPid()I`
+- 调方法 `android/os/Process->killProcess(I)V`
+
+## `Java_com_didjdk_adbhelper_ConnectActivity_onOptionsItemSelected__Landroid_view_MenuItem_2`  (11616 字节)
+
+涉及类：`android/app/Activity`、`android/content/Intent`、`android/content/res/Resources`、`android/text/Html`、`android/view/MenuItem`、`android/view/View`、`android/widget/Button`、`android/widget/EditText`、`android/widget/LinearLayout`、`android/widget/TextView`、`b/b/c/i$a`、`b/b/c/j`
+
+Java 级调用：方法引用 53 处、字段引用 21 处、JNI 直调 219 处
+
+- 调方法 `android/view/MenuItem->getItemId()I`
+- 引用类 `android/content/Intent`
+- JNI `AllocObject` 参数常量 `android/content/Intent`
+- JNI `ExceptionCheck` 参数常量 `android/content/Intent`
+- 引用类 `com/didjdk/adbhelper/FastbootActivity`
+- JNI `NewLocalRef` 参数常量 `com/didjdk/adbhelper/FastbootActivity`
+- JNI `ExceptionCheck` 参数常量 `com/didjdk/adbhelper/FastbootActivity`
+- 调方法 `android/content/Intent-><init>(Landroid/content/Context;Ljava/lang/Class;)V`
+- 引用类 `b/b/c/i$a`
+- JNI `AllocObject` 参数常量 `b/b/c/i$a`
+- JNI `ExceptionCheck` 参数常量 `b/b/c/i$a`
+- 调方法 `b/b/c/i$a-><init>(Landroid/content/Context;)V`
+- 调方法 `android/view/View->inflate(Landroid/content/Context;ILandroid/view/ViewGroup;)Landroid/view/View;`
+- 调方法 `b/b/c/i$a->g(Landroid/view/View;)Lb/b/c/i$a;`
+- 调方法 `b/b/c/i$a->f(I)Lb/b/c/i$a;`
+- 调方法 `b/b/c/i$a->b(ILandroid/content/DialogInterface$OnClickListener;)Lb/b/c/i$a;`
+- 调方法 `b/b/c/i$a->h()Lb/b/c/i;`
+- 调方法 `android/view/View->findViewById(I)Landroid/view/View;`
+- 引用类 `android/widget/TextView`
+- 强转 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView` `android/widget/TextView`
+- 调方法 `b/b/c/j->getResources()Landroid/content/res/Resources;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 调方法 `android/content/res/Resources->openRawResource(I)Ljava/io/InputStream;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `java/io/BufferedReader`
+- JNI `AllocObject` 参数常量 `java/io/BufferedReader` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `java/io/BufferedReader` `android/widget/TextView`
+- 引用类 `java/io/InputStreamReader`
+- JNI `AllocObject` 参数常量 `java/io/InputStreamReader` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `java/io/InputStreamReader` `android/widget/TextView`
+- 调方法 `java/io/InputStreamReader-><init>(Ljava/io/InputStream;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `java/io/BufferedReader-><init>(Ljava/io/Reader;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder` `android/widget/TextView`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `android/app/Activity->onOptionsItemSelected(Landroid/view/MenuItem;)Z`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `android/content/Intent`
+- JNI `AllocObject` 参数常量 `android/content/Intent` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/content/Intent` `android/widget/TextView`
+- 引用类 `com/didjdk/adbhelper/SettingsActivity`
+- JNI `NewLocalRef` 参数常量 `com/didjdk/adbhelper/SettingsActivity` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `com/didjdk/adbhelper/SettingsActivity` `android/widget/TextView`
+- 调方法 `android/content/Intent-><init>(Landroid/content/Context;Ljava/lang/Class;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `android/app/Activity->startActivity(Landroid/content/Intent;)V`
+- JNI `CallVoidMethodA` 参数常量 `$` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `$` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->K : Z`
+- JNI `GetBooleanField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->I : Lc/c/a/r3;`
+- JNI `GetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder` `android/widget/TextView`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->w : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->s : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->W : Ljava/lang/String;`
+- JNI `GetStaticObjectField` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 调方法 `c/a/a/a/a->g(Ljava/lang/StringBuilder;Ljava/lang/String;Lc/c/a/r3;)V`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->K : Z`
+- JNI `GetBooleanField` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 引用类 `c/c/a/a4/e`
+- JNI `AllocObject` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `c/c/a/a4/e` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `c/c/a/a4/e` `android/widget/TextView`
+- 调方法 `c/c/a/a4/e-><init>(Landroid/content/Context;)V`
+- JNI `CallVoidMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 调方法 `android/app/Activity->getString(I)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 调方法 `c/c/a/a4/e->d(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 用字段 `c/c/a/a4/e->d : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 调方法 `android/widget/TextView->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 用字段 `c/c/a/a4/e->d : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 调方法 `android/widget/TextView->setText(I)V`
+- JNI `CallVoidMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `$` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `$` `android/widget/TextView`
+- 用字段 `c/c/a/a4/e->e : Lcom/google/android/material/textfield/TextInputLayout;`
+- JNI `GetObjectField` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 调方法 `android/app/Activity->getString(I)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 调方法 `com/google/android/material/textfield/TextInputLayout->setHint(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 用字段 `c/c/a/a4/e->g : Landroid/widget/EditText;`
+- JNI `GetObjectField` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 调方法 `android/widget/EditText->setInputType(I)V`
+- JNI `CallVoidMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 用字段 `c/c/a/a4/e->f : Lcom/google/android/material/textfield/TextInputLayout;`
+- JNI `GetObjectField` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 调方法 `android/widget/LinearLayout->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 用字段 `c/c/a/a4/e->f : Lcom/google/android/material/textfield/TextInputLayout;`
+- JNI `GetObjectField` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 调方法 `android/app/Activity->getString(I)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 调方法 `com/google/android/material/textfield/TextInputLayout->setHint(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 调方法 `android/app/Activity->getString(I)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 调方法 `c/c/a/a4/e->c(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 用字段 `c/c/a/a4/e->i : Landroid/widget/Button;`
+- JNI `GetObjectField` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 引用类 `c/c/a/v`
+- JNI `AllocObject` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `c/c/a/v` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `c/c/a/v` `android/widget/TextView`
+- 调方法 `c/c/a/v-><init>(Lcom/didjdk/adbhelper/ConnectActivity;Lc/c/a/a4/e;)V`
+- JNI `CallVoidMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 调方法 `android/widget/Button->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 调方法 `c/c/a/a4/e->e()V`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->K : Z`
+- JNI `SetBooleanField` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->L : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 调方法 `android/widget/TextView->setText(I)V`
+- JNI `CallVoidMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `$` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `$` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->I : Lc/c/a/r3;`
+- JNI `GetObjectField` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `java/lang/StringBuilder` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `java/lang/StringBuilder` `android/widget/TextView`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->w : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->t : Lc/c/a/z3/a;`
+- JNI `GetObjectField` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `NewStringUTF` 参数常量 `vWmblK95ta6aeVpz` `android/widget/TextView`
+- 调方法 `c/c/a/z3/a->a(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->w : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->t : Lc/c/a/z3/a;`
+- JNI `GetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `(Ljava/lang/String;)Ljava/lang/StringBuilder;` `android/widget/TextView`
+- JNI `NewStringUTF` 参数常量 `pXSWivYno7meak06w/iGHIc+` `android/widget/TextView`
+- 调方法 `c/c/a/z3/a->a(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `pXSWivYno7meak06w/iGHIc+` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `pXSWivYno7meak06w/iGHIc+` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `pXSWivYno7meak06w/iGHIc+` `android/widget/TextView`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `pXSWivYno7meak06w/iGHIc+` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `pXSWivYno7meak06w/iGHIc+` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `pXSWivYno7meak06w/iGHIc+` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `pXSWivYno7meak06w/iGHIc+` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->V : Ljava/lang/String;`
+- JNI `DeleteLocalRef` 参数常量 `pXSWivYno7meak06w/iGHIc+` `android/widget/TextView`
+- 调方法 `java/io/BufferedReader->readLine()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- JNI `NewStringUTF` 参数常量 `android/widget/TextView`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `java/io/InputStream->close()V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/widget/TextView`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/widget/TextView`
+- instanceof `java/io/IOException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/io/IOException` `android/widget/TextView`
+- 调方法 `java/io/IOException->printStackTrace()V`
+- JNI `CallVoidMethodA` 参数常量 `@` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `@` `android/widget/TextView`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 调方法 `android/text/Html->fromHtml(Ljava/lang/String;)Landroid/text/Spanned;`
+- JNI `CallStaticObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- JNI `Throw` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/widget/TextView`
+
+## `Java_com_didjdk_adbhelper_ConnectActivity_onResume__`  (2140 字节)
+
+涉及类：`android/os/Handler`、`b/m/b/e`、`c/a/a/a/a`、`c/c/a/u`、`com/didjdk/adbhelper/ConnectActivity`、`java/lang/StringBuilder`
+
+Java 级调用：方法引用 8 处、字段引用 6 处、JNI 直调 40 处
+
+- 调方法 `b/m/b/e->onResume()V`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->u : Z`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->K : Z`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->I : Lc/c/a/r3;`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->w : Ljava/lang/String;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->s : Ljava/lang/String;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->W : Ljava/lang/String;`
+- 调方法 `c/a/a/a/a->g(Ljava/lang/StringBuilder;Ljava/lang/String;Lc/c/a/r3;)V`
+- JNI `CallStaticVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 引用类 `android/os/Handler`
+- JNI `AllocObject` 参数常量 `android/os/Handler`
+- JNI `ExceptionCheck` 参数常量 `android/os/Handler`
+- 调方法 `android/os/Handler-><init>()V`
+- 引用类 `c/c/a/u`
+- JNI `AllocObject` 参数常量 `c/c/a/u`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/u`
+- 调方法 `c/c/a/u-><init>(Lcom/didjdk/adbhelper/ConnectActivity;)V`
+- 调方法 `android/os/Handler->postDelayed(Ljava/lang/Runnable;J)Z`
+
+## `Java_com_didjdk_adbhelper_ConnectActivity_onStop__`  (444 字节)
+
+涉及类：`b/b/c/j`、`com/didjdk/adbhelper/ConnectActivity`
+
+Java 级调用：方法引用 2 处、字段引用 1 处、JNI 直调 6 处
+
+- 调方法 `b/b/c/j->onStop()V`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->u : Z`
+- JNI `SetBooleanField` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 调方法 `com/didjdk/adbhelper/ConnectActivity->B()V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+
+## `Java_com_didjdk_adbhelper_ConnectActivity_x__Lcom_didjdk_adbhelper_ConnectActivity_2Landroid_hardware_usb_UsbDevice_2Landroid_hardware_usb_UsbInterface_2`  (1892 字节)
+
+涉及类：`android/hardware/usb/UsbDeviceConnection`、`android/hardware/usb/UsbManager`、`c/c/a/d3`、`com/didjdk/adbhelper/ConnectActivity`、`java/lang/Thread`
+
+Java 级调用：方法引用 6 处、字段引用 3 处、JNI 直调 40 处
+
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->R : Landroid/hardware/usb/UsbManager;`
+- 调方法 `android/hardware/usb/UsbManager->openDevice(Landroid/hardware/usb/UsbDevice;)Landroid/hardware/usb/UsbDeviceConnection;`
+- 调方法 `android/hardware/usb/UsbDeviceConnection->claimInterface(Landroid/hardware/usb/UsbInterface;Z)Z`
+- 引用类 `java/lang/Thread`
+- JNI `AllocObject` 参数常量 `java/lang/Thread`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Thread`
+- 引用类 `c/c/a/d3`
+- JNI `AllocObject` 参数常量 `c/c/a/d3`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/d3`
+- 调方法 `c/c/a/d3-><init>(Lcom/didjdk/adbhelper/ConnectActivity;Landroid/hardware/usb/UsbDeviceConnection;Landroid/hardware/usb/UsbInterface;)V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 调方法 `java/lang/Thread-><init>(Ljava/lang/Runnable;)V`
+- 调方法 `java/lang/Thread->start()V`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->Q : Landroid/hardware/usb/UsbDevice;`
+- 调方法 `android/hardware/usb/UsbDeviceConnection->close()V`
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->Q : Landroid/hardware/usb/UsbDevice;`
+- instanceof `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable`
+- JNI `MonitorExit` 参数常量 `java/lang/Throwable`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable`
+- JNI `Throw` 参数常量 `java/lang/Throwable`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable`
+- JNI `Throw` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `MonitorExit` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+
+## `Java_com_didjdk_adbhelper_ConnectActivity_y__Landroid_hardware_usb_UsbDevice_2`  (456 字节)
+
+涉及类：`com/didjdk/adbhelper/ConnectActivity$a`、`java/lang/Thread`
+
+Java 级调用：方法引用 2 处、字段引用 0 处、JNI 直调 8 处
+
+- 引用类 `com/didjdk/adbhelper/ConnectActivity$a`
+- JNI `AllocObject` 参数常量 `@` `com/didjdk/adbhelper/ConnectActivity$a`
+- JNI `ExceptionCheck` 参数常量 `@` `com/didjdk/adbhelper/ConnectActivity$a`
+- 调方法 `com/didjdk/adbhelper/ConnectActivity$a-><init>(Lcom/didjdk/adbhelper/ConnectActivity;Landroid/hardware/usb/UsbDevice;)V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 调方法 `java/lang/Thread->start()V`
+
+## `Java_com_didjdk_adbhelper_ConnectActivity_z__`  (352 字节)
+
+涉及类：`android/app/ProgressDialog`、`com/didjdk/adbhelper/ConnectActivity`
+
+Java 级调用：方法引用 1 处、字段引用 1 处、JNI 直调 5 处
+
+- 用字段 `com/didjdk/adbhelper/ConnectActivity->B : Landroid/app/ProgressDialog;`
+- 调方法 `android/app/ProgressDialog->dismiss()V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+
+## `Java_com_didjdk_adbhelper_FastbootActivity_00024a_run__`  (996 字节)
+
+涉及类：`com/didjdk/adbhelper/FastbootActivity`、`com/didjdk/adbhelper/FastbootActivity$a`、`java/io/IOException`、`java/net/Socket`
+
+Java 级调用：方法引用 3 处、字段引用 2 处、JNI 直调 20 处
+
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$a->b : Lcom/didjdk/adbhelper/FastbootActivity;`
+- JNI `GetObjectField` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->d0 : Z`
+- 引用类 `java/net/Socket`
+- JNI `AllocObject` 参数常量 `java/net/Socket`
+- JNI `ExceptionCheck` 参数常量 `java/net/Socket`
+- JNI `NewStringUTF` 参数常量 `localhost` `java/net/Socket`
+- 调方法 `java/net/Socket-><init>(Ljava/lang/String;I)V`
+- 调方法 `java/net/Socket->close()V`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- instanceof `java/io/IOException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/io/IOException`
+- 调方法 `java/io/IOException->printStackTrace()V`
+- JNI `CallVoidMethodA` 参数常量 `java/io/IOException`
+- JNI `ExceptionCheck` 参数常量 `java/io/IOException`
+- JNI `Throw` 参数常量 `java/io/IOException`
+- JNI `DeleteLocalRef` 参数常量 `java/io/IOException`
+
+## `Java_com_didjdk_adbhelper_FastbootActivity_00024b_run__`  (3436 字节)
+
+涉及类：`android/app/Activity`、`android/hardware/usb/UsbDevice`、`android/hardware/usb/UsbInterface`、`android/util/Log`、`c/a/a/a/a`、`c/c/a/d0`、`com/didjdk/adbhelper/FastbootActivity`、`com/didjdk/adbhelper/FastbootActivity$b`、`java/lang/StringBuilder`、`java/util/Objects`
+
+Java 级调用：方法引用 18 处、字段引用 5 处、JNI 直调 68 处
+
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$b->c : Lcom/didjdk/adbhelper/FastbootActivity;`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$b->b : Landroid/hardware/usb/UsbDevice;`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->e0 : I`
+- 调方法 `java/util/Objects->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;`
+- 调方法 `android/hardware/usb/UsbDevice->getInterfaceCount()I`
+- 调方法 `android/hardware/usb/UsbDevice->getInterface(I)Landroid/hardware/usb/UsbInterface;`
+- JNI `NewStringUTF` 参数常量 `intf.getInterfaceClass()+intf.getInterfaceSubclass()+intf.getInterfaceProtocol()==`
+- 调方法 `c/a/a/a/a->e(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallStaticObjectMethodA` 参数常量 `intf.getInterfaceClass()+intf.getInterfaceSubclass()+intf.getInterfaceProtocol()==`
+- JNI `ExceptionCheck` 参数常量 `intf.getInterfaceClass()+intf.getInterfaceSubclass()+intf.getInterfaceProtocol()==`
+- JNI `DeleteLocalRef` 参数常量 `intf.getInterfaceClass()+intf.getInterfaceSubclass()+intf.getInterfaceProtocol()==`
+- 调方法 `android/hardware/usb/UsbInterface->getInterfaceClass()I`
+- JNI `CallIntMethodA` 参数常量 `intf.getInterfaceClass()+intf.getInterfaceSubclass()+intf.getInterfaceProtocol()==`
+- JNI `ExceptionCheck` 参数常量 `intf.getInterfaceClass()+intf.getInterfaceSubclass()+intf.getInterfaceProtocol()==`
+- 调方法 `java/lang/StringBuilder->append(I)Ljava/lang/StringBuilder;`
+- 调方法 `android/hardware/usb/UsbInterface->getInterfaceSubclass()I`
+- 调方法 `java/lang/StringBuilder->append(I)Ljava/lang/StringBuilder;`
+- 调方法 `android/hardware/usb/UsbInterface->getInterfaceProtocol()I`
+- 调方法 `java/lang/StringBuilder->append(I)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `NewStringUTF` 参数常量 `cnn`
+- 调方法 `android/util/Log->d(Ljava/lang/String;Ljava/lang/String;)I`
+- 调方法 `android/hardware/usb/UsbInterface->getInterfaceClass()I`
+- 调方法 `android/hardware/usb/UsbInterface->getInterfaceSubclass()I`
+- 调方法 `android/hardware/usb/UsbInterface->getInterfaceProtocol()I`
+- 引用类 `c/c/a/d0`
+- JNI `AllocObject` 参数常量 `c/c/a/d0`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/d0`
+- 调方法 `c/c/a/d0-><init>(Lcom/didjdk/adbhelper/FastbootActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 调方法 `android/app/Activity->runOnUiThread(Ljava/lang/Runnable;)V`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$b->c : Lcom/didjdk/adbhelper/FastbootActivity;`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$b->b : Landroid/hardware/usb/UsbDevice;`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity->x(Lcom/didjdk/adbhelper/FastbootActivity;Landroid/hardware/usb/UsbDevice;Landroid/hardware/usb/UsbInterface;)Z`
+- instanceof `java/lang/Exception`
+- JNI `Throw` 参数常量 `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Exception`
+
+## `Java_com_didjdk_adbhelper_FastbootActivity_00024c_run__`  (1380 字节)
+
+涉及类：`c/a/a/a/a`、`c/c/a/r3`、`com/didjdk/adbhelper/FastbootActivity`、`com/didjdk/adbhelper/FastbootActivity$c`、`java/lang/StringBuilder`
+
+Java 级调用：方法引用 5 处、字段引用 4 处、JNI 直调 28 处
+
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$c->b : Lcom/didjdk/adbhelper/FastbootActivity;`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->R : Lc/c/a/r3;`
+- JNI `NewStringUTF` 参数常量 `echo `
+- 调方法 `c/a/a/a/a->e(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$c->b : Lcom/didjdk/adbhelper/FastbootActivity;`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->q : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `NewStringUTF` 参数常量 `$(whoami)`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+
+## `Java_com_didjdk_adbhelper_FastbootActivity_00024d_onReceive__Landroid_content_Context_2Landroid_content_Intent_2`  (11336 字节)
+
+涉及类：`android/app/PendingIntent`、`android/content/Intent`、`android/hardware/usb/UsbDevice`、`android/hardware/usb/UsbManager`、`android/os/Handler`、`android/util/Log`、`b/s/m`、`c/c/a/r3`、`c/c/a/v3`、`com/didjdk/adbhelper/FastbootActivity`、`com/didjdk/adbhelper/FastbootActivity$d`、`java/lang/String`
+
+Java 级调用：方法引用 33 处、字段引用 30 处、JNI 直调 230 处
+
+- 调方法 `android/content/Intent->getAction()Ljava/lang/String;`
+- JNI `NewStringUTF` 参数常量 `android.hardware.usb.action.USB_DEVICE_DETACHED`
+- 调方法 `java/lang/String->equals(Ljava/lang/Object;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `android.hardware.usb.action.USB_DEVICE_DETACHED`
+- JNI `ExceptionCheck` 参数常量 `android.hardware.usb.action.USB_DEVICE_DETACHED`
+- JNI `MonitorEnter` 参数常量 `android.hardware.usb.action.USB_DEVICE_DETACHED`
+- JNI `ExceptionCheck` 参数常量 `android.hardware.usb.action.USB_DEVICE_DETACHED`
+- JNI `DeleteLocalRef` 参数常量 `android.hardware.usb.action.USB_DEVICE_DETACHED`
+- JNI `NewStringUTF` 参数常量 `device`
+- 调方法 `android/content/Intent->getParcelableExtra(Ljava/lang/String;)Landroid/os/Parcelable;`
+- JNI `CallObjectMethodA` 参数常量 `device`
+- JNI `ExceptionCheck` 参数常量 `device`
+- JNI `DeleteLocalRef` 参数常量 `device`
+- JNI `NewStringUTF` 参数常量 `android.hardware.usb.action.USB_DEVICE_ATTACHED`
+- 调方法 `java/lang/String->equals(Ljava/lang/Object;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `android.hardware.usb.action.USB_DEVICE_ATTACHED`
+- JNI `ExceptionCheck` 参数常量 `android.hardware.usb.action.USB_DEVICE_ATTACHED`
+- JNI `MonitorEnter` 参数常量 `android.hardware.usb.action.USB_DEVICE_ATTACHED`
+- JNI `ExceptionCheck` 参数常量 `android.hardware.usb.action.USB_DEVICE_ATTACHED`
+- JNI `DeleteLocalRef` 参数常量 `android.hardware.usb.action.USB_DEVICE_ATTACHED`
+- JNI `NewStringUTF` 参数常量 `1`
+- JNI `DeleteLocalRef` 参数常量 `1`
+- JNI `NewStringUTF` 参数常量 `ATTACHED-device`
+- 调方法 `android/util/Log->d(Ljava/lang/String;Ljava/lang/String;)I`
+- JNI `CallStaticIntMethodA` 参数常量 `ATTACHED-device`
+- JNI `ExceptionCheck` 参数常量 `ATTACHED-device`
+- JNI `DeleteLocalRef` 参数常量 `ATTACHED-device`
+- JNI `NewStringUTF` 参数常量 `device`
+- 调方法 `android/content/Intent->getParcelableExtra(Ljava/lang/String;)Landroid/os/Parcelable;`
+- JNI `CallObjectMethodA` 参数常量 `device`
+- JNI `ExceptionCheck` 参数常量 `device`
+- JNI `ExceptionOccurred` 参数常量 `device`
+- JNI `ExceptionClear` 参数常量 `device`
+- instanceof `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `device` `java/lang/Throwable`
+- JNI `MonitorExit` 参数常量 `device` `java/lang/Throwable`
+- JNI `ExceptionCheck` 参数常量 `device` `java/lang/Throwable`
+- JNI `Throw` 参数常量 `device` `java/lang/Throwable`
+- JNI `ExceptionCheck` 参数常量 `device` `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `device` `java/lang/Throwable`
+- JNI `NewStringUTF` 参数常量 `com.didjdk.adbconnect.usb.permission` `java/lang/Throwable`
+- 调方法 `java/lang/String->equals(Ljava/lang/Object;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `com.didjdk.adbconnect.usb.permission`
+- JNI `ExceptionCheck` 参数常量 `com.didjdk.adbconnect.usb.permission`
+- JNI `MonitorEnter` 参数常量 `com.didjdk.adbconnect.usb.permission`
+- JNI `ExceptionCheck` 参数常量 `com.didjdk.adbconnect.usb.permission`
+- JNI `DeleteLocalRef` 参数常量 `com.didjdk.adbconnect.usb.permission`
+- JNI `NewStringUTF` 参数常量 `device`
+- 调方法 `android/content/Intent->getParcelableExtra(Ljava/lang/String;)Landroid/os/Parcelable;`
+- JNI `CallObjectMethodA` 参数常量 `device`
+- JNI `ExceptionCheck` 参数常量 `device`
+- JNI `ExceptionOccurred` 参数常量 `device`
+- JNI `ExceptionClear` 参数常量 `device`
+- instanceof `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `device` `java/lang/Throwable`
+- JNI `MonitorExit` 参数常量 `device` `java/lang/Throwable`
+- JNI `ExceptionCheck` 参数常量 `device` `java/lang/Throwable`
+- JNI `Throw` 参数常量 `device` `java/lang/Throwable`
+- JNI `ExceptionCheck` 参数常量 `device` `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `java/lang/Throwable`
+- 引用类 `android/hardware/usb/UsbDevice`
+- 强转 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$d->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->e0 : I`
+- JNI `GetStaticIntField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `Throw` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 引用类 `android/hardware/usb/UsbDevice`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity->B(Landroid/hardware/usb/UsbDevice;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$d->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->s : Z`
+- JNI `GetBooleanField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `b/s/m->H(Landroid/content/Context;Ljava/lang/CharSequence;)V`
+- JNI `CallStaticVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$d->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->c0 : Landroid/os/Handler;`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 调方法 `android/os/Handler->sendEmptyMessage(I)Z`
+- JNI `CallBooleanMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `Throw` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 引用类 `android/hardware/usb/UsbDevice`
+- 强转 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$d->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- 强转 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `permission` `NullPointerException` `android/hardware/usb/UsbDevice`
+- 调方法 `android/content/Intent->getBooleanExtra(Ljava/lang/String;Z)Z`
+- 调方法 `android/hardware/usb/UsbDevice->getDeviceName()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$d->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->e0 : I`
+- JNI `CallBooleanMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `1` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `1` `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `PERMISSION-device` `android/hardware/usb/UsbDevice`
+- 调方法 `android/util/Log->d(Ljava/lang/String;Ljava/lang/String;)I`
+- JNI `GetStaticIntField` 参数常量 `PERMISSION-device` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `PERMISSION-device` `android/hardware/usb/UsbDevice`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity->B(Landroid/hardware/usb/UsbDevice;)Z`
+- JNI `CallStaticIntMethodA` 参数常量 `PERMISSION-device` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `PERMISSION-device` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$d->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- JNI `CallBooleanMethodA` 参数常量 `PERMISSION-device` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `PERMISSION-device` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$d->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- JNI `GetObjectField` 参数常量 `PERMISSION-device` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `PERMISSION-device` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `PERMISSION-device` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->V : Landroid/hardware/usb/UsbDevice;`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$d->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->c0 : Landroid/os/Handler;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->u : Z`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 调方法 `android/hardware/usb/UsbDevice->getDeviceName()Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `b/s/m->H(Landroid/content/Context;Ljava/lang/CharSequence;)V`
+- JNI `CallStaticVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `MonitorExit` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 调方法 `android/os/Handler->sendEmptyMessage(I)Z`
+- JNI `GetBooleanField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->R : Lc/c/a/r3;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/String->equals(Ljava/lang/Object;)Z`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `permission` `NullPointerException` `android/hardware/usb/UsbDevice`
+- 调方法 `android/content/Intent->getBooleanExtra(Ljava/lang/String;Z)Z`
+- JNI `CallBooleanMethodA` 参数常量 `permission` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `permission` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$d->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/Throwable` `java/lang/StringBuilder` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `java/lang/StringBuilder` `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `fastboot devices 2>&1;echo ` `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$d->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->r : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/Throwable` `@` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `@` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `@` `android/hardware/usb/UsbDevice`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+- JNI `CallBooleanMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$d->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity->x(Lcom/didjdk/adbhelper/FastbootActivity;Landroid/hardware/usb/UsbDevice;Landroid/hardware/usb/UsbInterface;)Z`
+- JNI `CallStaticBooleanMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$d->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionClear` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- instanceof `java/lang/Exception`
+- JNI `MonitorExit` 参数常量 `java/lang/Throwable` `java/lang/Exception` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `java/lang/Exception` `android/hardware/usb/UsbDevice`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `java/lang/Exception` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `java/lang/Exception` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `java/lang/Exception` `android/hardware/usb/UsbDevice`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity->y(Landroid/hardware/usb/UsbDevice;)V`
+- JNI `CallBooleanMethodA` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$d->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- instanceof `java/lang/Throwable`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$d->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `MonitorExit` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->c0 : Landroid/os/Handler;`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 引用类 `android/content/Intent`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/content/Intent` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->Y : Lc/c/a/v3;`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 调方法 `c/c/a/v3->c()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$d->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->Y : Lc/c/a/v3;`
+- JNI `SetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 调方法 `android/os/Handler->sendEmptyMessage(I)Z`
+- JNI `AllocObject` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `com.didjdk.adbconnect.usb.permission` `android/hardware/usb/UsbDevice`
+- 调方法 `android/content/Intent-><init>(Ljava/lang/String;)V`
+- JNI `CallBooleanMethodA` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$d->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `NullPointerException` `android/hardware/usb/UsbDevice`
+- 调方法 `android/app/PendingIntent->getBroadcast(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity->y(Landroid/hardware/usb/UsbDevice;)V`
+- JNI `CallStaticObjectMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$d->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->W : Landroid/hardware/usb/UsbManager;`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `GetObjectField` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- 调方法 `android/hardware/usb/UsbManager->requestPermission(Landroid/hardware/usb/UsbDevice;Landroid/app/PendingIntent;)V`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/hardware/usb/UsbDevice`
+- instanceof `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `MonitorExit` 参数常量 `java/lang/Throwable` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `Throw` 参数常量 `java/lang/Throwable` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `Throw` 参数常量 `java/lang/Throwable` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `java/lang/Throwable` `android/hardware/usb/UsbDevice`
+
+## `Java_com_didjdk_adbhelper_FastbootActivity_00024e_handleMessage__Landroid_os_Message_2`  (2568 字节)
+
+涉及类：`android/os/Message`、`android/view/View`、`android/widget/TextView`、`b/s/m`、`com/didjdk/adbhelper/FastbootActivity`、`com/didjdk/adbhelper/FastbootActivity$e`
+
+Java 级调用：方法引用 6 处、字段引用 13 处、JNI 直调 51 处
+
+- 用字段 `android/os/Message->what : I`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$e->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->x : Landroid/view/View;`
+- 调方法 `android/view/View->setVisibility(I)V`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$e->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->y : Landroid/view/View;`
+- 调方法 `android/view/View->setVisibility(I)V`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$e->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- 调方法 `b/s/m->H(Landroid/content/Context;Ljava/lang/CharSequence;)V`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$e->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->s : Z`
+- JNI `SetBooleanField` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->B : Landroid/widget/TextView;`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$e->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->x : Landroid/view/View;`
+- 调方法 `android/view/View->setVisibility(I)V`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity$e->a : Lcom/didjdk/adbhelper/FastbootActivity;`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->y : Landroid/view/View;`
+- 调方法 `android/view/View->setVisibility(I)V`
+
+## `Java_com_didjdk_adbhelper_FastbootActivity_A__`  (4168 字节)
+
+涉及类：`android/widget/EditText`、`android/widget/TextView`、`b/s/m`、`c/a/a/a/a`、`com/didjdk/adbhelper/FastbootActivity`、`java/lang/Object`、`java/lang/String`、`java/lang/StringBuilder`、`java/util/ArrayList`
+
+Java 级调用：方法引用 21 处、字段引用 8 处、JNI 直调 83 处
+
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->P : Landroid/widget/EditText;`
+- 调方法 `android/widget/EditText->getText()Landroid/text/Editable;`
+- 调方法 `java/lang/Object->toString()Ljava/lang/String;`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->s : Z`
+- 调方法 `java/lang/String->trim()Ljava/lang/String;`
+- 调方法 `java/lang/String->isEmpty()Z`
+- 调方法 `java/lang/String->trim()Ljava/lang/String;`
+- JNI `NewStringUTF` 参数常量 `su`
+- 调方法 `java/lang/String->equals(Ljava/lang/Object;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `su`
+- JNI `ExceptionCheck` 参数常量 `su`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity->C()V`
+- JNI `CallVoidMethodA` 参数常量 `su`
+- JNI `ExceptionCheck` 参数常量 `su`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->N : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `su`
+- JNI `ExceptionCheck` 参数常量 `su`
+- JNI `DeleteLocalRef` 参数常量 `su`
+- JNI `DeleteLocalRef` 参数常量 `su`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `su` `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `su` `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `su`
+- JNI `ExceptionCheck` 参数常量 `su`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `su`
+- JNI `ExceptionCheck` 参数常量 `su`
+- JNI `DeleteLocalRef` 参数常量 `su`
+- JNI `DeleteLocalRef` 参数常量 `su`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity->z(Ljava/lang/String;I)Landroid/text/SpannableString;`
+- 调方法 `android/widget/TextView->append(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->Q : Ljava/util/ArrayList;`
+- 调方法 `java/util/ArrayList->add(Ljava/lang/Object;)Z`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->Q : Ljava/util/ArrayList;`
+- 调方法 `java/util/ArrayList->size()I`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->P : Landroid/widget/EditText;`
+- 调方法 `android/widget/EditText->setText(Ljava/lang/CharSequence;)V`
+- 调方法 `b/s/m->H(Landroid/content/Context;Ljava/lang/CharSequence;)V`
+- 调方法 `java/lang/String->trim()Ljava/lang/String;`
+- JNI `NewStringUTF` 参数常量 `.*;`
+- 调方法 `java/lang/String->matches(Ljava/lang/String;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `.*;`
+- JNI `ExceptionCheck` 参数常量 `.*;`
+- JNI `DeleteLocalRef` 参数常量 `.*;`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->R : Lc/c/a/r3;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 调方法 `c/a/a/a/a->e(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallStaticObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->U : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 调方法 `c/a/a/a/a->g(Ljava/lang/StringBuilder;Ljava/lang/String;Lc/c/a/r3;)V`
+- JNI `CallStaticVoidMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+
+## `Java_com_didjdk_adbhelper_FastbootActivity_B__Landroid_hardware_usb_UsbDevice_2`  (1176 字节)
+
+涉及类：`android/hardware/usb/UsbDevice`、`android/hardware/usb/UsbInterface`
+
+Java 级调用：方法引用 8 处、字段引用 0 处、JNI 直调 18 处
+
+- 调方法 `android/hardware/usb/UsbDevice->getInterfaceCount()I`
+- 调方法 `android/hardware/usb/UsbDevice->getInterface(I)Landroid/hardware/usb/UsbInterface;`
+- JNI `CallObjectMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 调方法 `android/hardware/usb/UsbInterface->getInterfaceClass()I`
+- 调方法 `android/hardware/usb/UsbInterface->getInterfaceSubclass()I`
+- 调方法 `android/hardware/usb/UsbInterface->getInterfaceProtocol()I`
+- 调方法 `android/hardware/usb/UsbInterface->getInterfaceClass()I`
+- 调方法 `android/hardware/usb/UsbInterface->getInterfaceSubclass()I`
+- 调方法 `android/hardware/usb/UsbInterface->getInterfaceProtocol()I`
+
+## `Java_com_didjdk_adbhelper_FastbootActivity_C__`  (1628 字节)
+
+涉及类：`android/os/Handler`、`c/c/a/r3`、`com/didjdk/adbhelper/FastbootActivity`、`com/didjdk/adbhelper/FastbootActivity$c`
+
+Java 级调用：方法引用 5 处、字段引用 6 处、JNI 直调 30 处
+
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->t : Z`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->u : Z`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->v : Z`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->s : Z`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->c0 : Landroid/os/Handler;`
+- 调方法 `android/os/Handler->sendEmptyMessage(I)Z`
+- JNI `CallBooleanMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->R : Lc/c/a/r3;`
+- JNI `NewStringUTF` 参数常量 `su`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+- 引用类 `android/os/Handler`
+- JNI `AllocObject` 参数常量 `android/os/Handler`
+- JNI `ExceptionCheck` 参数常量 `android/os/Handler`
+- 调方法 `android/os/Handler-><init>()V`
+- 引用类 `com/didjdk/adbhelper/FastbootActivity$c`
+- JNI `AllocObject` 参数常量 `com/didjdk/adbhelper/FastbootActivity$c`
+- JNI `ExceptionCheck` 参数常量 `com/didjdk/adbhelper/FastbootActivity$c`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity$c-><init>(Lcom/didjdk/adbhelper/FastbootActivity;)V`
+- 调方法 `android/os/Handler->postDelayed(Ljava/lang/Runnable;J)Z`
+
+## `Java_com_didjdk_adbhelper_FastbootActivity_D__`  (5948 字节)
+
+涉及类：`android/app/Activity`、`android/os/Handler`、`b/s/m`、`c/a/a/a/a`、`c/c/a/m0`、`c/c/a/r3`、`com/didjdk/adbhelper/FastbootActivity`、`java/io/File`、`java/lang/StringBuilder`
+
+Java 级调用：方法引用 27 处、字段引用 13 处、JNI 直调 124 处
+
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->t : Z`
+- JNI `NewStringUTF` 参数常量 ` 2>&1;echo `
+- 调方法 `c/a/a/a/a->e(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallStaticObjectMethodA` 参数常量 ` 2>&1;echo `
+- JNI `ExceptionCheck` 参数常量 ` 2>&1;echo `
+- JNI `DeleteLocalRef` 参数常量 ` 2>&1;echo `
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->q : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 ` 2>&1;echo `
+- JNI `ExceptionCheck` 参数常量 ` 2>&1;echo `
+- JNI `NewStringUTF` 参数常量 `$(whoami)`
+- 调方法 `c/a/a/a/a->q(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallStaticObjectMethodA` 参数常量 `$(whoami)`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)`
+- JNI `DeleteLocalRef` 参数常量 `$(whoami)`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->U : Ljava/lang/String;`
+- JNI `SetObjectField` 参数常量 `$(whoami)`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)`
+- JNI `DeleteLocalRef` 参数常量 `$(whoami)`
+- 引用类 `c/c/a/r3`
+- JNI `AllocObject` 参数常量 `$(whoami)` `c/c/a/r3`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)` `c/c/a/r3`
+- 调方法 `c/c/a/r3-><init>(Landroid/content/Context;Z)V`
+- JNI `CallVoidMethodA` 参数常量 `$(whoami)`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->R : Lc/c/a/r3;`
+- JNI `SetObjectField` 参数常量 `$(whoami)`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)`
+- 用字段 `c/c/a/r3->h : Z`
+- JNI `SetBooleanField` 参数常量 `$(whoami)`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `$(whoami)` `java/lang/StringBuilder`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)` `java/lang/StringBuilder`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `$(whoami)`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->S : Ljava/lang/StringBuilder;`
+- JNI `SetObjectField` 参数常量 `$(whoami)`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->R : Lc/c/a/r3;`
+- JNI `GetObjectField` 参数常量 `$(whoami)`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)`
+- JNI `DeleteLocalRef` 参数常量 `$(whoami)`
+- JNI `DeleteLocalRef` 参数常量 `$(whoami)`
+- 引用类 `android/os/Handler`
+- JNI `AllocObject` 参数常量 `$(whoami)` `android/os/Handler`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)` `android/os/Handler`
+- JNI `DeleteLocalRef` 参数常量 `$(whoami)` `android/os/Handler`
+- 引用类 `c/c/a/m0`
+- JNI `AllocObject` 参数常量 `$(whoami)` `c/c/a/m0`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)` `c/c/a/m0`
+- 调方法 `c/c/a/m0-><init>(Lcom/didjdk/adbhelper/FastbootActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `$(whoami)`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)`
+- 调方法 `android/os/Handler-><init>(Landroid/os/Handler$Callback;)V`
+- JNI `CallVoidMethodA` 参数常量 `$(whoami)`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)`
+- 用字段 `c/c/a/r3->j : Landroid/os/Handler;`
+- JNI `SetObjectField` 参数常量 `$(whoami)`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->R : Lc/c/a/r3;`
+- JNI `GetObjectField` 参数常量 `$(whoami)`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)`
+- JNI `DeleteLocalRef` 参数常量 `$(whoami)`
+- JNI `DeleteLocalRef` 参数常量 `$(whoami)`
+- JNI `NewStringUTF` 参数常量 `chmod 755 `
+- 调方法 `c/a/a/a/a->e(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallStaticObjectMethodA` 参数常量 `chmod 755 `
+- JNI `ExceptionCheck` 参数常量 `chmod 755 `
+- JNI `DeleteLocalRef` 参数常量 `chmod 755 `
+- 调方法 `android/app/Activity->getFilesDir()Ljava/io/File;`
+- JNI `CallObjectMethodA` 参数常量 `chmod 755 `
+- JNI `ExceptionCheck` 参数常量 `chmod 755 `
+- JNI `DeleteLocalRef` 参数常量 `chmod 755 `
+- 调方法 `java/io/File->getAbsolutePath()Ljava/lang/String;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- JNI `NewStringUTF` 参数常量 `/fastboot` `@`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `/fastboot` `@`
+- JNI `ExceptionCheck` 参数常量 `/fastboot` `@`
+- JNI `DeleteLocalRef` 参数常量 `/fastboot` `@`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `/fastboot`
+- JNI `ExceptionCheck` 参数常量 `/fastboot`
+- JNI `DeleteLocalRef` 参数常量 `/fastboot`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `/fastboot`
+- JNI `ExceptionCheck` 参数常量 `/fastboot`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->u : Z`
+- JNI `GetBooleanField` 参数常量 `/fastboot`
+- JNI `ExceptionCheck` 参数常量 `/fastboot`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity->C()V`
+- JNI `CallVoidMethodA` 参数常量 `/fastboot`
+- JNI `ExceptionCheck` 参数常量 `/fastboot`
+- 调方法 `b/s/m->J(Landroid/content/Context;)Z`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->R : Lc/c/a/r3;`
+- JNI `NewStringUTF` 参数常量 `alias fastboot='`
+- 调方法 `c/a/a/a/a->e(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallStaticObjectMethodA` 参数常量 `alias fastboot='`
+- JNI `ExceptionCheck` 参数常量 `alias fastboot='`
+- JNI `DeleteLocalRef` 参数常量 `alias fastboot='`
+- 调方法 `android/app/Activity->getFilesDir()Ljava/io/File;`
+- JNI `CallObjectMethodA` 参数常量 `alias fastboot='`
+- JNI `ExceptionCheck` 参数常量 `alias fastboot='`
+- JNI `DeleteLocalRef` 参数常量 `alias fastboot='`
+- 调方法 `java/io/File->getAbsolutePath()Ljava/lang/String;`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- JNI `NewStringUTF` 参数常量 `/fastboot -s tcp:localhost:5007'` `@`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `/fastboot -s tcp:localhost:5007'` `@`
+- JNI `ExceptionCheck` 参数常量 `/fastboot -s tcp:localhost:5007'` `@`
+- JNI `DeleteLocalRef` 参数常量 `/fastboot -s tcp:localhost:5007'` `@`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `/fastboot -s tcp:localhost:5007'`
+- JNI `ExceptionCheck` 参数常量 `/fastboot -s tcp:localhost:5007'`
+- JNI `DeleteLocalRef` 参数常量 `/fastboot -s tcp:localhost:5007'`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `/fastboot -s tcp:localhost:5007'`
+- JNI `ExceptionCheck` 参数常量 `/fastboot -s tcp:localhost:5007'`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->R : Lc/c/a/r3;`
+- JNI `GetObjectField` 参数常量 `/fastboot -s tcp:localhost:5007'`
+- JNI `ExceptionCheck` 参数常量 `/fastboot -s tcp:localhost:5007'`
+- JNI `DeleteLocalRef` 参数常量 `/fastboot -s tcp:localhost:5007'`
+- JNI `DeleteLocalRef` 参数常量 `/fastboot -s tcp:localhost:5007'`
+- JNI `NewStringUTF` 参数常量 `echo `
+- 调方法 `c/a/a/a/a->e(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallStaticObjectMethodA` 参数常量 `echo `
+- JNI `ExceptionCheck` 参数常量 `echo `
+- JNI `DeleteLocalRef` 参数常量 `echo `
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->q : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `echo `
+- JNI `ExceptionCheck` 参数常量 `echo `
+- JNI `DeleteLocalRef` 参数常量 `echo `
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `echo ` `@`
+- JNI `ExceptionCheck` 参数常量 `echo ` `@`
+- JNI `DeleteLocalRef` 参数常量 `echo ` `@`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `echo ` `@`
+- JNI `ExceptionCheck` 参数常量 `echo ` `@`
+- JNI `DeleteLocalRef` 参数常量 `echo ` `@`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `echo `
+- JNI `ExceptionCheck` 参数常量 `echo `
+- JNI `DeleteLocalRef` 参数常量 `echo `
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+
+## `Java_com_didjdk_adbhelper_FastbootActivity_E___3BI`  (1692 字节)
+
+涉及类：`com/didjdk/adbhelper/FastbootActivity`、`java/io/OutputStream`、`java/lang/String`、`java/nio/ByteBuffer`、`java/nio/ByteOrder`
+
+Java 级调用：方法引用 8 处、字段引用 3 处、JNI 直调 32 处
+
+- 引用类 `java/lang/String`
+- JNI `AllocObject` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- 调方法 `java/lang/String-><init>([BII)V`
+- 调方法 `java/nio/ByteBuffer->allocate(I)Ljava/nio/ByteBuffer;`
+- 用字段 `java/nio/ByteOrder->BIG_ENDIAN : Ljava/nio/ByteOrder;`
+- 调方法 `java/nio/ByteBuffer->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;`
+- 调方法 `java/nio/ByteBuffer->putLong(J)Ljava/nio/ByteBuffer;`
+- 调方法 `java/nio/ByteBuffer->put([BII)Ljava/nio/ByteBuffer;`
+- JNI `CallObjectMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->a0 : Ljava/io/OutputStream;`
+- 调方法 `java/nio/ByteBuffer->array()[B`
+- 调方法 `java/io/OutputStream->write([B)V`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->a0 : Ljava/io/OutputStream;`
+- 调方法 `java/io/OutputStream->flush()V`
+
+## `Java_com_didjdk_adbhelper_FastbootActivity_onActivityResult__IILandroid_content_Intent_2`  (716 字节)
+
+涉及类：`android/content/Intent`、`android/widget/TextView`、`b/m/b/e`、`com/didjdk/adbhelper/FastbootActivity`
+
+Java 级调用：方法引用 3 处、字段引用 1 处、JNI 直调 10 处
+
+- JNI `NewStringUTF` 参数常量 `selectedFile_return`
+- 调方法 `android/content/Intent->getStringExtra(Ljava/lang/String;)Ljava/lang/String;`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->E : Landroid/widget/TextView;`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- 调方法 `b/m/b/e->onActivityResult(IILandroid/content/Intent;)V`
+- JNI `ExceptionCheck` 参数常量 `@`
+
+## `Java_com_didjdk_adbhelper_FastbootActivity_onCreate__Landroid_os_Bundle_2`  (21236 字节)
+
+涉及类：`android/app/Activity`、`android/app/Dialog`、`android/app/PendingIntent`、`android/content/Intent`、`android/content/IntentFilter`、`android/content/SharedPreferences`、`android/hardware/usb/UsbManager`、`android/os/Build$VERSION`、`android/view/View`、`android/widget/Button`、`android/widget/CheckBox`、`android/widget/EditText`
+
+Java 级调用：方法引用 94 处、字段引用 42 处、JNI 直调 417 处
+
+- 调方法 `b/b/c/j->onCreate(Landroid/os/Bundle;)V`
+- 调方法 `b/b/c/j->setContentView(I)V`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- 引用类 `androidx/appcompat/widget/Toolbar`
+- 强转 `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `androidx/appcompat/widget/Toolbar` `androidx/appcompat/widget/Toolbar`
+- 调方法 `b/b/c/j->w(Landroidx/appcompat/widget/Toolbar;)V`
+- JNI `CallVoidMethodA` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `androidx/appcompat/widget/Toolbar`
+- 调方法 `b/b/c/j->r()Lb/b/c/a;`
+- JNI `CallObjectMethodA` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `androidx/appcompat/widget/Toolbar`
+- 调方法 `b/b/c/a->m(Z)V`
+- JNI `CallVoidMethodA` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `androidx/appcompat/widget/Toolbar`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `androidx/appcompat/widget/Toolbar`
+- 引用类 `android/widget/TextView`
+- 强转 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->B : Landroid/widget/TextView;`
+- JNI `SetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->x : Landroid/view/View;`
+- JNI `SetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `android/view/View->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->y : Landroid/view/View;`
+- JNI `SetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `android/view/View->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `android/widget/TextView`
+- 强转 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->z : Landroid/widget/TextView;`
+- JNI `SetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `android/widget/TextView`
+- 强转 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->A : Landroid/widget/TextView;`
+- JNI `SetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `android/widget/ImageView`
+- 强转 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView` `android/widget/ImageView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->C : Landroid/widget/ImageView;`
+- JNI `SetObjectField` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 引用类 `c/c/a/o0`
+- JNI `AllocObject` 参数常量 `c/c/a/o0` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/o0` `android/widget/ImageView`
+- 调方法 `c/c/a/o0-><init>(Lcom/didjdk/adbhelper/FastbootActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 调方法 `android/widget/ImageView->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ImageView`
+- 引用类 `android/widget/ImageView`
+- 强转 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView` `android/widget/ImageView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->D : Landroid/widget/ImageView;`
+- JNI `SetObjectField` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ImageView`
+- 引用类 `c/c/a/s0`
+- JNI `AllocObject` 参数常量 `c/c/a/s0` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/s0` `android/widget/ImageView`
+- 调方法 `c/c/a/s0-><init>(Lcom/didjdk/adbhelper/FastbootActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 调方法 `android/widget/ImageView->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ImageView`
+- 引用类 `android/widget/TextView`
+- 强转 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->E : Landroid/widget/TextView;`
+- JNI `SetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `android/widget/Button`
+- 强转 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button` `android/widget/Button`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->H : Landroid/widget/Button;`
+- JNI `SetObjectField` 参数常量 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/Button`
+- 引用类 `c/c/a/g0`
+- JNI `AllocObject` 参数常量 `c/c/a/g0` `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/g0` `android/widget/Button`
+- 调方法 `c/c/a/g0-><init>(Lcom/didjdk/adbhelper/FastbootActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button`
+- 调方法 `android/widget/Button->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/Button`
+- 引用类 `android/widget/Spinner`
+- 强转 `android/widget/Spinner`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Spinner` `android/widget/Spinner`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->G : Landroid/widget/Spinner;`
+- JNI `SetObjectField` 参数常量 `android/widget/Spinner`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Spinner`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/Spinner`
+- 引用类 `c/c/a/h3`
+- JNI `AllocObject` 参数常量 `c/c/a/h3` `android/widget/Spinner`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/h3` `android/widget/Spinner`
+- 调方法 `c/c/a/h3-><init>(Lcom/didjdk/adbhelper/FastbootActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/Spinner`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Spinner`
+- 调方法 `android/widget/Spinner->setOnItemSelectedListener(Landroid/widget/AdapterView$OnItemSelectedListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/Spinner`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Spinner`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/Spinner`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Spinner`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/Spinner`
+- 引用类 `android/widget/TextView`
+- 强转 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->F : Landroid/widget/TextView;`
+- JNI `SetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `c/c/a/l0`
+- JNI `AllocObject` 参数常量 `c/c/a/l0` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/l0` `android/widget/TextView`
+- 调方法 `c/c/a/l0-><init>(Lcom/didjdk/adbhelper/FastbootActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `android/widget/TextView->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `android/widget/Button`
+- 强转 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button` `android/widget/Button`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->I : Landroid/widget/Button;`
+- JNI `SetObjectField` 参数常量 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/Button`
+- 引用类 `c/c/a/b0`
+- JNI `AllocObject` 参数常量 `c/c/a/b0` `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/b0` `android/widget/Button`
+- 调方法 `c/c/a/b0-><init>(Lcom/didjdk/adbhelper/FastbootActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button`
+- 调方法 `android/widget/Button->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/Button`
+- 引用类 `android/widget/TextView`
+- 强转 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->N : Landroid/widget/TextView;`
+- JNI `SetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `android/widget/EditText`
+- 强转 `android/widget/EditText`
+- JNI `ExceptionCheck` 参数常量 `android/widget/EditText` `android/widget/EditText`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->P : Landroid/widget/EditText;`
+- JNI `SetObjectField` 参数常量 `android/widget/EditText`
+- JNI `ExceptionCheck` 参数常量 `android/widget/EditText`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/EditText`
+- 引用类 `c/c/a/t0`
+- JNI `AllocObject` 参数常量 `c/c/a/t0` `android/widget/EditText`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/t0` `android/widget/EditText`
+- 调方法 `c/c/a/t0-><init>(Lcom/didjdk/adbhelper/FastbootActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/EditText`
+- JNI `ExceptionCheck` 参数常量 `android/widget/EditText`
+- 调方法 `android/widget/EditText->setOnKeyListener(Landroid/view/View$OnKeyListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/EditText`
+- JNI `ExceptionCheck` 参数常量 `android/widget/EditText`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->P : Landroid/widget/EditText;`
+- JNI `GetObjectField` 参数常量 `android/widget/EditText`
+- JNI `ExceptionCheck` 参数常量 `android/widget/EditText`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/EditText`
+- 调方法 `android/widget/EditText->requestFocus()Z`
+- JNI `CallBooleanMethodA` 参数常量 `android/widget/EditText`
+- JNI `ExceptionCheck` 参数常量 `android/widget/EditText`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/EditText`
+- JNI `ExceptionCheck` 参数常量 `android/widget/EditText`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/EditText`
+- 引用类 `android/widget/Button`
+- 强转 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button` `android/widget/Button`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->O : Landroid/widget/Button;`
+- JNI `SetObjectField` 参数常量 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/Button`
+- 引用类 `c/c/a/i3`
+- JNI `AllocObject` 参数常量 `c/c/a/i3` `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/i3` `android/widget/Button`
+- 调方法 `c/c/a/i3-><init>(Lcom/didjdk/adbhelper/FastbootActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button`
+- 调方法 `android/widget/Button->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/Button`
+- 引用类 `android/content/IntentFilter`
+- JNI `AllocObject` 参数常量 `android/content/IntentFilter` `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/content/IntentFilter` `android/widget/Button`
+- 调方法 `android/content/IntentFilter-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/Button`
+- JNI `NewStringUTF` 参数常量 `android.hardware.usb.action.USB_DEVICE_ATTACHED` `android/widget/Button`
+- 调方法 `android/content/IntentFilter->addAction(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/Button`
+- JNI `NewStringUTF` 参数常量 `android.hardware.usb.action.USB_DEVICE_DETACHED` `android/widget/Button`
+- 调方法 `android/content/IntentFilter->addAction(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/Button`
+- JNI `NewStringUTF` 参数常量 `com.didjdk.adbconnect.usb.permission` `android/widget/Button`
+- 调方法 `android/content/IntentFilter->addAction(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `android/widget/Button`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->b0 : Landroid/content/BroadcastReceiver;`
+- JNI `GetObjectField` 参数常量 `W` `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `W` `android/widget/Button`
+- 调方法 `android/app/Activity->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;`
+- JNI `CallObjectMethodA` 参数常量 `v` `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `v` `android/widget/Button`
+- JNI `DeleteLocalRef` 参数常量 `v` `android/widget/Button`
+- JNI `DeleteLocalRef` 参数常量 `v` `android/widget/Button`
+- JNI `NewStringUTF` 参数常量 `usb` `android/widget/Button`
+- 调方法 `android/app/Activity->getSystemService(Ljava/lang/String;)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `v` `android/widget/Button`
+- JNI `ExceptionCheck` 参数常量 `v` `android/widget/Button`
+- JNI `DeleteLocalRef` 参数常量 `v` `android/widget/Button`
+- 引用类 `android/hardware/usb/UsbManager`
+- 强转 `android/hardware/usb/UsbManager`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbManager` `android/hardware/usb/UsbManager`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->W : Landroid/hardware/usb/UsbManager;`
+- JNI `SetObjectField` 参数常量 `android/hardware/usb/UsbManager`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbManager`
+- 调方法 `android/app/Activity->getIntent()Landroid/content/Intent;`
+- JNI `CallObjectMethodA` 参数常量 `v` `android/hardware/usb/UsbManager`
+- JNI `ExceptionCheck` 参数常量 `v` `android/hardware/usb/UsbManager`
+- JNI `DeleteLocalRef` 参数常量 `v` `android/hardware/usb/UsbManager`
+- JNI `DeleteLocalRef` 参数常量 `v` `android/hardware/usb/UsbManager`
+- JNI `NewStringUTF` 参数常量 `device` `android/hardware/usb/UsbManager`
+- 调方法 `android/content/Intent->getParcelableExtra(Ljava/lang/String;)Landroid/os/Parcelable;`
+- JNI `CallObjectMethodA` 参数常量 `android/hardware/usb/UsbManager`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbManager`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbManager`
+- 引用类 `android/hardware/usb/UsbDevice`
+- 强转 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice` `android/hardware/usb/UsbDevice`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity->B(Landroid/hardware/usb/UsbDevice;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity->y(Landroid/hardware/usb/UsbDevice;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->W : Landroid/hardware/usb/UsbManager;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/hardware/usb/UsbManager->getDeviceList()Ljava/util/HashMap;`
+- JNI `CallObjectMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `java/util/HashMap->keySet()Ljava/util/Set;`
+- JNI `CallObjectMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `java/util/Set->iterator()Ljava/util/Iterator;`
+- JNI `CallObjectMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `java/util/Iterator->hasNext()Z`
+- JNI `CallBooleanMethodA` 参数常量 `$` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `$` `android/hardware/usb/UsbDevice`
+- 调方法 `java/util/Iterator->next()Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `$` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `$` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `$` `android/hardware/usb/UsbDevice`
+- 引用类 `java/lang/String`
+- 强转 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String` `java/lang/String`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->W : Landroid/hardware/usb/UsbManager;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `android/hardware/usb/UsbManager->getDeviceList()Ljava/util/HashMap;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 调方法 `java/util/HashMap->get(Ljava/lang/Object;)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- 引用类 `android/hardware/usb/UsbDevice`
+- 强转 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice` `android/hardware/usb/UsbDevice`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity->B(Landroid/hardware/usb/UsbDevice;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->W : Landroid/hardware/usb/UsbManager;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/hardware/usb/UsbManager->hasPermission(Landroid/hardware/usb/UsbDevice;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity->y(Landroid/hardware/usb/UsbDevice;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->u : Z`
+- JNI `GetBooleanField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->W : Landroid/hardware/usb/UsbManager;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/app/Activity->getApplicationContext()Landroid/content/Context;`
+- JNI `CallObjectMethodA` 参数常量 `v` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `v` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `v` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `v` `android/hardware/usb/UsbDevice`
+- 引用类 `android/content/Intent`
+- JNI `AllocObject` 参数常量 `android/content/Intent` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/content/Intent` `android/hardware/usb/UsbDevice`
+- 调方法 `android/content/Intent-><init>(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/app/PendingIntent->getBroadcast(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;`
+- JNI `CallStaticObjectMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/hardware/usb/UsbManager->requestPermission(Landroid/hardware/usb/UsbDevice;Landroid/app/PendingIntent;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->s : Z`
+- JNI `SetBooleanField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `b/s/m->J(Landroid/content/Context;)Z`
+- JNI `CallStaticBooleanMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->u : Z`
+- JNI `SetBooleanField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity->D()V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->d0 : Z`
+- JNI `SetBooleanField` 参数常量 `6` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `6` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `6` `android/hardware/usb/UsbDevice`
+- 引用类 `java/lang/Thread`
+- JNI `AllocObject` 参数常量 `java/lang/Thread` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Thread` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Thread` `android/hardware/usb/UsbDevice`
+- 引用类 `c/c/a/e0`
+- JNI `AllocObject` 参数常量 `c/c/a/e0` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/e0` `android/hardware/usb/UsbDevice`
+- 调方法 `c/c/a/e0-><init>(Lcom/didjdk/adbhelper/FastbootActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/Thread-><init>(Ljava/lang/Runnable;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `java/lang/Thread->start()V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `android/os/Build$VERSION->SDK_INT : I`
+- JNI `GetStaticIntField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `android.permission.READ_EXTERNAL_STORAGE` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android.permission.READ_EXTERNAL_STORAGE` `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `android.permission.WRITE_EXTERNAL_STORAGE` `android/hardware/usb/UsbDevice`
+- 引用类 `java/lang/String`
+- JNI `NewObjectArray` 参数常量 `java/lang/String` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `Ljava/lang/String;` `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `Ljava/lang/String;` `android/hardware/usb/UsbDevice`
+- JNI `GetObjectArrayElement` 参数常量 `Ljava/lang/String;` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `Ljava/lang/String;` `android/hardware/usb/UsbDevice`
+- 调方法 `b/h/c/a->a(Landroid/content/Context;Ljava/lang/String;)I`
+- JNI `CallStaticIntMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `GetObjectArrayElement` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `b/h/c/a->a(Landroid/content/Context;Ljava/lang/String;)I`
+- JNI `CallStaticIntMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `b/h/b/a->d(Landroid/app/Activity;[Ljava/lang/String;I)V`
+- JNI `CallStaticVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `b/s/j->a(Landroid/content/Context;)Landroid/content/SharedPreferences;`
+- JNI `CallStaticObjectMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `show_fastboot_dialog` `android/hardware/usb/UsbDevice`
+- 调方法 `android/content/SharedPreferences->getBoolean(Ljava/lang/String;Z)Z`
+- JNI `CallBooleanMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 引用类 `c/c/a/a4/h`
+- JNI `AllocObject` 参数常量 `c/c/a/a4/h` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/a4/h` `android/hardware/usb/UsbDevice`
+- 调方法 `c/c/a/a4/h-><init>(Landroid/content/Context;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `c/c/a/a4/h->a : Lb/b/c/i;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/app/Dialog->setCancelable(Z)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `c/c/a/a4/h->b : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/widget/TextView->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `c/c/a/a4/h->b : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `c/c/a/a4/h->d : Landroid/widget/CheckBox;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/widget/CheckBox->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `c/c/a/a4/h->d : Landroid/widget/CheckBox;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/widget/CheckBox->setText(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `c/c/a/a4/h->d : Landroid/widget/CheckBox;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/widget/CheckBox->setChecked(Z)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `c/c/a/a4/h->d : Landroid/widget/CheckBox;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/widget/CheckBox->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 引用类 `c/c/a/r0`
+- JNI `AllocObject` 参数常量 `c/c/a/r0` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r0` `android/hardware/usb/UsbDevice`
+- 调方法 `c/c/a/r0-><init>(Lcom/didjdk/adbhelper/FastbootActivity;Lc/c/a/a4/h;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `c/c/a/a4/h->d(Ljava/lang/String;Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 引用类 `c/c/a/j0`
+- JNI `AllocObject` 参数常量 `c/c/a/j0` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/j0` `android/hardware/usb/UsbDevice`
+- 调方法 `c/c/a/j0-><init>(Lcom/didjdk/adbhelper/FastbootActivity;Lc/c/a/a4/h;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `c/c/a/a4/h->f : Landroid/widget/Button;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/widget/Button->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `c/c/a/a4/h->f : Landroid/widget/Button;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/widget/Button->setText(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `c/c/a/a4/h->f : Landroid/widget/Button;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/widget/Button->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 引用类 `c/c/a/z`
+- JNI `AllocObject` 参数常量 `c/c/a/z` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/z` `android/hardware/usb/UsbDevice`
+- 调方法 `c/c/a/z-><init>(Lcom/didjdk/adbhelper/FastbootActivity;Landroid/content/SharedPreferences;Lc/c/a/a4/h;)V`
+- JNI `CallVoidMethodA` 参数常量 `@` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `@` `android/hardware/usb/UsbDevice`
+- 用字段 `c/c/a/a4/h->g : Landroid/widget/Button;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/widget/Button->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `c/c/a/a4/h->g : Landroid/widget/Button;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `NewStringUTF` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/widget/Button->setText(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `c/c/a/a4/h->g : Landroid/widget/Button;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/widget/Button->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- 用字段 `c/c/a/a4/h->a : Lb/b/c/i;`
+- JNI `GetObjectField` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `android/hardware/usb/UsbDevice`
+- JNI `DeleteLocalRef` 参数常量 `android/hardware/usb/UsbDevice`
+- 调方法 `android/app/Dialog->show()V`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->u : Z`
+- JNI `SetBooleanField` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity->D()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/hardware/usb/UsbDevice`
+
+## `Java_com_didjdk_adbhelper_FastbootActivity_onCreateOptionsMenu__Landroid_view_Menu_2`  (916 字节)
+
+涉及类：`android/view/Menu`、`android/view/MenuInflater`、`android/view/MenuItem`、`b/b/c/j`、`b/s/m`
+
+Java 级调用：方法引用 5 处、字段引用 0 处、JNI 直调 15 处
+
+- 调方法 `b/b/c/j->getMenuInflater()Landroid/view/MenuInflater;`
+- 调方法 `android/view/MenuInflater->inflate(ILandroid/view/Menu;)V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 调方法 `b/s/m->J(Landroid/content/Context;)Z`
+- 调方法 `android/view/Menu->findItem(I)Landroid/view/MenuItem;`
+- 调方法 `android/view/MenuItem->setTitle(Ljava/lang/CharSequence;)Landroid/view/MenuItem;`
+
+## `Java_com_didjdk_adbhelper_FastbootActivity_onDestroy__`  (1136 字节)
+
+涉及类：`android/app/Activity`、`b/b/c/j`、`b/s/m`、`com/didjdk/adbhelper/FastbootActivity`、`com/didjdk/adbhelper/FastbootActivity$a`、`java/lang/Thread`
+
+Java 级调用：方法引用 6 处、字段引用 1 处、JNI 直调 19 处
+
+- 调方法 `b/b/c/j->onDestroy()V`
+- 调方法 `b/s/m->J(Landroid/content/Context;)Z`
+- 引用类 `java/lang/Thread`
+- JNI `AllocObject` 参数常量 `java/lang/Thread`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Thread`
+- 引用类 `com/didjdk/adbhelper/FastbootActivity$a`
+- JNI `AllocObject` 参数常量 `com/didjdk/adbhelper/FastbootActivity$a`
+- JNI `ExceptionCheck` 参数常量 `com/didjdk/adbhelper/FastbootActivity$a`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity$a-><init>(Lcom/didjdk/adbhelper/FastbootActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 调方法 `java/lang/Thread-><init>(Ljava/lang/Runnable;)V`
+- 调方法 `java/lang/Thread->start()V`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->b0 : Landroid/content/BroadcastReceiver;`
+- 调方法 `android/app/Activity->unregisterReceiver(Landroid/content/BroadcastReceiver;)V`
+
+## `Java_com_didjdk_adbhelper_FastbootActivity_onOptionsItemSelected__Landroid_view_MenuItem_2`  (6608 字节)
+
+涉及类：`android/app/Activity`、`android/app/Dialog`、`android/view/MenuItem`、`android/widget/Button`、`android/widget/TextView`、`androidx/activity/ComponentActivity`、`b/s/m`、`c/a/a/a/a`、`c/c/a/a4/h`、`c/c/a/i0`、`c/c/a/k0`、`c/c/a/r3`
+
+Java 级调用：方法引用 29 处、字段引用 15 处、JNI 直调 121 处
+
+- 调方法 `android/view/MenuItem->getItemId()I`
+- 调方法 `androidx/activity/ComponentActivity->onBackPressed()V`
+- 调方法 `b/s/m->J(Landroid/content/Context;)Z`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->u : Z`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->N : Landroid/widget/TextView;`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->R : Lc/c/a/r3;`
+- 调方法 `c/c/a/r3->d()V`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity->D()V`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->s : Z`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->N : Landroid/widget/TextView;`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->R : Lc/c/a/r3;`
+- JNI `NewStringUTF` 参数常量 `echo `
+- 调方法 `c/a/a/a/a->e(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallStaticObjectMethodA` 参数常量 `echo `
+- JNI `ExceptionCheck` 参数常量 `echo `
+- JNI `DeleteLocalRef` 参数常量 `echo `
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->q : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `echo `
+- JNI `ExceptionCheck` 参数常量 `echo `
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `echo ` `@`
+- JNI `ExceptionCheck` 参数常量 `echo ` `@`
+- JNI `DeleteLocalRef` 参数常量 `echo ` `@`
+- JNI `DeleteLocalRef` 参数常量 `echo ` `@`
+- JNI `NewStringUTF` 参数常量 `$(whoami)` `@`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `$(whoami)` `@`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)` `@`
+- JNI `DeleteLocalRef` 参数常量 `$(whoami)` `@`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `$(whoami)`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)`
+- JNI `DeleteLocalRef` 参数常量 `$(whoami)`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+- JNI `DeleteLocalRef` 参数常量 `$(whoami)`
+- 引用类 `c/c/a/a4/h`
+- JNI `AllocObject` 参数常量 `$(whoami)` `c/c/a/a4/h`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)` `c/c/a/a4/h`
+- 调方法 `c/c/a/a4/h-><init>(Landroid/content/Context;)V`
+- JNI `CallVoidMethodA` 参数常量 `$(whoami)`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)`
+- 用字段 `c/c/a/a4/h->b : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `$(whoami)`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)`
+- 调方法 `android/widget/TextView->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `$(whoami)`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)`
+- 用字段 `c/c/a/a4/h->b : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `$(whoami)`
+- JNI `ExceptionCheck` 参数常量 `$(whoami)`
+- JNI `DeleteLocalRef` 参数常量 `$(whoami)`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- 调方法 `c/c/a/a4/h->c(Ljava/lang/String;)V`
+- 引用类 `c/c/a/k0`
+- JNI `AllocObject` 参数常量 `c/c/a/k0`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/k0`
+- 调方法 `c/c/a/k0-><init>(Lcom/didjdk/adbhelper/FastbootActivity;Lc/c/a/a4/h;)V`
+- 用字段 `c/c/a/a4/h->f : Landroid/widget/Button;`
+- 调方法 `android/widget/Button->setVisibility(I)V`
+- 用字段 `c/c/a/a4/h->f : Landroid/widget/Button;`
+- 调方法 `android/widget/Button->setText(Ljava/lang/CharSequence;)V`
+- 用字段 `c/c/a/a4/h->f : Landroid/widget/Button;`
+- 调方法 `android/widget/Button->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- 引用类 `c/c/a/a4/h`
+- JNI `AllocObject` 参数常量 `c/c/a/a4/h`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/a4/h`
+- 调方法 `c/c/a/a4/h-><init>(Landroid/content/Context;)V`
+- 用字段 `c/c/a/a4/h->b : Landroid/widget/TextView;`
+- 调方法 `android/widget/TextView->setVisibility(I)V`
+- 用字段 `c/c/a/a4/h->b : Landroid/widget/TextView;`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- 调方法 `android/app/Activity->getString(I)Ljava/lang/String;`
+- 引用类 `c/c/a/i0`
+- JNI `AllocObject` 参数常量 `c/c/a/i0`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/i0`
+- 调方法 `c/c/a/i0-><init>(Lcom/didjdk/adbhelper/FastbootActivity;Lc/c/a/a4/h;)V`
+- 调方法 `c/c/a/a4/h->d(Ljava/lang/String;Landroid/view/View$OnClickListener;)V`
+- 调方法 `android/app/Activity->getString(I)Ljava/lang/String;`
+- 调方法 `c/c/a/a4/h->b(Ljava/lang/String;)V`
+- 用字段 `c/c/a/a4/h->a : Lb/b/c/i;`
+- 调方法 `android/app/Dialog->show()V`
+
+## `Java_com_didjdk_adbhelper_FastbootActivity_onRequestPermissionsResult__I_3Ljava_lang_String_2_3I`  (580 字节)
+
+涉及类：`android/app/Activity`、`b/s/m`
+
+Java 级调用：方法引用 2 处、字段引用 0 处、JNI 直调 10 处
+
+- 调方法 `android/app/Activity->getString(I)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 调方法 `b/s/m->H(Landroid/content/Context;Ljava/lang/CharSequence;)V`
+
+## `Java_com_didjdk_adbhelper_FastbootActivity_x__Lcom_didjdk_adbhelper_FastbootActivity_2Landroid_hardware_usb_UsbDevice_2Landroid_hardware_usb_UsbInterface_2`  (3172 字节)
+
+涉及类：`android/app/Activity`、`android/hardware/usb/UsbDeviceConnection`、`android/hardware/usb/UsbManager`、`android/os/Handler`、`c/c/a/j3`、`c/c/a/v3`、`com/didjdk/adbhelper/FastbootActivity`
+
+Java 级调用：方法引用 9 处、字段引用 10 处、JNI 直调 66 处
+
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->W : Landroid/hardware/usb/UsbManager;`
+- 调方法 `android/hardware/usb/UsbManager->openDevice(Landroid/hardware/usb/UsbDevice;)Landroid/hardware/usb/UsbDeviceConnection;`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->X : Landroid/hardware/usb/UsbDeviceConnection;`
+- 调方法 `android/hardware/usb/UsbDeviceConnection->claimInterface(Landroid/hardware/usb/UsbInterface;Z)Z`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->c0 : Landroid/os/Handler;`
+- 调方法 `android/os/Handler->sendEmptyMessage(I)Z`
+- JNI `CallBooleanMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 引用类 `c/c/a/v3`
+- JNI `AllocObject` 参数常量 `c/c/a/v3`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/v3`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->X : Landroid/hardware/usb/UsbDeviceConnection;`
+- 调方法 `c/c/a/v3-><init>(Landroid/hardware/usb/UsbDeviceConnection;Landroid/hardware/usb/UsbInterface;)V`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->Y : Lc/c/a/v3;`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->V : Landroid/hardware/usb/UsbDevice;`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->c0 : Landroid/os/Handler;`
+- 调方法 `android/os/Handler->sendEmptyMessage(I)Z`
+- JNI `CallBooleanMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 引用类 `c/c/a/j3`
+- JNI `AllocObject` 参数常量 `c/c/a/j3`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/j3`
+- 调方法 `c/c/a/j3-><init>(Lcom/didjdk/adbhelper/FastbootActivity;)V`
+- 调方法 `android/app/Activity->runOnUiThread(Ljava/lang/Runnable;)V`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->X : Landroid/hardware/usb/UsbDeviceConnection;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 调方法 `android/hardware/usb/UsbDeviceConnection->close()V`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->c0 : Landroid/os/Handler;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 调方法 `android/os/Handler->sendEmptyMessage(I)Z`
+- JNI `CallBooleanMethodA` 参数常量 `java/lang/NullPointerException` `@`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `@`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `@`
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->V : Landroid/hardware/usb/UsbDevice;`
+- JNI `SetObjectField` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `MonitorExit` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `MonitorExit` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `Throw` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- instanceof `java/lang/Throwable`
+- JNI `Throw` 参数常量 `java/lang/NullPointerException` `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Throwable`
+
+## `Java_com_didjdk_adbhelper_FastbootActivity_y__Landroid_hardware_usb_UsbDevice_2`  (580 字节)
+
+涉及类：`com/didjdk/adbhelper/FastbootActivity`、`com/didjdk/adbhelper/FastbootActivity$b`、`java/lang/Thread`
+
+Java 级调用：方法引用 2 处、字段引用 1 处、JNI 直调 10 处
+
+- 用字段 `com/didjdk/adbhelper/FastbootActivity->u : Z`
+- 引用类 `com/didjdk/adbhelper/FastbootActivity$b`
+- JNI `AllocObject` 参数常量 `com/didjdk/adbhelper/FastbootActivity$b`
+- JNI `ExceptionCheck` 参数常量 `com/didjdk/adbhelper/FastbootActivity$b`
+- 调方法 `com/didjdk/adbhelper/FastbootActivity$b-><init>(Lcom/didjdk/adbhelper/FastbootActivity;Landroid/hardware/usb/UsbDevice;)V`
+- 调方法 `java/lang/Thread->start()V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+
+## `Java_com_didjdk_adbhelper_FastbootActivity_z__Ljava_lang_String_2I`  (1088 字节)
+
+涉及类：`android/graphics/Color`、`android/text/SpannableString`、`android/text/style/ForegroundColorSpan`
+
+Java 级调用：方法引用 5 处、字段引用 0 处、JNI 直调 20 处
+
+- 引用类 `android/text/SpannableString`
+- JNI `AllocObject` 参数常量 `android/text/SpannableString`
+- JNI `ExceptionCheck` 参数常量 `android/text/SpannableString`
+- 调方法 `android/text/SpannableString-><init>(Ljava/lang/CharSequence;)V`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `#FF3AA23A` `NullPointerException`
+- JNI `NewStringUTF` 参数常量 `#FFFFFF` `NullPointerException`
+- 引用类 `android/text/style/ForegroundColorSpan`
+- JNI `AllocObject` 参数常量 `android/text/style/ForegroundColorSpan`
+- JNI `ExceptionCheck` 参数常量 `android/text/style/ForegroundColorSpan`
+- 调方法 `android/graphics/Color->parseColor(Ljava/lang/String;)I`
+- JNI `CallStaticIntMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 调方法 `android/text/style/ForegroundColorSpan-><init>(I)V`
+- 调方法 `android/text/SpannableString->length()I`
+- 调方法 `android/text/SpannableString->setSpan(Ljava/lang/Object;III)V`
+
+## `Java_com_didjdk_adbhelper_FeedbackActivity_onCreate__Landroid_os_Bundle_2`  (1116 字节)
+
+涉及类：`android/view/View`、`b/b/c/a`、`b/b/c/j`、`c/c/a/v0`、`c/c/a/y2`
+
+Java 级调用：方法引用 7 处、字段引用 0 处、JNI 直调 19 处
+
+- 调方法 `c/c/a/y2->onCreate(Landroid/os/Bundle;)V`
+- 调方法 `b/b/c/j->setContentView(I)V`
+- 调方法 `b/b/c/j->r()Lb/b/c/a;`
+- JNI `CallObjectMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 调方法 `b/b/c/a->m(Z)V`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- 引用类 `c/c/a/v0`
+- JNI `AllocObject` 参数常量 `c/c/a/v0`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/v0`
+- 调方法 `c/c/a/v0-><init>(Lcom/didjdk/adbhelper/FeedbackActivity;)V`
+- 调方法 `android/view/View->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+
+## `Java_com_didjdk_adbhelper_FilePickerActivity_onCreate__Landroid_os_Bundle_2`  (5936 字节)
+
+涉及类：`android/app/Activity`、`android/content/Intent`、`android/content/SharedPreferences`、`android/os/Build$VERSION`、`android/os/Environment`、`android/widget/TextView`、`b/b/c/a`、`b/b/c/j`、`b/h/b/a`、`b/h/c/a`、`b/s/j`、`c/a/a/a/a`
+
+Java 级调用：方法引用 33 处、字段引用 6 处、JNI 直调 112 处
+
+- 调方法 `c/c/a/y2->onCreate(Landroid/os/Bundle;)V`
+- 调方法 `b/b/c/j->setContentView(I)V`
+- 调方法 `android/app/Activity->getIntent()Landroid/content/Intent;`
+- JNI `NewStringUTF` 参数常量 `picker_mode`
+- 调方法 `android/content/Intent->getIntExtra(Ljava/lang/String;I)I`
+- JNI `CallIntMethodA` 参数常量 `picker_mode`
+- JNI `ExceptionCheck` 参数常量 `picker_mode`
+- 用字段 `com/didjdk/adbhelper/FilePickerActivity->q : I`
+- JNI `SetIntField` 参数常量 `picker_mode`
+- JNI `ExceptionCheck` 参数常量 `picker_mode`
+- 调方法 `b/s/j->a(Landroid/content/Context;)Landroid/content/SharedPreferences;`
+- JNI `CallStaticObjectMethodA` 参数常量 `picker_mode`
+- JNI `ExceptionCheck` 参数常量 `picker_mode`
+- JNI `DeleteLocalRef` 参数常量 `picker_mode`
+- JNI `DeleteLocalRef` 参数常量 `picker_mode`
+- JNI `NewStringUTF` 参数常量 `last_used_directory`
+- 调方法 `c/a/a/a/a->e(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallStaticObjectMethodA` 参数常量 `last_used_directory`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory`
+- JNI `DeleteLocalRef` 参数常量 `last_used_directory`
+- 用字段 `com/didjdk/adbhelper/FilePickerActivity->q : I`
+- JNI `GetIntField` 参数常量 `last_used_directory`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory`
+- 调方法 `java/lang/StringBuilder->append(I)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `last_used_directory`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory`
+- JNI `DeleteLocalRef` 参数常量 `last_used_directory`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `last_used_directory`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory`
+- JNI `DeleteLocalRef` 参数常量 `last_used_directory`
+- 调方法 `android/os/Environment->getExternalStorageDirectory()Ljava/io/File;`
+- JNI `CallStaticObjectMethodA` 参数常量 `last_used_directory`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory`
+- 调方法 `java/io/File->getAbsolutePath()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `last_used_directory`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory`
+- JNI `DeleteLocalRef` 参数常量 `last_used_directory`
+- 调方法 `android/content/SharedPreferences->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `last_used_directory`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory`
+- JNI `DeleteLocalRef` 参数常量 `last_used_directory`
+- 用字段 `com/didjdk/adbhelper/FilePickerActivity->w : Ljava/lang/String;`
+- JNI `SetObjectField` 参数常量 `last_used_directory`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `last_used_directory`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory`
+- JNI `DeleteLocalRef` 参数常量 `last_used_directory`
+- 引用类 `androidx/appcompat/widget/Toolbar`
+- 强转 `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory` `androidx/appcompat/widget/Toolbar` `androidx/appcompat/widget/Toolbar`
+- 调方法 `b/b/c/j->w(Landroidx/appcompat/widget/Toolbar;)V`
+- JNI `CallVoidMethodA` 参数常量 `last_used_directory` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory` `androidx/appcompat/widget/Toolbar`
+- 调方法 `b/b/c/j->r()Lb/b/c/a;`
+- JNI `CallObjectMethodA` 参数常量 `last_used_directory` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory` `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `last_used_directory` `androidx/appcompat/widget/Toolbar`
+- 调方法 `b/b/c/a->m(Z)V`
+- JNI `CallVoidMethodA` 参数常量 `last_used_directory` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory` `androidx/appcompat/widget/Toolbar`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `last_used_directory` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory` `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `last_used_directory` `androidx/appcompat/widget/Toolbar`
+- 引用类 `android/widget/TextView`
+- 强转 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory` `android/widget/TextView` `android/widget/TextView`
+- 调方法 `android/widget/TextView->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `last_used_directory` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/FilePickerActivity->q : I`
+- JNI `GetIntField` 参数常量 `last_used_directory` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory` `android/widget/TextView`
+- 调方法 `android/widget/TextView->setText(I)V`
+- JNI `CallVoidMethodA` 参数常量 `last_used_directory` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory` `android/widget/TextView`
+- 调方法 `b/b/c/j->r()Lb/b/c/a;`
+- JNI `CallObjectMethodA` 参数常量 `last_used_directory` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `last_used_directory` `android/widget/TextView`
+- 调方法 `b/b/c/j->r()Lb/b/c/a;`
+- JNI `CallObjectMethodA` 参数常量 `last_used_directory` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `last_used_directory` `android/widget/TextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `last_used_directory` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `last_used_directory` `android/widget/TextView`
+- 引用类 `android/widget/TextView`
+- 强转 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory` `android/widget/TextView` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/FilePickerActivity->s : Landroid/widget/TextView;`
+- JNI `SetObjectField` 参数常量 `last_used_directory` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory` `android/widget/TextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `last_used_directory` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `last_used_directory` `android/widget/TextView`
+- 引用类 `android/widget/TextView`
+- 强转 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory` `android/widget/TextView` `android/widget/TextView`
+- 调方法 `android/widget/TextView->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `last_used_directory` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory` `android/widget/TextView`
+- 用字段 `android/os/Build$VERSION->SDK_INT : I`
+- JNI `GetStaticIntField` 参数常量 `last_used_directory` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `last_used_directory` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `last_used_directory` `android/widget/TextView`
+- JNI `NewStringUTF` 参数常量 `android.permission.READ_EXTERNAL_STORAGE` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android.permission.READ_EXTERNAL_STORAGE` `android/widget/TextView`
+- JNI `NewStringUTF` 参数常量 `android.permission.WRITE_EXTERNAL_STORAGE` `android/widget/TextView`
+- 引用类 `java/lang/String`
+- JNI `NewObjectArray` 参数常量 `android.permission.WRITE_EXTERNAL_STORAGE` `java/lang/String` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android.permission.WRITE_EXTERNAL_STORAGE` `Ljava/lang/String;` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android.permission.WRITE_EXTERNAL_STORAGE` `Ljava/lang/String;` `android/widget/TextView`
+- JNI `GetObjectArrayElement` 参数常量 `android.permission.WRITE_EXTERNAL_STORAGE` `Ljava/lang/String;` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android.permission.WRITE_EXTERNAL_STORAGE` `Ljava/lang/String;` `android/widget/TextView`
+- 调方法 `b/h/c/a->a(Landroid/content/Context;Ljava/lang/String;)I`
+- JNI `CallStaticIntMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `GetObjectArrayElement` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 调方法 `b/h/c/a->a(Landroid/content/Context;Ljava/lang/String;)I`
+- JNI `CallStaticIntMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `b/h/b/a->d(Landroid/app/Activity;[Ljava/lang/String;I)V`
+- 调方法 `android/widget/TextView->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `b/b/c/j->r()Lb/b/c/a;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 调方法 `b/b/c/a->p(I)V`
+- JNI `CallVoidMethodA` 参数常量 `@` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `@` `android/widget/TextView`
+- 调方法 `android/widget/TextView->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `b/b/c/j->r()Lb/b/c/a;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- JNI `NewStringUTF` 参数常量 `android/widget/TextView`
+- 调方法 `b/b/c/a->q(Ljava/lang/CharSequence;)V`
+- 调方法 `com/didjdk/adbhelper/FilePickerActivity->z()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `android/widget/TextView`
+
+## `Java_com_didjdk_adbhelper_MainActivity_00024a_onReceive__Landroid_content_Context_2Landroid_content_Intent_2`  (1280 字节)
+
+涉及类：`android/app/Activity`、`android/os/Handler`、`b/s/m`、`c/c/a/a1`、`com/didjdk/adbhelper/MainActivity`、`com/didjdk/adbhelper/MainActivity$a`
+
+Java 级调用：方法引用 5 处、字段引用 2 处、JNI 直调 25 处
+
+- 用字段 `com/didjdk/adbhelper/MainActivity$a->a : Lcom/didjdk/adbhelper/MainActivity;`
+- 用字段 `com/didjdk/adbhelper/MainActivity->v : Z`
+- 调方法 `android/app/Activity->getString(I)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 调方法 `b/s/m->H(Landroid/content/Context;Ljava/lang/CharSequence;)V`
+- 引用类 `android/os/Handler`
+- JNI `AllocObject` 参数常量 `android/os/Handler`
+- JNI `ExceptionCheck` 参数常量 `android/os/Handler`
+- 调方法 `android/os/Handler-><init>()V`
+- 引用类 `c/c/a/a1`
+- JNI `AllocObject` 参数常量 `c/c/a/a1`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/a1`
+- 调方法 `c/c/a/a1-><init>(Lcom/didjdk/adbhelper/MainActivity$a;)V`
+- 调方法 `android/os/Handler->postDelayed(Ljava/lang/Runnable;J)Z`
+
+## `Java_com_didjdk_adbhelper_MainActivity_00024b_onClick__Landroid_view_View_2`  (1164 字节)
+
+涉及类：`android/app/Activity`、`android/app/Dialog`、`androidx/activity/ComponentActivity`、`androidx/activity/OnBackPressedDispatcher`、`c/c/a/a4/h`、`com/didjdk/adbhelper/MainActivity$b`
+
+Java 级调用：方法引用 3 处、字段引用 5 处、JNI 直调 23 处
+
+- 用字段 `com/didjdk/adbhelper/MainActivity$b->c : Lcom/didjdk/adbhelper/MainActivity;`
+- 调方法 `android/app/Activity->setResult(I)V`
+- 用字段 `com/didjdk/adbhelper/MainActivity$b->b : Lc/c/a/a4/h;`
+- 用字段 `c/c/a/a4/h->a : Lb/b/c/i;`
+- 调方法 `android/app/Dialog->dismiss()V`
+- 用字段 `com/didjdk/adbhelper/MainActivity$b->c : Lcom/didjdk/adbhelper/MainActivity;`
+- 用字段 `androidx/activity/ComponentActivity->f : Landroidx/activity/OnBackPressedDispatcher;`
+- JNI `GetObjectField` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 调方法 `androidx/activity/OnBackPressedDispatcher->a()V`
+
+## `Java_com_didjdk_adbhelper_MainActivity_00024c_c__`  (532 字节)
+
+涉及类：`c/c/a/m3`、`com/didjdk/adbhelper/MainActivity`、`com/didjdk/adbhelper/MainActivity$c`
+
+Java 级调用：方法引用 1 处、字段引用 2 处、JNI 直调 8 处
+
+- 用字段 `com/didjdk/adbhelper/MainActivity$c->h : Lcom/didjdk/adbhelper/MainActivity;`
+- 用字段 `com/didjdk/adbhelper/MainActivity->H : Lc/c/a/m3;`
+- JNI `GetObjectField` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 调方法 `c/c/a/m3->b()I`
+
+## `Java_com_didjdk_adbhelper_MainActivity_onActivityResult__IILandroid_content_Intent_2`  (17388 字节)
+
+涉及类：`android/content/Intent`、`androidx/fragment/app/Fragment`、`b/m/b/e`、`b/s/m`、`c/a/a/a/a`、`c/c/a/m3`、`c/c/a/r3`、`c/c/a/x3/g0`、`c/c/a/x3/i0/q`、`c/c/a/x3/k0/t`、`c/c/a/x3/k0/v`、`com/didjdk/adbhelper/MainActivity`
+
+Java 级调用：方法引用 82 处、字段引用 30 处、JNI 直调 337 处
+
+- JNI `NewStringUTF` 参数常量 `pull `
+- JNI `DeleteLocalRef` 参数常量 `pull `
+- JNI `NewStringUTF` 参数常量 `currentDirectory_return`
+- 调方法 `android/content/Intent->getStringExtra(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `currentDirectory_return`
+- JNI `ExceptionCheck` 参数常量 `currentDirectory_return`
+- JNI `DeleteLocalRef` 参数常量 `currentDirectory_return`
+- 用字段 `com/didjdk/adbhelper/MainActivity->H : Lc/c/a/m3;`
+- JNI `GetObjectField` 参数常量 `currentDirectory_return`
+- JNI `DeleteLocalRef` 参数常量 `currentDirectory_return`
+- 调方法 `c/c/a/m3->a(I)Lc/c/a/x3/g0;`
+- JNI `CallObjectMethodA` 参数常量 `currentDirectory_return`
+- 引用类 `c/c/a/x3/k0/t`
+- 强转 `c/c/a/x3/k0/t`
+- JNI `ExceptionCheck` 参数常量 `currentDirectory_return` `c/c/a/x3/k0/t` `c/c/a/x3/k0/t`
+- 调方法 `c/c/a/x3/k0/v->a(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallStaticObjectMethodA` 参数常量 `currentDirectory_return` `c/c/a/x3/k0/t`
+- JNI `DeleteLocalRef` 参数常量 `currentDirectory_return` `c/c/a/x3/k0/t`
+- JNI `DeleteLocalRef` 参数常量 `currentDirectory_return` `c/c/a/x3/k0/t`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `currentDirectory_return` `java/lang/StringBuilder` `c/c/a/x3/k0/t`
+- JNI `ExceptionCheck` 参数常量 `currentDirectory_return` `java/lang/StringBuilder` `c/c/a/x3/k0/t`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `currentDirectory_return` `c/c/a/x3/k0/t`
+- JNI `ExceptionCheck` 参数常量 `currentDirectory_return` `c/c/a/x3/k0/t`
+- 用字段 `c/c/a/x3/k0/t->B0 : I`
+- JNI `SetIntField` 参数常量 `currentDirectory_return` `c/c/a/x3/k0/t`
+- JNI `ExceptionCheck` 参数常量 `currentDirectory_return` `c/c/a/x3/k0/t`
+- 用字段 `c/c/a/x3/k0/t->X : Ljava/util/List;`
+- JNI `GetObjectField` 参数常量 `currentDirectory_return` `c/c/a/x3/k0/t`
+- JNI `ExceptionCheck` 参数常量 `currentDirectory_return` `c/c/a/x3/k0/t`
+- JNI `DeleteLocalRef` 参数常量 `currentDirectory_return` `c/c/a/x3/k0/t`
+- 调方法 `java/util/List->iterator()Ljava/util/Iterator;`
+- JNI `CallObjectMethodA` 参数常量 `currentDirectory_return` `c/c/a/x3/k0/t`
+- JNI `DeleteLocalRef` 参数常量 `currentDirectory_return` `c/c/a/x3/k0/t`
+- JNI `NewStringUTF` 参数常量 `selectedFiles_return` `c/c/a/x3/k0/t`
+- 调方法 `android/content/Intent->getStringArrayListExtra(Ljava/lang/String;)Ljava/util/ArrayList;`
+- JNI `CallObjectMethodA` 参数常量 `selectedFiles_return` `$` `c/c/a/x3/k0/t`
+- JNI `ExceptionCheck` 参数常量 `selectedFiles_return` `$` `c/c/a/x3/k0/t`
+- JNI `DeleteLocalRef` 参数常量 `selectedFiles_return` `$` `c/c/a/x3/k0/t`
+- 用字段 `com/didjdk/adbhelper/MainActivity->H : Lc/c/a/m3;`
+- JNI `GetObjectField` 参数常量 `selectedFiles_return` `c/c/a/x3/k0/t`
+- JNI `ExceptionCheck` 参数常量 `selectedFiles_return` `c/c/a/x3/k0/t`
+- 调方法 `c/c/a/m3->a(I)Lc/c/a/x3/g0;`
+- JNI `CallObjectMethodA` 参数常量 `selectedFiles_return` `c/c/a/x3/k0/t`
+- JNI `ExceptionCheck` 参数常量 `selectedFiles_return` `c/c/a/x3/k0/t`
+- JNI `DeleteLocalRef` 参数常量 `selectedFiles_return` `c/c/a/x3/k0/t`
+- 引用类 `c/c/a/x3/k0/t`
+- 强转 `c/c/a/x3/k0/t`
+- JNI `ExceptionCheck` 参数常量 `selectedFiles_return` `c/c/a/x3/k0/t` `c/c/a/x3/k0/t`
+- 调方法 `java/util/Objects->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;`
+- JNI `CallStaticObjectMethodA` 参数常量 `selectedFiles_return` `c/c/a/x3/k0/t`
+- JNI `ExceptionCheck` 参数常量 `selectedFiles_return` `c/c/a/x3/k0/t`
+- JNI `DeleteLocalRef` 参数常量 `selectedFiles_return` `c/c/a/x3/k0/t`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `selectedFiles_return` `java/lang/StringBuilder` `c/c/a/x3/k0/t`
+- JNI `ExceptionCheck` 参数常量 `selectedFiles_return` `java/lang/StringBuilder` `c/c/a/x3/k0/t`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `selectedFiles_return` `c/c/a/x3/k0/t`
+- JNI `ExceptionCheck` 参数常量 `selectedFiles_return` `c/c/a/x3/k0/t`
+- 调方法 `java/util/ArrayList->size()I`
+- JNI `CallIntMethodA` 参数常量 `selectedFiles_return` `c/c/a/x3/k0/t`
+- JNI `ExceptionCheck` 参数常量 `selectedFiles_return` `c/c/a/x3/k0/t`
+- 用字段 `c/c/a/x3/k0/t->B0 : I`
+- JNI `SetIntField` 参数常量 `selectedFiles_return` `c/c/a/x3/k0/t`
+- JNI `ExceptionCheck` 参数常量 `selectedFiles_return` `c/c/a/x3/k0/t`
+- 调方法 `java/util/ArrayList->iterator()Ljava/util/Iterator;`
+- JNI `CallObjectMethodA` 参数常量 `selectedFiles_return` `c/c/a/x3/k0/t`
+- JNI `DeleteLocalRef` 参数常量 `selectedFiles_return` `c/c/a/x3/k0/t`
+- JNI `DeleteLocalRef` 参数常量 `selectedFiles_return` `c/c/a/x3/k0/t`
+- JNI `NewStringUTF` 参数常量 ` 2>&1;echo $?` `c/c/a/x3/k0/t`
+- 调方法 `android/content/Intent->getStringExtra(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 ` 2>&1;echo $?` `c/c/a/x3/k0/t`
+- JNI `ExceptionCheck` 参数常量 ` 2>&1;echo $?` `c/c/a/x3/k0/t`
+- JNI `DeleteLocalRef` 参数常量 ` 2>&1;echo $?` `c/c/a/x3/k0/t`
+- 用字段 `com/didjdk/adbhelper/MainActivity->H : Lc/c/a/m3;`
+- JNI `GetObjectField` 参数常量 ` 2>&1;echo $?` `c/c/a/x3/k0/t`
+- JNI `ExceptionCheck` 参数常量 ` 2>&1;echo $?` `c/c/a/x3/k0/t`
+- JNI `DeleteLocalRef` 参数常量 ` 2>&1;echo $?` `c/c/a/x3/k0/t`
+- 调方法 `c/c/a/m3->a(I)Lc/c/a/x3/g0;`
+- JNI `CallObjectMethodA` 参数常量 ` 2>&1;echo $?` `c/c/a/x3/k0/t`
+- JNI `DeleteLocalRef` 参数常量 ` 2>&1;echo $?` `c/c/a/x3/k0/t`
+- 引用类 `c/c/a/x3/i0/q`
+- 强转 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q` `c/c/a/x3/i0/q`
+- 调方法 `c/c/a/x3/k0/v->a(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallStaticObjectMethodA` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- 用字段 `c/c/a/x3/i0/q->j0 : Lc/c/a/r3;`
+- JNI `GetObjectField` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder` `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder` `c/c/a/x3/i0/q`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- 用字段 `c/c/a/x3/g0->W : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- 用字段 `c/c/a/x3/i0/q->v0 : [Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- JNI `GetObjectArrayElement` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- JNI `NewStringUTF` 参数常量 `/` `c/c/a/x3/i0/q`
+- 调方法 `c/a/a/a/a->h(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V`
+- JNI `CallStaticVoidMethodA` 参数常量 `/` `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `/` `c/c/a/x3/i0/q`
+- 用字段 `c/c/a/x3/i0/q->v0 : [Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- JNI `GetObjectArrayElement` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- JNI `NewStringUTF` 参数常量 `.apk` `c/c/a/x3/i0/q`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `.apk` `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `.apk` `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `.apk` `c/c/a/x3/i0/q`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `.apk` `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `.apk` `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `.apk` `c/c/a/x3/i0/q`
+- 用字段 `c/c/a/x3/i0/q->r0 : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- 调方法 `androidx/fragment/app/Fragment->y(I)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- 调方法 `c/c/a/x3/i0/q->M0(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- JNI `NewStringUTF` 参数常量 `selectedAPK_return` `c/c/a/x3/i0/q`
+- 调方法 `android/content/Intent->getStringExtra(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `selectedAPK_return` `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `selectedAPK_return` `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `selectedAPK_return` `c/c/a/x3/i0/q`
+- 用字段 `com/didjdk/adbhelper/MainActivity->H : Lc/c/a/m3;`
+- JNI `GetObjectField` 参数常量 `selectedAPK_return` `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `selectedAPK_return` `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `selectedAPK_return` `c/c/a/x3/i0/q`
+- 调方法 `c/c/a/m3->a(I)Lc/c/a/x3/g0;`
+- JNI `CallObjectMethodA` 参数常量 `selectedAPK_return` `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `selectedAPK_return` `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `selectedAPK_return` `c/c/a/x3/i0/q`
+- 引用类 `c/c/a/x3/i0/q`
+- 强转 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q` `c/c/a/x3/i0/q`
+- 调方法 `c/c/a/x3/k0/v->a(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallStaticObjectMethodA` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- 用字段 `c/c/a/x3/i0/q->j0 : Lc/c/a/r3;`
+- JNI `GetObjectField` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder` `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder` `c/c/a/x3/i0/q`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- 用字段 `c/c/a/x3/g0->W : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- JNI `NewStringUTF` 参数常量 `install -r ` `c/c/a/x3/i0/q`
+- 调方法 `c/a/a/a/a->h(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V`
+- JNI `CallStaticVoidMethodA` 参数常量 `install -r ` `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `install -r ` `c/c/a/x3/i0/q`
+- 用字段 `c/c/a/x3/i0/q->p0 : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `$` `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `$` `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `$` `c/c/a/x3/i0/q`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- 调方法 `androidx/fragment/app/Fragment->y(I)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- 调方法 `c/c/a/x3/i0/q->M0(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- 调方法 `b/m/b/e->onActivityResult(IILandroid/content/Intent;)V`
+- JNI `CallNonvirtualVoidMethodA` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- 调方法 `java/util/Iterator->hasNext()Z`
+- JNI `CallBooleanMethodA` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- 调方法 `java/util/Iterator->next()Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `c/c/a/x3/i0/q`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x3/i0/q`
+- JNI `DeleteLocalRef` 参数常量 `c/c/a/x3/i0/q`
+- 引用类 `java/lang/String`
+- 强转 `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `java/lang/String` `java/lang/String`
+- 用字段 `c/c/a/x3/g0->W : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/String`
+- JNI `NewStringUTF` 参数常量 `push ` `java/lang/String`
+- 调方法 `c/a/a/a/a->h(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V`
+- JNI `CallStaticVoidMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- 用字段 `c/c/a/x3/k0/t->d0 : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- 用字段 `c/c/a/x3/k0/t->g0 : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- 用字段 `c/c/a/x3/k0/t->l0 : Lc/c/a/r3;`
+- JNI `GetObjectField` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `push ` `java/lang/StringBuilder` `java/lang/String`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- 用字段 `c/c/a/x3/k0/t->h0 : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `push ` `java/lang/StringBuilder` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/StringBuilder` `java/lang/String`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- 调方法 `androidx/fragment/app/Fragment->y(I)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- 用字段 `c/c/a/x3/k0/t->B0 : I`
+- JNI `GetIntField` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- 调方法 `java/lang/StringBuilder->append(I)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- 调方法 `androidx/fragment/app/Fragment->y(I)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `java/lang/String`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- 调方法 `b/s/m->G(Lc/c/a/x3/k0/t;Ljava/lang/String;)V`
+- JNI `CallStaticVoidMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- 调方法 `java/util/Iterator->hasNext()Z`
+- JNI `CallBooleanMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- 调方法 `java/util/Iterator->next()Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `java/lang/String`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/String`
+- JNI `DeleteLocalRef` 参数常量 `push ` `java/lang/String`
+- 引用类 `c/c/a/x3/k0/v`
+- 强转 `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v` `c/c/a/x3/k0/v`
+- 用字段 `c/c/a/x3/k0/v->r : Z`
+- JNI `GetBooleanField` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 用字段 `c/c/a/x3/k0/t->B0 : I`
+- JNI `GetIntField` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 用字段 `c/c/a/x3/k0/t->B0 : I`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 用字段 `c/c/a/x3/g0->W : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 用字段 `c/c/a/x3/k0/v->l : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 调方法 `c/a/a/a/a->h(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V`
+- JNI `CallStaticVoidMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 用字段 `c/c/a/x3/k0/t->g0 : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 用字段 `c/c/a/x3/k0/t->l0 : Lc/c/a/r3;`
+- JNI `GetObjectField` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `push ` `java/lang/StringBuilder` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/StringBuilder` `c/c/a/x3/k0/v`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 用字段 `c/c/a/x3/k0/t->h0 : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `push ` `java/lang/StringBuilder` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `java/lang/StringBuilder` `c/c/a/x3/k0/v`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 调方法 `androidx/fragment/app/Fragment->y(I)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 用字段 `c/c/a/x3/k0/t->B0 : I`
+- JNI `GetIntField` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 调方法 `java/lang/StringBuilder->append(I)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 调方法 `androidx/fragment/app/Fragment->y(I)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `DeleteLocalRef` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 调方法 `b/s/m->G(Lc/c/a/x3/k0/t;Ljava/lang/String;)V`
+- JNI `CallStaticVoidMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+- 调方法 `c/c/a/x3/k0/t->O0(Z)V`
+- JNI `CallVoidMethodA` 参数常量 `push ` `c/c/a/x3/k0/v`
+- JNI `ExceptionCheck` 参数常量 `push ` `c/c/a/x3/k0/v`
+
+## `Java_com_didjdk_adbhelper_MainActivity_onBackPressed__`  (596 字节)
+
+涉及类：`c/c/a/m3`、`c/c/a/x3/g0`、`com/didjdk/adbhelper/MainActivity`
+
+Java 级调用：方法引用 2 处、字段引用 2 处、JNI 直调 10 处
+
+- 用字段 `com/didjdk/adbhelper/MainActivity->H : Lc/c/a/m3;`
+- JNI `GetObjectField` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 用字段 `com/didjdk/adbhelper/MainActivity->z : I`
+- 调方法 `c/c/a/m3->a(I)Lc/c/a/x3/g0;`
+- 调方法 `c/c/a/x3/g0->I0()V`
+
+## `Java_com_didjdk_adbhelper_MainActivity_onConfigurationChanged__Landroid_content_res_Configuration_2`  (372 字节)
+
+涉及类：`android/content/res/Configuration`、`b/b/c/j`
+
+Java 级调用：方法引用 1 处、字段引用 1 处、JNI 直调 5 处
+
+- 调方法 `b/b/c/j->onConfigurationChanged(Landroid/content/res/Configuration;)V`
+- 用字段 `android/content/res/Configuration->orientation : I`
+
+## `Java_com_didjdk_adbhelper_MainActivity_onCreate__Landroid_os_Bundle_2`  (16272 字节)
+
+涉及类：`android/app/Activity`、`android/content/Intent`、`android/content/IntentFilter`、`android/content/SharedPreferences`、`android/database/DataSetObservable`、`android/database/DataSetObserver`、`android/os/Bundle`、`android/os/Handler`、`android/view/View`、`android/widget/ImageView`、`android/widget/TextView`、`androidx/appcompat/widget/Toolbar`
+
+Java 级调用：方法引用 71 处、字段引用 29 处、JNI 直调 335 处
+
+- 调方法 `c/c/a/y2->onCreate(Landroid/os/Bundle;)V`
+- 用字段 `b/b/i/c1->b : Z`
+- JNI `NewStringUTF` 参数常量 `ADB`
+- 调方法 `android/os/Bundle->getString(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `ADB`
+- JNI `ExceptionCheck` 参数常量 `ADB`
+- JNI `DeleteLocalRef` 参数常量 `ADB`
+- 用字段 `com/didjdk/adbhelper/MainActivity->u : Ljava/lang/String;`
+- JNI `SetObjectField` 参数常量 `ADB`
+- JNI `ExceptionCheck` 参数常量 `ADB`
+- JNI `DeleteLocalRef` 参数常量 `ADB`
+- JNI `NewStringUTF` 参数常量 `deviceFromUSB`
+- 调方法 `android/os/Bundle->getBoolean(Ljava/lang/String;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `deviceFromUSB`
+- JNI `ExceptionCheck` 参数常量 `deviceFromUSB`
+- 用字段 `com/didjdk/adbhelper/MainActivity->v : Z`
+- JNI `SetBooleanField` 参数常量 `deviceFromUSB`
+- JNI `ExceptionCheck` 参数常量 `deviceFromUSB`
+- JNI `DeleteLocalRef` 参数常量 `deviceFromUSB`
+- JNI `NewStringUTF` 参数常量 `API_LEVEL`
+- 调方法 `android/os/Bundle->getString(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `API_LEVEL`
+- JNI `ExceptionCheck` 参数常量 `API_LEVEL`
+- JNI `DeleteLocalRef` 参数常量 `API_LEVEL`
+- 用字段 `com/didjdk/adbhelper/MainActivity->y : Ljava/lang/String;`
+- JNI `SetObjectField` 参数常量 `API_LEVEL`
+- JNI `ExceptionCheck` 参数常量 `API_LEVEL`
+- 调方法 `b/b/c/j->setContentView(I)V`
+- JNI `CallVoidMethodA` 参数常量 `API_LEVEL`
+- JNI `ExceptionCheck` 参数常量 `API_LEVEL`
+- 调方法 `android/app/Activity->setRequestedOrientation(I)V`
+- JNI `CallVoidMethodA` 参数常量 `API_LEVEL`
+- JNI `ExceptionCheck` 参数常量 `API_LEVEL`
+- 调方法 `com/didjdk/adbhelper/MainActivity->y()V`
+- JNI `CallVoidMethodA` 参数常量 `API_LEVEL`
+- JNI `ExceptionCheck` 参数常量 `API_LEVEL`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `API_LEVEL`
+- JNI `ExceptionCheck` 参数常量 `API_LEVEL`
+- JNI `DeleteLocalRef` 参数常量 `API_LEVEL`
+- 引用类 `com/google/android/material/navigation/NavigationView`
+- 强转 `com/google/android/material/navigation/NavigationView`
+- JNI `ExceptionCheck` 参数常量 `API_LEVEL` `com/google/android/material/navigation/NavigationView` `com/google/android/material/navigation/NavigationView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `API_LEVEL` `com/google/android/material/navigation/NavigationView`
+- JNI `ExceptionCheck` 参数常量 `API_LEVEL` `com/google/android/material/navigation/NavigationView`
+- JNI `DeleteLocalRef` 参数常量 `API_LEVEL` `com/google/android/material/navigation/NavigationView`
+- 引用类 `androidx/drawerlayout/widget/DrawerLayout`
+- 强转 `androidx/drawerlayout/widget/DrawerLayout`
+- JNI `ExceptionCheck` 参数常量 `API_LEVEL` `androidx/drawerlayout/widget/DrawerLayout` `androidx/drawerlayout/widget/DrawerLayout`
+- 调方法 `com/google/android/material/navigation/NavigationView->c(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `API_LEVEL` `androidx/drawerlayout/widget/DrawerLayout`
+- JNI `ExceptionCheck` 参数常量 `API_LEVEL` `androidx/drawerlayout/widget/DrawerLayout`
+- 调方法 `android/view/View->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `API_LEVEL` `androidx/drawerlayout/widget/DrawerLayout`
+- JNI `ExceptionCheck` 参数常量 `API_LEVEL` `androidx/drawerlayout/widget/DrawerLayout`
+- JNI `DeleteLocalRef` 参数常量 `API_LEVEL` `androidx/drawerlayout/widget/DrawerLayout`
+- 引用类 `android/widget/TextView`
+- 强转 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `API_LEVEL` `android/widget/TextView` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/MainActivity->C : Landroid/widget/TextView;`
+- JNI `SetObjectField` 参数常量 `API_LEVEL` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `API_LEVEL` `android/widget/TextView`
+- 调方法 `com/google/android/material/navigation/NavigationView->c(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `API_LEVEL` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `API_LEVEL` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `API_LEVEL` `android/widget/TextView`
+- 调方法 `android/view/View->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `API_LEVEL` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `API_LEVEL` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `API_LEVEL` `android/widget/TextView`
+- 引用类 `android/widget/TextView`
+- 强转 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `API_LEVEL` `android/widget/TextView` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/MainActivity->D : Landroid/widget/TextView;`
+- JNI `SetObjectField` 参数常量 `API_LEVEL` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `API_LEVEL` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/MainActivity->C : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `API_LEVEL` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `API_LEVEL` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `API_LEVEL` `android/widget/TextView`
+- 调方法 `android/app/Activity->getIntent()Landroid/content/Intent;`
+- JNI `CallObjectMethodA` 参数常量 `API_LEVEL` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `API_LEVEL` `android/widget/TextView`
+- JNI `NewStringUTF` 参数常量 `model` `android/widget/TextView`
+- 调方法 `android/content/Intent->getStringExtra(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `model` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `model` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `model` `android/widget/TextView`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `model` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `model` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/MainActivity->D : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `model` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `model` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `model` `android/widget/TextView`
+- 调方法 `android/app/Activity->getIntent()Landroid/content/Intent;`
+- JNI `CallObjectMethodA` 参数常量 `model` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `model` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `model` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `model` `android/widget/TextView`
+- JNI `NewStringUTF` 参数常量 `address` `android/widget/TextView`
+- 调方法 `android/content/Intent->getStringExtra(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `address` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `address` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `address` `android/widget/TextView`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `address` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `address` `android/widget/TextView`
+- 调方法 `com/google/android/material/navigation/NavigationView->c(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `address` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `address` `android/widget/TextView`
+- 调方法 `android/view/View->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `address` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `address` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `address` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `address` `android/widget/TextView`
+- 引用类 `c/c/a/d1`
+- JNI `AllocObject` 参数常量 `address` `c/c/a/d1` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `address` `c/c/a/d1` `android/widget/TextView`
+- 调方法 `c/c/a/d1-><init>(Lcom/didjdk/adbhelper/MainActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `address` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `address` `android/widget/TextView`
+- 调方法 `android/view/View->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `address` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `address` `android/widget/TextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `address` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `address` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `address` `android/widget/TextView`
+- 引用类 `androidx/appcompat/widget/Toolbar`
+- 强转 `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `address` `androidx/appcompat/widget/Toolbar` `androidx/appcompat/widget/Toolbar`
+- 调方法 `b/b/c/j->w(Landroidx/appcompat/widget/Toolbar;)V`
+- JNI `CallVoidMethodA` 参数常量 `address` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `address` `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `address` `androidx/appcompat/widget/Toolbar`
+- 引用类 `c/c/a/c1`
+- JNI `AllocObject` 参数常量 `address` `c/c/a/c1` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `address` `c/c/a/c1` `androidx/appcompat/widget/Toolbar`
+- 调方法 `c/c/a/c1-><init>(Landroidx/drawerlayout/widget/DrawerLayout;)V`
+- JNI `CallVoidMethodA` 参数常量 `address` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `address` `androidx/appcompat/widget/Toolbar`
+- 调方法 `androidx/appcompat/widget/Toolbar->setNavigationOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `address` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `address` `androidx/appcompat/widget/Toolbar`
+- 调方法 `com/google/android/material/navigation/NavigationView->c(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `address` `androidx/appcompat/widget/Toolbar`
+- JNI `ExceptionCheck` 参数常量 `address` `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `address` `androidx/appcompat/widget/Toolbar`
+- 调方法 `android/view/View->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `address` `androidx/appcompat/widget/Toolbar`
+- JNI `DeleteLocalRef` 参数常量 `address` `androidx/appcompat/widget/Toolbar`
+- 引用类 `android/widget/ImageView`
+- 强转 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `address` `android/widget/ImageView` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `address` `android/widget/ImageView` `android/widget/ImageView`
+- 引用类 `c/c/a/f1`
+- JNI `AllocObject` 参数常量 `address` `c/c/a/f1` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `address` `c/c/a/f1` `android/widget/ImageView`
+- 调方法 `c/c/a/f1-><init>(Landroidx/drawerlayout/widget/DrawerLayout;)V`
+- JNI `CallVoidMethodA` 参数常量 `address` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `address` `android/widget/ImageView`
+- 调方法 `android/widget/ImageView->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `address` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `address` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `address` `android/widget/ImageView`
+- 引用类 `c/c/a/g1`
+- JNI `AllocObject` 参数常量 `address` `c/c/a/g1` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `address` `c/c/a/g1` `android/widget/ImageView`
+- 调方法 `c/c/a/g1-><init>(Lcom/didjdk/adbhelper/MainActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `address` `$` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `address` `$` `android/widget/ImageView`
+- 调方法 `com/google/android/material/navigation/NavigationView->setNavigationItemSelectedListener(Lcom/google/android/material/navigation/NavigationView$a;)V`
+- JNI `CallVoidMethodA` 参数常量 `address` `$` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `address` `$` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `address` `$` `android/widget/ImageView`
+- 引用类 `android/content/IntentFilter`
+- JNI `AllocObject` 参数常量 `address` `android/content/IntentFilter` `android/widget/ImageView`
+- 调方法 `android/content/IntentFilter-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `address` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `address` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `address` `android/widget/ImageView`
+- JNI `NewStringUTF` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/widget/ImageView`
+- 调方法 `android/content/IntentFilter->addAction(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/widget/ImageView`
+- 引用类 `com/didjdk/adbhelper/MainActivity$a`
+- JNI `AllocObject` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `com/didjdk/adbhelper/MainActivity$a` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `com/didjdk/adbhelper/MainActivity$a` `android/widget/ImageView`
+- 调方法 `com/didjdk/adbhelper/MainActivity$a-><init>(Lcom/didjdk/adbhelper/MainActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/widget/ImageView`
+- 用字段 `com/didjdk/adbhelper/MainActivity->K : Landroid/content/BroadcastReceiver;`
+- JNI `SetObjectField` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `com.didjdk.adbhelper.USB_DEVICE_DETACHED` `android/widget/ImageView`
+- 调方法 `b/q/a/a->a(Landroid/content/Context;)Lb/q/a/a;`
+- JNI `CallStaticObjectMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ImageView`
+- 用字段 `com/didjdk/adbhelper/MainActivity->L : Lb/q/a/a;`
+- JNI `SetObjectField` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 用字段 `com/didjdk/adbhelper/MainActivity->K : Landroid/content/BroadcastReceiver;`
+- JNI `GetObjectField` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ImageView`
+- 用字段 `b/q/a/a->b : Ljava/util/HashMap;`
+- JNI `GetObjectField` 参数常量 `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ImageView`
+- JNI `MonitorEnter` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ImageView`
+- 引用类 `b/q/a/a$c`
+- JNI `AllocObject` 参数常量 `b/q/a/a$c` `android/widget/ImageView`
+- 调方法 `b/q/a/a$c-><init>(Landroid/content/IntentFilter;Landroid/content/BroadcastReceiver;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 用字段 `b/q/a/a->b : Ljava/util/HashMap;`
+- JNI `GetObjectField` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 调方法 `java/util/HashMap->get(Ljava/lang/Object;)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ImageView`
+- 引用类 `java/util/ArrayList`
+- 强转 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList` `java/util/ArrayList`
+- 调方法 `android/app/Activity->getIntent()Landroid/content/Intent;`
+- JNI `CallObjectMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `NewStringUTF` 参数常量 `ADB` `java/util/ArrayList`
+- 调方法 `android/content/Intent->getStringExtra(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `ADB` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `ADB` `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `ADB` `java/util/ArrayList`
+- 用字段 `com/didjdk/adbhelper/MainActivity->u : Ljava/lang/String;`
+- JNI `SetObjectField` 参数常量 `ADB` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `ADB` `java/util/ArrayList`
+- 调方法 `android/app/Activity->getIntent()Landroid/content/Intent;`
+- JNI `CallObjectMethodA` 参数常量 `ADB` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `ADB` `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `ADB` `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `ADB` `java/util/ArrayList`
+- JNI `NewStringUTF` 参数常量 `deviceFromUSB` `java/util/ArrayList`
+- 调方法 `android/content/Intent->getBooleanExtra(Ljava/lang/String;Z)Z`
+- JNI `CallBooleanMethodA` 参数常量 `deviceFromUSB` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `deviceFromUSB` `java/util/ArrayList`
+- 用字段 `com/didjdk/adbhelper/MainActivity->v : Z`
+- JNI `SetBooleanField` 参数常量 `deviceFromUSB` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `deviceFromUSB` `java/util/ArrayList`
+- 引用类 `java/util/ArrayList`
+- JNI `AllocObject` 参数常量 `java/util/ArrayList` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList` `java/util/ArrayList`
+- 调方法 `java/util/ArrayList-><init>(I)V`
+- JNI `CallVoidMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- 用字段 `b/q/a/a->b : Ljava/util/HashMap;`
+- JNI `GetObjectField` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- 调方法 `java/util/HashMap->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList`
+- 调方法 `java/util/ArrayList->add(Ljava/lang/Object;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- 调方法 `android/content/IntentFilter->countActions()I`
+- JNI `CallIntMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- 调方法 `android/content/IntentFilter->getAction(I)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList`
+- 用字段 `b/q/a/a->c : Ljava/util/HashMap;`
+- JNI `GetObjectField` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList`
+- 调方法 `java/util/HashMap->get(Ljava/lang/Object;)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList`
+- 引用类 `java/util/ArrayList`
+- 强转 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList` `java/util/ArrayList`
+- 引用类 `java/util/ArrayList`
+- JNI `AllocObject` 参数常量 `java/util/ArrayList` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList` `java/util/ArrayList`
+- 调方法 `java/util/ArrayList-><init>(I)V`
+- JNI `CallVoidMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- 用字段 `b/q/a/a->c : Ljava/util/HashMap;`
+- JNI `GetObjectField` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList`
+- 调方法 `java/util/HashMap->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList`
+- 调方法 `java/util/ArrayList->add(Ljava/lang/Object;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `MonitorExit` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `NewStringUTF` 参数常量 `FragmentIndex` `java/util/ArrayList`
+- 调方法 `android/os/Bundle->getInt(Ljava/lang/String;)I`
+- JNI `CallIntMethodA` 参数常量 `FragmentIndex` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `FragmentIndex` `java/util/ArrayList`
+- 用字段 `com/didjdk/adbhelper/MainActivity->z : I`
+- JNI `SetIntField` 参数常量 `FragmentIndex` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `FragmentIndex` `java/util/ArrayList`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException` `java/util/ArrayList`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException` `java/util/ArrayList`
+- instanceof `java/lang/Throwable`
+- 引用类 `c/c/a/r3`
+- JNI `AllocObject` 参数常量 `c/c/a/r3` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r3` `java/util/ArrayList`
+- 调方法 `c/c/a/r3-><init>(Landroid/content/Context;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- 用字段 `com/didjdk/adbhelper/MainActivity->J : Lc/c/a/r3;`
+- JNI `SetObjectField` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- 用字段 `c/c/a/r3->h : Z`
+- JNI `SetBooleanField` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- 引用类 `android/os/Handler`
+- JNI `AllocObject` 参数常量 `android/os/Handler` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `android/os/Handler` `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `android/os/Handler` `java/util/ArrayList`
+- 引用类 `c/c/a/e1`
+- JNI `AllocObject` 参数常量 `c/c/a/e1` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/e1` `java/util/ArrayList`
+- 调方法 `c/c/a/e1-><init>(Lcom/didjdk/adbhelper/MainActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- 调方法 `android/os/Handler-><init>(Landroid/os/Handler$Callback;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- 用字段 `c/c/a/r3->j : Landroid/os/Handler;`
+- JNI `SetObjectField` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- 用字段 `com/didjdk/adbhelper/MainActivity->J : Lc/c/a/r3;`
+- JNI `GetObjectField` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder` `java/util/ArrayList`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- 用字段 `com/didjdk/adbhelper/MainActivity->u : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList`
+- JNI `NewStringUTF` 参数常量 `shell` `java/util/ArrayList`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/util/ArrayList` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList` `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList` `java/util/ArrayList`
+- 引用类 `android/os/Handler`
+- JNI `AllocObject` 参数常量 `android/os/Handler` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `android/os/Handler` `java/util/ArrayList`
+- 调方法 `android/os/Handler-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList`
+- 引用类 `c/c/a/b1`
+- JNI `AllocObject` 参数常量 `c/c/a/b1` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/b1` `java/util/ArrayList`
+- 调方法 `c/c/a/b1-><init>(Lcom/didjdk/adbhelper/MainActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- 调方法 `android/os/Handler->postDelayed(Ljava/lang/Runnable;J)Z`
+- JNI `CallBooleanMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- 调方法 `b/s/j->a(Landroid/content/Context;)Landroid/content/SharedPreferences;`
+- JNI `CallStaticObjectMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList`
+- JNI `NewStringUTF` 参数常量 `default_fragment` `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `default_fragment` `java/util/ArrayList`
+- JNI `NewStringUTF` 参数常量 `0` `java/util/ArrayList`
+- 调方法 `android/content/SharedPreferences->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `W` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `W` `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `W` `java/util/ArrayList`
+- 调方法 `java/lang/Integer->parseInt(Ljava/lang/String;)I`
+- JNI `CallStaticIntMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- 用字段 `com/didjdk/adbhelper/MainActivity->z : I`
+- JNI `SetIntField` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionOccurred` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionClear` 参数常量 `java/util/ArrayList`
+- instanceof `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Exception` `java/util/ArrayList`
+- 调方法 `java/lang/Exception->printStackTrace()V`
+- JNI `CallVoidMethodA` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- 用字段 `com/didjdk/adbhelper/MainActivity->I : Lcom/didjdk/adbhelper/MainActivity$c;`
+- JNI `GetObjectField` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList`
+- JNI `MonitorEnter` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- 用字段 `b/z/a/a->b : Landroid/database/DataSetObserver;`
+- JNI `GetObjectField` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `Throw` 参数常量 `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList` `java/util/ArrayList`
+- 调方法 `android/database/DataSetObserver->onChanged()V`
+- JNI `CallVoidMethodA` 参数常量 `java/util/ArrayList` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList` `java/util/ArrayList`
+- JNI `MonitorExit` 参数常量 `java/util/ArrayList` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList` `java/util/ArrayList`
+- JNI `ExceptionOccurred` 参数常量 `java/util/ArrayList` `java/util/ArrayList`
+- JNI `ExceptionClear` 参数常量 `java/util/ArrayList` `java/util/ArrayList`
+- instanceof `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList` `java/lang/Throwable` `java/util/ArrayList`
+- JNI `MonitorExit` 参数常量 `java/util/ArrayList` `java/lang/Throwable` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList` `java/lang/Throwable` `java/util/ArrayList`
+- JNI `ExceptionOccurred` 参数常量 `java/util/ArrayList` `java/lang/Throwable` `java/util/ArrayList`
+- JNI `ExceptionClear` 参数常量 `java/util/ArrayList` `java/lang/Throwable` `java/util/ArrayList`
+- instanceof `java/lang/Throwable`
+- 用字段 `b/z/a/a->a : Landroid/database/DataSetObservable;`
+- JNI `GetObjectField` 参数常量 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList`
+- 调方法 `android/database/DataSetObservable->notifyChanged()V`
+- JNI `CallVoidMethodA` 参数常量 `java/util/ArrayList` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList` `java/util/ArrayList`
+- 用字段 `com/didjdk/adbhelper/MainActivity->z : I`
+- JNI `GetIntField` 参数常量 `java/util/ArrayList` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList` `java/util/ArrayList`
+- 调方法 `com/didjdk/adbhelper/MainActivity->z(I)V`
+- JNI `CallVoidMethodA` 参数常量 `java/util/ArrayList` `@` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList` `@` `java/util/ArrayList`
+- JNI `Throw` 参数常量 `java/util/ArrayList` `@` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList` `@` `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList` `@` `java/util/ArrayList`
+- JNI `MonitorExit` 参数常量 `java/util/ArrayList` `@` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList` `@` `java/util/ArrayList`
+- JNI `ExceptionOccurred` 参数常量 `java/util/ArrayList` `@` `java/util/ArrayList`
+- JNI `ExceptionClear` 参数常量 `java/util/ArrayList` `@` `java/util/ArrayList`
+- instanceof `java/lang/Throwable`
+- JNI `Throw` 参数常量 `java/util/ArrayList` `java/lang/Throwable` `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/util/ArrayList` `java/lang/Throwable` `java/util/ArrayList`
+- JNI `Throw` 参数常量 `java/util/ArrayList` `java/lang/Throwable` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/util/ArrayList` `java/lang/Throwable` `java/util/ArrayList`
+
+## `Java_com_didjdk_adbhelper_MainActivity_onCreateOptionsMenu__Landroid_view_Menu_2`  (68 字节)
+
+
+Java 级调用：方法引用 0 处、字段引用 0 处、JNI 直调 2 处
+
+
+## `Java_com_didjdk_adbhelper_MainActivity_onDestroy__`  (6100 字节)
+
+涉及类：`android/content/IntentFilter`、`b/q/a/a`、`b/q/a/a$c`、`c/a/a/a/a`、`c/c/a/r3`、`c/c/a/y2`、`com/didjdk/adbhelper/MainActivity`、`java/lang/StringBuilder`、`java/util/ArrayList`、`java/util/HashMap`
+
+Java 级调用：方法引用 21 处、字段引用 15 处、JNI 直调 121 处
+
+- 用字段 `com/didjdk/adbhelper/MainActivity->J : Lc/c/a/r3;`
+- JNI `NewStringUTF` 参数常量 `rm -rf `
+- 调方法 `c/a/a/a/a->e(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallStaticObjectMethodA` 参数常量 `rm -rf `
+- JNI `ExceptionCheck` 参数常量 `rm -rf `
+- JNI `DeleteLocalRef` 参数常量 `rm -rf `
+- 用字段 `com/didjdk/adbhelper/MainActivity->t : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `rm -rf `
+- JNI `ExceptionCheck` 参数常量 `rm -rf `
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `rm -rf `
+- JNI `ExceptionCheck` 参数常量 `rm -rf `
+- JNI `DeleteLocalRef` 参数常量 `rm -rf `
+- JNI `DeleteLocalRef` 参数常量 `rm -rf `
+- JNI `NewStringUTF` 参数常量 `/adbhelper_server.apk;rm -rf `
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `/adbhelper_server.apk;rm -rf `
+- JNI `ExceptionCheck` 参数常量 `/adbhelper_server.apk;rm -rf `
+- JNI `DeleteLocalRef` 参数常量 `/adbhelper_server.apk;rm -rf `
+- 用字段 `com/didjdk/adbhelper/MainActivity->t : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `/adbhelper_server.apk;rm -rf `
+- JNI `ExceptionCheck` 参数常量 `/adbhelper_server.apk;rm -rf `
+- JNI `DeleteLocalRef` 参数常量 `/adbhelper_server.apk;rm -rf `
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `/adbhelper_server.apk;rm -rf `
+- JNI `ExceptionCheck` 参数常量 `/adbhelper_server.apk;rm -rf `
+- JNI `DeleteLocalRef` 参数常量 `/adbhelper_server.apk;rm -rf `
+- JNI `DeleteLocalRef` 参数常量 `/adbhelper_server.apk;rm -rf `
+- JNI `NewStringUTF` 参数常量 `/scrcpy_server.apk;rm -rf `
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `/scrcpy_server.apk;rm -rf `
+- JNI `ExceptionCheck` 参数常量 `/scrcpy_server.apk;rm -rf `
+- JNI `DeleteLocalRef` 参数常量 `/scrcpy_server.apk;rm -rf `
+- 用字段 `com/didjdk/adbhelper/MainActivity->t : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `/scrcpy_server.apk;rm -rf `
+- JNI `ExceptionCheck` 参数常量 `/scrcpy_server.apk;rm -rf `
+- JNI `DeleteLocalRef` 参数常量 `/scrcpy_server.apk;rm -rf `
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `/scrcpy_server.apk;rm -rf `
+- JNI `ExceptionCheck` 参数常量 `/scrcpy_server.apk;rm -rf `
+- JNI `DeleteLocalRef` 参数常量 `/scrcpy_server.apk;rm -rf `
+- JNI `DeleteLocalRef` 参数常量 `/scrcpy_server.apk;rm -rf `
+- JNI `NewStringUTF` 参数常量 `/oat`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `/oat`
+- JNI `ExceptionCheck` 参数常量 `/oat`
+- JNI `DeleteLocalRef` 参数常量 `/oat`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `/oat`
+- JNI `ExceptionCheck` 参数常量 `/oat`
+- JNI `DeleteLocalRef` 参数常量 `/oat`
+- 调方法 `c/c/a/r3->c(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `/oat`
+- JNI `ExceptionCheck` 参数常量 `/oat`
+- 用字段 `com/didjdk/adbhelper/MainActivity->L : Lb/q/a/a;`
+- JNI `GetObjectField` 参数常量 `/oat`
+- JNI `ExceptionCheck` 参数常量 `/oat`
+- JNI `DeleteLocalRef` 参数常量 `/oat`
+- 用字段 `com/didjdk/adbhelper/MainActivity->K : Landroid/content/BroadcastReceiver;`
+- JNI `GetObjectField` 参数常量 `/oat`
+- JNI `ExceptionCheck` 参数常量 `/oat`
+- JNI `DeleteLocalRef` 参数常量 `/oat`
+- 用字段 `b/q/a/a->b : Ljava/util/HashMap;`
+- JNI `GetObjectField` 参数常量 `/oat`
+- JNI `ExceptionCheck` 参数常量 `/oat`
+- JNI `DeleteLocalRef` 参数常量 `/oat`
+- JNI `MonitorEnter` 参数常量 `/oat`
+- JNI `ExceptionCheck` 参数常量 `/oat`
+- 用字段 `b/q/a/a->b : Ljava/util/HashMap;`
+- JNI `GetObjectField` 参数常量 `/oat`
+- JNI `ExceptionCheck` 参数常量 `/oat`
+- JNI `ExceptionOccurred` 参数常量 `/oat`
+- JNI `ExceptionClear` 参数常量 `/oat`
+- instanceof `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `/oat` `java/lang/Throwable`
+- JNI `MonitorExit` 参数常量 `/oat` `java/lang/Throwable`
+- JNI `ExceptionCheck` 参数常量 `/oat` `java/lang/Throwable`
+- JNI `ExceptionOccurred` 参数常量 `/oat` `java/lang/Throwable`
+- JNI `ExceptionClear` 参数常量 `/oat` `java/lang/Throwable`
+- instanceof `java/lang/Throwable`
+- JNI `Throw` 参数常量 `/oat` `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `/oat` `java/lang/Throwable`
+- JNI `Throw` 参数常量 `/oat` `java/lang/Throwable`
+- JNI `ExceptionCheck` 参数常量 `/oat` `java/lang/Throwable`
+- 调方法 `java/util/HashMap->remove(Ljava/lang/Object;)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 引用类 `java/util/ArrayList`
+- 强转 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/util/ArrayList` `java/util/ArrayList`
+- 调方法 `java/util/ArrayList->size()I`
+- JNI `CallIntMethodA` 参数常量 `java/lang/NullPointerException` `java/util/ArrayList`
+- 调方法 `java/util/ArrayList->get(I)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/util/ArrayList`
+- 引用类 `b/q/a/a$c`
+- 强转 `b/q/a/a$c`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c` `b/q/a/a$c`
+- 用字段 `b/q/a/a$c->d : Z`
+- JNI `SetBooleanField` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- 调方法 `java/util/ArrayList->size()I`
+- JNI `CallIntMethodA` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- 用字段 `b/q/a/a->c : Ljava/util/HashMap;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- 调方法 `java/util/HashMap->remove(Ljava/lang/Object;)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- 用字段 `b/q/a/a$c->a : Landroid/content/IntentFilter;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- 调方法 `android/content/IntentFilter->countActions()I`
+- JNI `CallIntMethodA` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- 用字段 `b/q/a/a$c->a : Landroid/content/IntentFilter;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- 调方法 `android/content/IntentFilter->getAction(I)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- 用字段 `b/q/a/a->c : Ljava/util/HashMap;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- 调方法 `java/util/HashMap->get(Ljava/lang/Object;)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- 引用类 `java/util/ArrayList`
+- 强转 `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/util/ArrayList` `java/util/ArrayList`
+- 调方法 `java/util/ArrayList->size()I`
+- JNI `CallIntMethodA` 参数常量 `java/lang/NullPointerException` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/util/ArrayList`
+- 调方法 `java/util/ArrayList->get(I)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `java/util/ArrayList`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `java/util/ArrayList`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/util/ArrayList`
+- 引用类 `b/q/a/a$c`
+- 强转 `b/q/a/a$c`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c` `b/q/a/a$c`
+- 用字段 `b/q/a/a$c->b : Landroid/content/BroadcastReceiver;`
+- JNI `GetObjectField` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `IsSameObject` 参数常量 `java/lang/NullPointerException` `java/lang/Throwable` `b/q/a/a$c`
+- 用字段 `b/q/a/a$c->d : Z`
+- JNI `SetBooleanField` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- 调方法 `java/util/ArrayList->remove(I)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `MonitorExit` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+- 调方法 `c/c/a/y2->onDestroy()V`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `b/q/a/a$c`
+
+## `Java_com_didjdk_adbhelper_MainActivity_onKeyDown__ILandroid_view_KeyEvent_2`  (284 字节)
+
+涉及类：`b/b/c/j`
+
+Java 级调用：方法引用 1 处、字段引用 0 处、JNI 直调 3 处
+
+- 调方法 `b/b/c/j->onKeyDown(ILandroid/view/KeyEvent;)Z`
+
+## `Java_com_didjdk_adbhelper_MainActivity_onSaveInstanceState__Landroid_os_Bundle_2`  (1388 字节)
+
+涉及类：`android/os/Bundle`、`b/b/c/j`、`com/didjdk/adbhelper/MainActivity`
+
+Java 级调用：方法引用 5 处、字段引用 4 处、JNI 直调 27 处
+
+- 调方法 `b/b/c/j->onSaveInstanceState(Landroid/os/Bundle;)V`
+- 用字段 `com/didjdk/adbhelper/MainActivity->z : I`
+- JNI `NewStringUTF` 参数常量 `FragmentIndex`
+- 调方法 `android/os/Bundle->putInt(Ljava/lang/String;I)V`
+- 用字段 `com/didjdk/adbhelper/MainActivity->v : Z`
+- JNI `NewStringUTF` 参数常量 `deviceFromUSB`
+- 调方法 `android/os/Bundle->putBoolean(Ljava/lang/String;Z)V`
+- 用字段 `com/didjdk/adbhelper/MainActivity->u : Ljava/lang/String;`
+- JNI `NewStringUTF` 参数常量 `ADB`
+- 调方法 `android/os/Bundle->putString(Ljava/lang/String;Ljava/lang/String;)V`
+- 用字段 `com/didjdk/adbhelper/MainActivity->y : Ljava/lang/String;`
+- JNI `GetObjectField` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- JNI `NewStringUTF` 参数常量 `API_LEVEL` `@`
+- 调方法 `android/os/Bundle->putString(Ljava/lang/String;Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+
+## `Java_com_didjdk_adbhelper_MainActivity_onStop__`  (216 字节)
+
+涉及类：`b/b/c/j`
+
+Java 级调用：方法引用 1 处、字段引用 0 处、JNI 直调 2 处
+
+- 调方法 `b/b/c/j->onStop()V`
+
+## `Java_com_didjdk_adbhelper_MainActivity_x__`  (1780 字节)
+
+涉及类：`android/app/Activity`、`android/app/Dialog`、`android/widget/Button`、`c/c/a/a4/h`、`com/didjdk/adbhelper/MainActivity$b`
+
+Java 级调用：方法引用 10 处、字段引用 2 处、JNI 直调 33 处
+
+- 引用类 `c/c/a/a4/h`
+- JNI `AllocObject` 参数常量 `c/c/a/a4/h`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/a4/h`
+- 调方法 `c/c/a/a4/h-><init>(Landroid/content/Context;)V`
+- 调方法 `android/app/Activity->getString(I)Ljava/lang/String;`
+- 调方法 `c/c/a/a4/h->e(Ljava/lang/String;)V`
+- 调方法 `android/app/Activity->getString(I)Ljava/lang/String;`
+- 调方法 `c/c/a/a4/h->b(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 调方法 `android/app/Activity->getString(I)Ljava/lang/String;`
+- 调方法 `c/c/a/a4/h->c(Ljava/lang/String;)V`
+- 用字段 `c/c/a/a4/h->e : Landroid/widget/Button;`
+- 引用类 `com/didjdk/adbhelper/MainActivity$b`
+- JNI `AllocObject` 参数常量 `com/didjdk/adbhelper/MainActivity$b`
+- JNI `ExceptionCheck` 参数常量 `com/didjdk/adbhelper/MainActivity$b`
+- 调方法 `com/didjdk/adbhelper/MainActivity$b-><init>(Lcom/didjdk/adbhelper/MainActivity;Lc/c/a/a4/h;)V`
+- 调方法 `android/widget/Button->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- 用字段 `c/c/a/a4/h->a : Lb/b/c/i;`
+- 调方法 `android/app/Dialog->show()V`
+
+## `Java_com_didjdk_adbhelper_MainActivity_y__`  (5860 字节)
+
+涉及类：`androidx/viewpager/widget/ViewPager`、`b/b/c/j`、`b/m/b/e`、`c/a/a/a/a`、`c/c/a/m3`、`c/c/a/o3`、`com/didjdk/adbhelper/MainActivity`、`com/didjdk/adbhelper/MainActivity$c`、`com/google/android/material/floatingactionbutton/FloatingActionButton`、`com/google/android/material/tabs/TabLayout`、`java/lang/StringBuilder`、`java/util/ArrayList`
+
+Java 级调用：方法引用 21 处、字段引用 18 处、JNI 直调 114 处
+
+- 引用类 `c/c/a/m3`
+- JNI `AllocObject` 参数常量 `c/c/a/m3`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/m3`
+- 调方法 `c/c/a/m3-><init>()V`
+- 用字段 `com/didjdk/adbhelper/MainActivity->H : Lc/c/a/m3;`
+- JNI `NewStringUTF` 参数常量 `mFragmentList`
+- 调方法 `c/a/a/a/a->e(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallStaticObjectMethodA` 参数常量 `mFragmentList`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList`
+- JNI `DeleteLocalRef` 参数常量 `mFragmentList`
+- 用字段 `com/didjdk/adbhelper/MainActivity->H : Lc/c/a/m3;`
+- JNI `GetObjectField` 参数常量 `mFragmentList`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList`
+- 调方法 `c/c/a/m3->a(I)Lc/c/a/x3/g0;`
+- JNI `CallObjectMethodA` 参数常量 `mFragmentList`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList`
+- JNI `DeleteLocalRef` 参数常量 `mFragmentList`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `mFragmentList`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList`
+- JNI `DeleteLocalRef` 参数常量 `mFragmentList`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `mFragmentList`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList`
+- JNI `DeleteLocalRef` 参数常量 `mFragmentList`
+- JNI `DeleteLocalRef` 参数常量 `mFragmentList`
+- 引用类 `com/didjdk/adbhelper/MainActivity$c`
+- JNI `AllocObject` 参数常量 `mFragmentList` `com/didjdk/adbhelper/MainActivity$c`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `com/didjdk/adbhelper/MainActivity$c`
+- 调方法 `b/m/b/e->m()Lb/m/b/r;`
+- JNI `CallObjectMethodA` 参数常量 `mFragmentList`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList`
+- JNI `DeleteLocalRef` 参数常量 `mFragmentList`
+- 调方法 `com/didjdk/adbhelper/MainActivity$c-><init>(Lcom/didjdk/adbhelper/MainActivity;Lb/m/b/r;)V`
+- JNI `CallVoidMethodA` 参数常量 `mFragmentList`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList`
+- 用字段 `com/didjdk/adbhelper/MainActivity->I : Lcom/didjdk/adbhelper/MainActivity$c;`
+- JNI `SetObjectField` 参数常量 `mFragmentList`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `mFragmentList`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList`
+- JNI `DeleteLocalRef` 参数常量 `mFragmentList`
+- 引用类 `androidx/viewpager/widget/ViewPager`
+- 强转 `androidx/viewpager/widget/ViewPager`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `androidx/viewpager/widget/ViewPager` `androidx/viewpager/widget/ViewPager`
+- 用字段 `com/didjdk/adbhelper/MainActivity->A : Landroidx/viewpager/widget/ViewPager;`
+- JNI `SetObjectField` 参数常量 `mFragmentList` `androidx/viewpager/widget/ViewPager`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `androidx/viewpager/widget/ViewPager`
+- 用字段 `com/didjdk/adbhelper/MainActivity->I : Lcom/didjdk/adbhelper/MainActivity$c;`
+- JNI `GetObjectField` 参数常量 `mFragmentList` `androidx/viewpager/widget/ViewPager`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `androidx/viewpager/widget/ViewPager`
+- JNI `DeleteLocalRef` 参数常量 `mFragmentList` `androidx/viewpager/widget/ViewPager`
+- 调方法 `androidx/viewpager/widget/ViewPager->setAdapter(Lb/z/a/a;)V`
+- JNI `CallVoidMethodA` 参数常量 `mFragmentList` `androidx/viewpager/widget/ViewPager`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `androidx/viewpager/widget/ViewPager`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `mFragmentList` `androidx/viewpager/widget/ViewPager`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `androidx/viewpager/widget/ViewPager`
+- JNI `DeleteLocalRef` 参数常量 `mFragmentList` `androidx/viewpager/widget/ViewPager`
+- 引用类 `com/google/android/material/tabs/TabLayout`
+- 强转 `com/google/android/material/tabs/TabLayout`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `com/google/android/material/tabs/TabLayout` `com/google/android/material/tabs/TabLayout`
+- 用字段 `com/didjdk/adbhelper/MainActivity->B : Lcom/google/android/material/tabs/TabLayout;`
+- JNI `SetObjectField` 参数常量 `mFragmentList` `com/google/android/material/tabs/TabLayout`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `com/google/android/material/tabs/TabLayout`
+- 用字段 `com/didjdk/adbhelper/MainActivity->A : Landroidx/viewpager/widget/ViewPager;`
+- JNI `GetObjectField` 参数常量 `mFragmentList` `com/google/android/material/tabs/TabLayout`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `com/google/android/material/tabs/TabLayout`
+- JNI `DeleteLocalRef` 参数常量 `mFragmentList` `com/google/android/material/tabs/TabLayout`
+- 调方法 `com/google/android/material/tabs/TabLayout->setupWithViewPager(Landroidx/viewpager/widget/ViewPager;)V`
+- JNI `CallVoidMethodA` 参数常量 `mFragmentList` `com/google/android/material/tabs/TabLayout`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `com/google/android/material/tabs/TabLayout`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `mFragmentList` `com/google/android/material/tabs/TabLayout`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `com/google/android/material/tabs/TabLayout`
+- JNI `DeleteLocalRef` 参数常量 `mFragmentList` `com/google/android/material/tabs/TabLayout`
+- 引用类 `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- 强转 `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- 用字段 `com/didjdk/adbhelper/MainActivity->E : Lcom/google/android/material/floatingactionbutton/FloatingActionButton;`
+- JNI `SetObjectField` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- JNI `DeleteLocalRef` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- 引用类 `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- 强转 `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- 用字段 `com/didjdk/adbhelper/MainActivity->F : Lcom/google/android/material/floatingactionbutton/FloatingActionButton;`
+- JNI `SetObjectField` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- 用字段 `com/didjdk/adbhelper/MainActivity->E : Lcom/google/android/material/floatingactionbutton/FloatingActionButton;`
+- JNI `GetObjectField` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- JNI `DeleteLocalRef` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- 调方法 `com/google/android/material/floatingactionbutton/FloatingActionButton->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- 用字段 `com/didjdk/adbhelper/MainActivity->F : Lcom/google/android/material/floatingactionbutton/FloatingActionButton;`
+- JNI `GetObjectField` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- JNI `DeleteLocalRef` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- 调方法 `com/google/android/material/floatingactionbutton/FloatingActionButton->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- JNI `DeleteLocalRef` 参数常量 `mFragmentList` `com/google/android/material/floatingactionbutton/FloatingActionButton`
+- 引用类 `android/widget/LinearLayout`
+- 强转 `android/widget/LinearLayout`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `android/widget/LinearLayout` `android/widget/LinearLayout`
+- 用字段 `com/didjdk/adbhelper/MainActivity->G : Landroid/widget/LinearLayout;`
+- JNI `SetObjectField` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- 用字段 `com/didjdk/adbhelper/MainActivity->A : Landroidx/viewpager/widget/ViewPager;`
+- JNI `GetObjectField` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- JNI `DeleteLocalRef` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- 用字段 `com/didjdk/adbhelper/MainActivity->H : Lc/c/a/m3;`
+- JNI `GetObjectField` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- JNI `DeleteLocalRef` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- 调方法 `c/c/a/m3->b()I`
+- JNI `CallIntMethodA` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- 调方法 `androidx/viewpager/widget/ViewPager->setOffscreenPageLimit(I)V`
+- JNI `CallVoidMethodA` 参数常量 `mFragmentList` `@` `android/widget/LinearLayout`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `@` `android/widget/LinearLayout`
+- 用字段 `com/didjdk/adbhelper/MainActivity->A : Landroidx/viewpager/widget/ViewPager;`
+- JNI `GetObjectField` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- JNI `DeleteLocalRef` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- JNI `DeleteLocalRef` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- 引用类 `c/c/a/o3`
+- JNI `AllocObject` 参数常量 `mFragmentList` `c/c/a/o3` `android/widget/LinearLayout`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `c/c/a/o3` `android/widget/LinearLayout`
+- 调方法 `c/c/a/o3-><init>(Lcom/didjdk/adbhelper/MainActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- 用字段 `androidx/viewpager/widget/ViewPager->S : Ljava/util/List;`
+- JNI `GetObjectField` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- 引用类 `java/util/ArrayList`
+- JNI `AllocObject` 参数常量 `mFragmentList` `java/util/ArrayList` `android/widget/LinearLayout`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `java/util/ArrayList` `android/widget/LinearLayout`
+- 调方法 `java/util/ArrayList-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- 用字段 `androidx/viewpager/widget/ViewPager->S : Ljava/util/List;`
+- JNI `SetObjectField` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- 用字段 `androidx/viewpager/widget/ViewPager->S : Ljava/util/List;`
+- JNI `GetObjectField` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- JNI `ExceptionCheck` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- JNI `DeleteLocalRef` 参数常量 `mFragmentList` `android/widget/LinearLayout`
+- 调方法 `java/util/List->add(Ljava/lang/Object;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `android/widget/LinearLayout`
+- JNI `ExceptionCheck` 参数常量 `android/widget/LinearLayout`
+
+## `Java_com_didjdk_adbhelper_MainActivity_z__I`  (3264 字节)
+
+涉及类：`android/widget/HorizontalScrollView`、`androidx/viewpager/widget/ViewPager`、`b/b/c/a`、`b/b/c/j`、`b/b/d/a/a`、`c/c/a/m3`、`com/didjdk/adbhelper/MainActivity`、`com/google/android/material/tabs/TabLayout`、`com/google/android/material/tabs/TabLayout$g`、`java/lang/IllegalArgumentException`、`java/lang/Integer`、`java/util/ArrayList`
+
+Java 级调用：方法引用 13 处、字段引用 8 处、JNI 直调 64 处
+
+- 用字段 `com/didjdk/adbhelper/MainActivity->A : Landroidx/viewpager/widget/ViewPager;`
+- 调方法 `androidx/viewpager/widget/ViewPager->setCurrentItem(I)V`
+- 调方法 `b/b/c/j->r()Lb/b/c/a;`
+- 用字段 `com/didjdk/adbhelper/MainActivity->H : Lc/c/a/m3;`
+- 用字段 `c/c/a/m3->c : Ljava/util/ArrayList;`
+- 调方法 `java/util/ArrayList->get(I)Ljava/lang/Object;`
+- 引用类 `java/lang/Integer`
+- 强转 `java/lang/Integer`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Integer` `java/lang/Integer`
+- 调方法 `java/lang/Integer->intValue()I`
+- JNI `CallIntMethodA` 参数常量 `java/lang/Integer`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Integer`
+- 调方法 `b/b/c/a->p(I)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/Integer`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Integer`
+- 用字段 `com/didjdk/adbhelper/MainActivity->H : Lc/c/a/m3;`
+- JNI `GetObjectField` 参数常量 `java/lang/Integer`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Integer`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Integer`
+- 调方法 `c/c/a/m3->b()I`
+- JNI `CallIntMethodA` 参数常量 `java/lang/Integer`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Integer`
+- 用字段 `com/didjdk/adbhelper/MainActivity->B : Lcom/google/android/material/tabs/TabLayout;`
+- JNI `GetObjectField` 参数常量 `java/lang/Integer`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Integer`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Integer`
+- 调方法 `com/google/android/material/tabs/TabLayout->g(I)Lcom/google/android/material/tabs/TabLayout$g;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/Integer`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Integer`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Integer`
+- 用字段 `com/didjdk/adbhelper/MainActivity->H : Lc/c/a/m3;`
+- JNI `GetObjectField` 参数常量 `java/lang/Integer`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Integer`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Integer`
+- 用字段 `c/c/a/m3->b : Ljava/util/ArrayList;`
+- JNI `GetObjectField` 参数常量 `java/lang/Integer`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Integer`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Integer`
+- 调方法 `java/util/ArrayList->get(I)Ljava/lang/Object;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/Integer`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Integer`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Integer`
+- 引用类 `java/lang/Integer`
+- 强转 `java/lang/Integer`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Integer` `java/lang/Integer`
+- 调方法 `java/lang/Integer->intValue()I`
+- JNI `CallIntMethodA` 参数常量 `java/lang/Integer`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Integer`
+- 用字段 `com/google/android/material/tabs/TabLayout$g->f : Lcom/google/android/material/tabs/TabLayout;`
+- JNI `GetObjectField` 参数常量 `java/lang/Integer`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Integer`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Integer`
+- 调方法 `android/widget/HorizontalScrollView->getContext()Landroid/content/Context;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/Integer`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Integer`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Integer`
+- 调方法 `b/b/d/a/a->b(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;`
+- JNI `CallStaticObjectMethodA` 参数常量 `@` `java/lang/Integer`
+- JNI `ExceptionCheck` 参数常量 `@` `java/lang/Integer`
+- JNI `DeleteLocalRef` 参数常量 `@` `java/lang/Integer`
+- 调方法 `com/google/android/material/tabs/TabLayout$g->a(Landroid/graphics/drawable/Drawable;)Lcom/google/android/material/tabs/TabLayout$g;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/Integer`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Integer`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Integer`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Integer`
+- 引用类 `java/lang/IllegalArgumentException`
+- JNI `AllocObject` 参数常量 `java/lang/IllegalArgumentException` `java/lang/Integer`
+- JNI `ExceptionCheck` 参数常量 `java/lang/IllegalArgumentException` `java/lang/Integer`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/IllegalArgumentException` `java/lang/Integer`
+- JNI `NewStringUTF` 参数常量 `Tab not attached to a TabLayout` `java/lang/IllegalArgumentException` `java/lang/Integer`
+- 调方法 `java/lang/IllegalArgumentException-><init>(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/Integer`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Integer`
+- JNI `Throw` 参数常量 `java/lang/Integer`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Integer`
+
+## `Java_com_didjdk_adbhelper_RemoteActivity_onCreate__Landroid_os_Bundle_2`  (13956 字节)
+
+涉及类：`android/app/Activity`、`android/content/Intent`、`android/os/Bundle`、`android/view/SurfaceHolder`、`android/view/SurfaceView`、`android/view/View`、`android/view/Window`、`android/widget/ImageView`、`b/b/c/j`、`c/c/a/h1`、`c/c/a/l1`、`c/c/a/n1`
+
+Java 级调用：方法引用 65 处、字段引用 24 处、JNI 直调 268 处
+
+- 调方法 `c/c/a/y2->onCreate(Landroid/os/Bundle;)V`
+- 调方法 `android/app/Activity->getIntent()Landroid/content/Intent;`
+- JNI `NewStringUTF` 参数常量 `ADB`
+- 调方法 `android/content/Intent->getStringExtra(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `ADB`
+- JNI `ExceptionCheck` 参数常量 `ADB`
+- JNI `DeleteLocalRef` 参数常量 `ADB`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->q : Ljava/lang/String;`
+- JNI `SetObjectField` 参数常量 `ADB`
+- JNI `ExceptionCheck` 参数常量 `ADB`
+- JNI `DeleteLocalRef` 参数常量 `ADB`
+- JNI `NewStringUTF` 参数常量 `SERVER_DIR`
+- 调方法 `android/content/Intent->getStringExtra(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `SERVER_DIR`
+- JNI `ExceptionCheck` 参数常量 `SERVER_DIR`
+- JNI `DeleteLocalRef` 参数常量 `SERVER_DIR`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->r : Ljava/lang/String;`
+- JNI `SetObjectField` 参数常量 `SERVER_DIR`
+- JNI `ExceptionCheck` 参数常量 `SERVER_DIR`
+- JNI `DeleteLocalRef` 参数常量 `SERVER_DIR`
+- JNI `NewStringUTF` 参数常量 `COMPATIBLE_MODE`
+- 调方法 `android/content/Intent->getBooleanExtra(Ljava/lang/String;Z)Z`
+- JNI `CallBooleanMethodA` 参数常量 `COMPATIBLE_MODE`
+- JNI `ExceptionCheck` 参数常量 `COMPATIBLE_MODE`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->A : Z`
+- JNI `SetBooleanField` 参数常量 `COMPATIBLE_MODE`
+- JNI `ExceptionCheck` 参数常量 `COMPATIBLE_MODE`
+- JNI `DeleteLocalRef` 参数常量 `COMPATIBLE_MODE`
+- JNI `NewStringUTF` 参数常量 `API`
+- 调方法 `android/content/Intent->getIntExtra(Ljava/lang/String;I)I`
+- JNI `CallIntMethodA` 参数常量 `API`
+- JNI `ExceptionCheck` 参数常量 `API`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->B : I`
+- JNI `SetIntField` 参数常量 `API`
+- JNI `ExceptionCheck` 参数常量 `API`
+- JNI `DeleteLocalRef` 参数常量 `API`
+- JNI `NewStringUTF` 参数常量 `maxSize`
+- 调方法 `android/content/Intent->getIntExtra(Ljava/lang/String;I)I`
+- JNI `CallIntMethodA` 参数常量 `maxSize`
+- JNI `ExceptionCheck` 参数常量 `maxSize`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->s : I`
+- JNI `SetIntField` 参数常量 `maxSize`
+- JNI `ExceptionCheck` 参数常量 `maxSize`
+- JNI `DeleteLocalRef` 参数常量 `maxSize`
+- JNI `NewStringUTF` 参数常量 `bitRate`
+- 调方法 `android/content/Intent->getStringExtra(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `bitRate`
+- JNI `ExceptionCheck` 参数常量 `bitRate`
+- JNI `DeleteLocalRef` 参数常量 `bitRate`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->u : Ljava/lang/String;`
+- JNI `SetObjectField` 参数常量 `bitRate`
+- JNI `ExceptionCheck` 参数常量 `bitRate`
+- JNI `DeleteLocalRef` 参数常量 `bitRate`
+- JNI `NewStringUTF` 参数常量 `keepAspectRatio`
+- 调方法 `android/content/Intent->getBooleanExtra(Ljava/lang/String;Z)Z`
+- JNI `CallBooleanMethodA` 参数常量 `keepAspectRatio`
+- JNI `ExceptionCheck` 参数常量 `keepAspectRatio`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->v : Z`
+- JNI `SetBooleanField` 参数常量 `keepAspectRatio`
+- JNI `ExceptionCheck` 参数常量 `keepAspectRatio`
+- JNI `DeleteLocalRef` 参数常量 `keepAspectRatio`
+- JNI `NewStringUTF` 参数常量 `navigation`
+- 调方法 `android/content/Intent->getIntExtra(Ljava/lang/String;I)I`
+- JNI `CallIntMethodA` 参数常量 `navigation`
+- JNI `ExceptionCheck` 参数常量 `navigation`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->t : I`
+- JNI `SetIntField` 参数常量 `navigation`
+- JNI `ExceptionCheck` 参数常量 `navigation`
+- JNI `DeleteLocalRef` 参数常量 `navigation`
+- JNI `NewStringUTF` 参数常量 `turnScreenOff`
+- 调方法 `android/content/Intent->getBooleanExtra(Ljava/lang/String;Z)Z`
+- JNI `CallBooleanMethodA` 参数常量 `turnScreenOff`
+- JNI `ExceptionCheck` 参数常量 `turnScreenOff`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->x : Z`
+- JNI `SetBooleanField` 参数常量 `turnScreenOff`
+- JNI `ExceptionCheck` 参数常量 `turnScreenOff`
+- JNI `DeleteLocalRef` 参数常量 `turnScreenOff`
+- JNI `NewStringUTF` 参数常量 `renderAll`
+- 调方法 `android/content/Intent->getBooleanExtra(Ljava/lang/String;Z)Z`
+- JNI `CallBooleanMethodA` 参数常量 `renderAll`
+- JNI `ExceptionCheck` 参数常量 `renderAll`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->y : Z`
+- JNI `SetBooleanField` 参数常量 `renderAll` `$`
+- JNI `ExceptionCheck` 参数常量 `renderAll` `$`
+- JNI `DeleteLocalRef` 参数常量 `renderAll` `$`
+- JNI `NewStringUTF` 参数常量 `stayAwake` `$`
+- 调方法 `android/content/Intent->getBooleanExtra(Ljava/lang/String;Z)Z`
+- JNI `CallBooleanMethodA` 参数常量 `stayAwake`
+- JNI `ExceptionCheck` 参数常量 `stayAwake`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->z : Z`
+- JNI `SetBooleanField` 参数常量 `stayAwake` `$`
+- JNI `ExceptionCheck` 参数常量 `stayAwake` `$`
+- 调方法 `android/app/Activity->getIntent()Landroid/content/Intent;`
+- JNI `CallObjectMethodA` 参数常量 `stayAwake`
+- JNI `ExceptionCheck` 参数常量 `stayAwake`
+- JNI `DeleteLocalRef` 参数常量 `stayAwake`
+- JNI `DeleteLocalRef` 参数常量 `stayAwake`
+- JNI `NewStringUTF` 参数常量 `fullScreen`
+- 调方法 `android/content/Intent->getBooleanExtra(Ljava/lang/String;Z)Z`
+- JNI `CallBooleanMethodA` 参数常量 `fullScreen`
+- JNI `ExceptionCheck` 参数常量 `fullScreen`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->w : Z`
+- JNI `SetBooleanField` 参数常量 `fullScreen`
+- JNI `ExceptionCheck` 参数常量 `fullScreen`
+- 调方法 `android/os/Bundle->getBoolean(Ljava/lang/String;)Z`
+- JNI `CallBooleanMethodA` 参数常量 `fullScreen`
+- JNI `ExceptionCheck` 参数常量 `fullScreen`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->w : Z`
+- JNI `SetBooleanField` 参数常量 `fullScreen`
+- JNI `ExceptionCheck` 参数常量 `fullScreen`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->w : Z`
+- JNI `GetBooleanField` 参数常量 `fullScreen`
+- JNI `ExceptionCheck` 参数常量 `fullScreen`
+- 调方法 `android/app/Activity->getWindow()Landroid/view/Window;`
+- JNI `CallObjectMethodA` 参数常量 `fullScreen`
+- JNI `ExceptionCheck` 参数常量 `fullScreen`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen`
+- 调方法 `android/view/Window->getDecorView()Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `fullScreen`
+- JNI `ExceptionCheck` 参数常量 `fullScreen`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen`
+- 调方法 `android/view/View->setSystemUiVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `fullScreen`
+- JNI `ExceptionCheck` 参数常量 `fullScreen`
+- 调方法 `b/b/c/j->setContentView(I)V`
+- JNI `CallVoidMethodA` 参数常量 `fullScreen`
+- JNI `ExceptionCheck` 参数常量 `fullScreen`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `fullScreen`
+- JNI `ExceptionCheck` 参数常量 `fullScreen`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen`
+- 引用类 `android/widget/ImageView`
+- 强转 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView` `android/widget/ImageView`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->U : Landroid/widget/ImageView;`
+- JNI `SetObjectField` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `android/widget/ImageView`
+- 引用类 `android/view/SurfaceView`
+- 强转 `android/view/SurfaceView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/view/SurfaceView` `android/view/SurfaceView`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->Q : Landroid/view/SurfaceView;`
+- JNI `SetObjectField` 参数常量 `fullScreen` `android/view/SurfaceView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/view/SurfaceView`
+- 调方法 `android/view/SurfaceView->getHolder()Landroid/view/SurfaceHolder;`
+- JNI `CallObjectMethodA` 参数常量 `fullScreen` `android/view/SurfaceView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/view/SurfaceView`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `android/view/SurfaceView`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `android/view/SurfaceView`
+- 引用类 `c/c/a/q3`
+- JNI `AllocObject` 参数常量 `fullScreen` `c/c/a/q3` `android/view/SurfaceView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `c/c/a/q3` `android/view/SurfaceView`
+- 调方法 `c/c/a/q3-><init>(Lcom/didjdk/adbhelper/RemoteActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `fullScreen` `android/view/SurfaceView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/view/SurfaceView`
+- 调方法 `android/view/SurfaceHolder->addCallback(Landroid/view/SurfaceHolder$Callback;)V`
+- JNI `CallVoidMethodA` 参数常量 `fullScreen` `android/view/SurfaceView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/view/SurfaceView`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->U : Landroid/widget/ImageView;`
+- JNI `GetObjectField` 参数常量 `fullScreen` `android/view/SurfaceView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/view/SurfaceView`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `android/view/SurfaceView`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->A : Z`
+- JNI `GetBooleanField` 参数常量 `fullScreen` `android/view/SurfaceView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/view/SurfaceView`
+- 调方法 `android/widget/ImageView->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `fullScreen` `android/view/SurfaceView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/view/SurfaceView`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->Q : Landroid/view/SurfaceView;`
+- JNI `GetObjectField` 参数常量 `fullScreen` `android/view/SurfaceView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/view/SurfaceView`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `android/view/SurfaceView`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->A : Z`
+- JNI `GetBooleanField` 参数常量 `fullScreen` `android/view/SurfaceView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/view/SurfaceView`
+- 调方法 `android/view/SurfaceView->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `fullScreen` `android/view/SurfaceView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/view/SurfaceView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `fullScreen` `android/view/SurfaceView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/view/SurfaceView`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `android/view/SurfaceView`
+- 引用类 `android/widget/TextView`
+- 强转 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/TextView` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->S : Landroid/widget/TextView;`
+- JNI `SetObjectField` 参数常量 `fullScreen` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/TextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `fullScreen` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `android/widget/TextView`
+- 引用类 `android/widget/ProgressBar`
+- 强转 `android/widget/ProgressBar`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ProgressBar` `android/widget/ProgressBar`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->T : Landroid/widget/ProgressBar;`
+- JNI `SetObjectField` 参数常量 `fullScreen` `android/widget/ProgressBar`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ProgressBar`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `fullScreen` `android/widget/ProgressBar`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ProgressBar`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `android/widget/ProgressBar`
+- 引用类 `com/didjdk/adbhelper/view/ControlView`
+- 强转 `com/didjdk/adbhelper/view/ControlView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `com/didjdk/adbhelper/view/ControlView` `com/didjdk/adbhelper/view/ControlView`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->R : Lcom/didjdk/adbhelper/view/ControlView;`
+- JNI `SetObjectField` 参数常量 `fullScreen` `com/didjdk/adbhelper/view/ControlView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `com/didjdk/adbhelper/view/ControlView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `fullScreen` `com/didjdk/adbhelper/view/ControlView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `com/didjdk/adbhelper/view/ControlView`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `com/didjdk/adbhelper/view/ControlView`
+- 引用类 `androidx/constraintlayout/widget/ConstraintLayout`
+- 强转 `androidx/constraintlayout/widget/ConstraintLayout`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `androidx/constraintlayout/widget/ConstraintLayout` `androidx/constraintlayout/widget/ConstraintLayout`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `fullScreen` `androidx/constraintlayout/widget/ConstraintLayout`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `androidx/constraintlayout/widget/ConstraintLayout`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `androidx/constraintlayout/widget/ConstraintLayout`
+- 引用类 `android/widget/ImageView`
+- 强转 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView` `android/widget/ImageView`
+- 引用类 `c/c/a/n1`
+- JNI `AllocObject` 参数常量 `fullScreen` `c/c/a/n1` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `c/c/a/n1` `android/widget/ImageView`
+- 调方法 `c/c/a/n1-><init>(Landroidx/constraintlayout/widget/ConstraintLayout;)V`
+- JNI `CallVoidMethodA` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView`
+- 调方法 `android/widget/ImageView->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `android/widget/ImageView`
+- 引用类 `android/widget/ImageView`
+- 强转 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `android/widget/ImageView` `android/widget/ImageView`
+- 引用类 `c/c/a/q1`
+- JNI `AllocObject` 参数常量 `fullScreen` `c/c/a/q1` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `c/c/a/q1` `android/widget/ImageView`
+- 调方法 `c/c/a/q1-><init>(Lcom/didjdk/adbhelper/RemoteActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView`
+- 调方法 `android/widget/ImageView->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `android/widget/ImageView`
+- 引用类 `android/widget/ImageView`
+- 强转 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `android/widget/ImageView` `android/widget/ImageView`
+- 引用类 `c/c/a/o1`
+- JNI `AllocObject` 参数常量 `fullScreen` `c/c/a/o1` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `c/c/a/o1` `android/widget/ImageView`
+- 调方法 `c/c/a/o1-><init>(Lcom/didjdk/adbhelper/RemoteActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView`
+- 调方法 `android/widget/ImageView->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `android/widget/ImageView`
+- 引用类 `android/widget/ImageView`
+- 强转 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `android/widget/ImageView` `android/widget/ImageView`
+- 引用类 `c/c/a/h1`
+- JNI `AllocObject` 参数常量 `fullScreen` `c/c/a/h1` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `c/c/a/h1` `android/widget/ImageView`
+- 调方法 `c/c/a/h1-><init>(Lcom/didjdk/adbhelper/RemoteActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView`
+- 调方法 `android/widget/ImageView->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `android/widget/ImageView`
+- 引用类 `android/widget/ImageView`
+- 强转 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `android/widget/ImageView` `android/widget/ImageView`
+- 引用类 `c/c/a/l1`
+- JNI `AllocObject` 参数常量 `fullScreen` `c/c/a/l1` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `c/c/a/l1` `android/widget/ImageView`
+- 调方法 `c/c/a/l1-><init>(Lcom/didjdk/adbhelper/RemoteActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView`
+- 调方法 `android/widget/ImageView->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `android/widget/ImageView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `android/widget/ImageView`
+- 引用类 `android/widget/ImageView`
+- 强转 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `fullScreen` `android/widget/ImageView` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `fullScreen` `android/widget/ImageView` `android/widget/ImageView`
+- 引用类 `c/c/a/t1`
+- JNI `AllocObject` 参数常量 `c/c/a/t1` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/t1` `android/widget/ImageView`
+- 调方法 `c/c/a/t1-><init>(Lcom/didjdk/adbhelper/RemoteActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `@` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `@` `android/widget/ImageView`
+- 调方法 `android/widget/ImageView->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ImageView`
+- 引用类 `android/widget/ImageView`
+- 强转 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ImageView` `android/widget/ImageView`
+- 引用类 `c/c/a/v1`
+- JNI `AllocObject` 参数常量 `c/c/a/v1` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/v1` `android/widget/ImageView`
+- 调方法 `c/c/a/v1-><init>(Lcom/didjdk/adbhelper/RemoteActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 调方法 `android/widget/ImageView->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ImageView`
+- 引用类 `android/widget/ImageView`
+- 强转 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ImageView` `android/widget/ImageView`
+- 引用类 `c/c/a/r1`
+- JNI `AllocObject` 参数常量 `c/c/a/r1` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r1` `android/widget/ImageView`
+- 调方法 `c/c/a/r1-><init>(Lcom/didjdk/adbhelper/RemoteActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 调方法 `android/widget/ImageView->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ImageView`
+- 引用类 `android/widget/ImageView`
+- 强转 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView` `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ImageView` `android/widget/ImageView`
+- 引用类 `c/c/a/w1`
+- JNI `AllocObject` 参数常量 `c/c/a/w1` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/w1` `android/widget/ImageView`
+- 调方法 `c/c/a/w1-><init>(Lcom/didjdk/adbhelper/RemoteActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 调方法 `android/widget/ImageView->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/ImageView`
+- 用字段 `com/didjdk/adbhelper/RemoteActivity->t : I`
+- JNI `GetIntField` 参数常量 `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/ImageView`
+- 调方法 `android/view/View->setVisibility(I)V`
+- 调方法 `android/view/View->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/widget/ImageView`
+- 调方法 `android/view/View->setVisibility(I)V`
+- 调方法 `android/view/View->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/widget/ImageView`
+- 调方法 `android/view/View->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/widget/ImageView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `NullPointerException` `android/widget/ImageView`
+
+## `Java_com_didjdk_adbhelper_SettingsActivity_onCreate__Landroid_os_Bundle_2`  (1680 字节)
+
+涉及类：`b/b/c/a`、`b/b/c/j`、`b/m/b/a`、`b/m/b/a0`、`b/m/b/e`、`c/c/a/y2`、`com/didjdk/adbhelper/SettingsActivity`、`com/didjdk/adbhelper/SettingsActivity$a`
+
+Java 级调用：方法引用 9 处、字段引用 2 处、JNI 直调 30 处
+
+- 调方法 `c/c/a/y2->onCreate(Landroid/os/Bundle;)V`
+- 调方法 `b/b/c/j->setContentView(I)V`
+- 引用类 `com/didjdk/adbhelper/SettingsActivity$a`
+- JNI `AllocObject` 参数常量 `com/didjdk/adbhelper/SettingsActivity$a`
+- JNI `ExceptionCheck` 参数常量 `com/didjdk/adbhelper/SettingsActivity$a`
+- 调方法 `com/didjdk/adbhelper/SettingsActivity$a-><init>()V`
+- 用字段 `com/didjdk/adbhelper/SettingsActivity->q : Lcom/didjdk/adbhelper/SettingsActivity$a;`
+- 调方法 `b/b/c/j->r()Lb/b/c/a;`
+- 调方法 `b/b/c/a->m(Z)V`
+- 调方法 `b/m/b/e->m()Lb/m/b/r;`
+- 引用类 `b/m/b/a`
+- JNI `AllocObject` 参数常量 `b/m/b/a`
+- JNI `ExceptionCheck` 参数常量 `b/m/b/a`
+- 调方法 `b/m/b/a-><init>(Lb/m/b/r;)V`
+- 用字段 `com/didjdk/adbhelper/SettingsActivity->q : Lcom/didjdk/adbhelper/SettingsActivity$a;`
+- 调方法 `b/m/b/a0->f(ILandroidx/fragment/app/Fragment;)Lb/m/b/a0;`
+- JNI `CallObjectMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 调方法 `b/m/b/a0->c()I`
+
+## `Java_com_didjdk_adbhelper_UnlockActivity_00024a_checkClientTrusted___3Ljava_security_cert_X509Certificate_2Ljava_lang_String_2`  (92 字节)
+
+
+Java 级调用：方法引用 0 处、字段引用 0 处、JNI 直调 2 处
+
+
+## `Java_com_didjdk_adbhelper_UnlockActivity_00024a_checkServerTrusted___3Ljava_security_cert_X509Certificate_2Ljava_lang_String_2`  (92 字节)
+
+
+Java 级调用：方法引用 0 处、字段引用 0 处、JNI 直调 2 处
+
+
+## `Java_com_didjdk_adbhelper_UnlockActivity_00024a_getAcceptedIssuers__`  (176 字节)
+
+
+Java 级调用：方法引用 0 处、字段引用 0 处、JNI 直调 2 处
+
+- 引用类 `java/security/cert/X509Certificate`
+- JNI `ExceptionCheck` 参数常量 `java/security/cert/X509Certificate`
+
+## `Java_com_didjdk_adbhelper_UnlockActivity_onCreate__Landroid_os_Bundle_2`  (8512 字节)
+
+涉及类：`android/app/Dialog`、`android/content/SharedPreferences`、`android/view/View`、`android/widget/Button`、`android/widget/TextView`、`b/b/c/a`、`b/b/c/j`、`b/s/j`、`b/s/m`、`c/c/a/a4/h`、`c/c/a/b2`、`c/c/a/g2`
+
+Java 级调用：方法引用 42 处、字段引用 16 处、JNI 直调 171 处
+
+- 调方法 `b/b/c/j->onCreate(Landroid/os/Bundle;)V`
+- 调方法 `b/b/c/j->setContentView(I)V`
+- 调方法 `b/b/c/j->r()Lb/b/c/a;`
+- 调方法 `b/b/c/a->m(Z)V`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- 用字段 `com/didjdk/adbhelper/UnlockActivity->v : Landroid/view/View;`
+- JNI `SetObjectField` 参数常量 `$`
+- JNI `ExceptionCheck` 参数常量 `$`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- 用字段 `com/didjdk/adbhelper/UnlockActivity->w : Landroid/view/View;`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- 用字段 `com/didjdk/adbhelper/UnlockActivity->x : Landroid/view/View;`
+- 调方法 `b/s/m->J(Landroid/content/Context;)Z`
+- 用字段 `com/didjdk/adbhelper/UnlockActivity->v : Landroid/view/View;`
+- JNI `GetObjectField` 参数常量 `$`
+- JNI `ExceptionCheck` 参数常量 `$`
+- JNI `DeleteLocalRef` 参数常量 `$`
+- 调方法 `android/view/View->setVisibility(I)V`
+- 用字段 `com/didjdk/adbhelper/UnlockActivity->x : Landroid/view/View;`
+- 调方法 `android/view/View->setVisibility(I)V`
+- 用字段 `com/didjdk/adbhelper/UnlockActivity->w : Landroid/view/View;`
+- 调方法 `android/view/View->setVisibility(I)V`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- 引用类 `android/widget/TextView`
+- 强转 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView` `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/UnlockActivity->u : Landroid/widget/TextView;`
+- JNI `SetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `c/c/a/g2`
+- JNI `AllocObject` 参数常量 `c/c/a/g2` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/g2` `android/widget/TextView`
+- 调方法 `c/c/a/g2-><init>(Lcom/didjdk/adbhelper/UnlockActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `@` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `@` `android/widget/TextView`
+- 调方法 `android/view/View->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `c/c/a/o2`
+- JNI `AllocObject` 参数常量 `c/c/a/o2` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/o2` `android/widget/TextView`
+- 调方法 `c/c/a/o2-><init>(Lcom/didjdk/adbhelper/UnlockActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `android/view/View->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `c/c/a/q2`
+- JNI `AllocObject` 参数常量 `c/c/a/q2` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/q2` `android/widget/TextView`
+- 调方法 `c/c/a/q2-><init>(Lcom/didjdk/adbhelper/UnlockActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `android/view/View->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `b/b/c/j->findViewById(I)Landroid/view/View;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `c/c/a/b2`
+- JNI `AllocObject` 参数常量 `c/c/a/b2` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/b2` `android/widget/TextView`
+- 调方法 `c/c/a/b2-><init>(Lcom/didjdk/adbhelper/UnlockActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `c/c/a/b2` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/b2` `android/widget/TextView`
+- 调方法 `android/view/View->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/UnlockActivity->v : Landroid/view/View;`
+- JNI `GetObjectField` 参数常量 `$` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `$` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `$` `android/widget/TextView`
+- 调方法 `android/view/View->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/UnlockActivity->x : Landroid/view/View;`
+- JNI `GetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 调方法 `android/view/View->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 用字段 `com/didjdk/adbhelper/UnlockActivity->w : Landroid/view/View;`
+- JNI `GetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 调方法 `android/view/View->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `b/s/j->a(Landroid/content/Context;)Landroid/content/SharedPreferences;`
+- JNI `CallStaticObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- JNI `NewStringUTF` 参数常量 `signed_id` `android/widget/TextView`
+- 调方法 `android/content/SharedPreferences->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 调方法 `java/lang/String->isEmpty()Z`
+- JNI `CallBooleanMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `java/lang/Thread`
+- JNI `AllocObject` 参数常量 `java/lang/Thread` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Thread` `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Thread` `android/widget/TextView`
+- 引用类 `c/c/a/x1`
+- JNI `AllocObject` 参数常量 `c/c/a/x1` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/x1` `android/widget/TextView`
+- 调方法 `c/c/a/x1-><init>(Lcom/didjdk/adbhelper/UnlockActivity;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `java/lang/Thread-><init>(Ljava/lang/Runnable;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 调方法 `java/lang/Thread->start()V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `c/c/a/a4/h`
+- JNI `AllocObject` 参数常量 `c/c/a/a4/h` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/a4/h` `android/widget/TextView`
+- 调方法 `c/c/a/a4/h-><init>(Landroid/content/Context;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 用字段 `c/c/a/a4/h->b : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 调方法 `android/widget/TextView->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 用字段 `c/c/a/a4/h->b : Landroid/widget/TextView;`
+- JNI `GetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- JNI `NewStringUTF` 参数常量 `android/widget/TextView`
+- 调方法 `android/widget/TextView->setText(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- JNI `NewStringUTF` 参数常量 `android/widget/TextView`
+- 调方法 `c/c/a/a4/h->c(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 引用类 `c/c/a/r2`
+- JNI `AllocObject` 参数常量 `c/c/a/r2` `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/r2` `android/widget/TextView`
+- 调方法 `c/c/a/r2-><init>(Lcom/didjdk/adbhelper/UnlockActivity;Lc/c/a/a4/h;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 用字段 `c/c/a/a4/h->g : Landroid/widget/Button;`
+- JNI `GetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 调方法 `android/widget/Button->setVisibility(I)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 用字段 `c/c/a/a4/h->g : Landroid/widget/Button;`
+- JNI `GetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- JNI `NewStringUTF` 参数常量 `android/widget/TextView`
+- 调方法 `android/widget/Button->setText(Ljava/lang/CharSequence;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 用字段 `c/c/a/a4/h->g : Landroid/widget/Button;`
+- JNI `GetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 调方法 `android/widget/Button->setOnClickListener(Landroid/view/View$OnClickListener;)V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- 用字段 `c/c/a/a4/h->a : Lb/b/c/i;`
+- JNI `GetObjectField` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+- JNI `DeleteLocalRef` 参数常量 `android/widget/TextView`
+- 调方法 `android/app/Dialog->show()V`
+- JNI `CallVoidMethodA` 参数常量 `android/widget/TextView`
+- JNI `ExceptionCheck` 参数常量 `android/widget/TextView`
+
+## `Java_com_didjdk_adbhelper_UnlockActivity_onOptionsItemSelected__Landroid_view_MenuItem_2`  (424 字节)
+
+涉及类：`android/view/MenuItem`、`androidx/activity/ComponentActivity`
+
+Java 级调用：方法引用 2 处、字段引用 0 处、JNI 直调 5 处
+
+- 调方法 `android/view/MenuItem->getItemId()I`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 调方法 `androidx/activity/ComponentActivity->onBackPressed()V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+
+## `Java_com_didjdk_adbhelper_UnlockActivity_x__Ljava_lang_String_2`  (4824 字节)
+
+涉及类：`com/didjdk/adbhelper/UnlockActivity`、`java/io/BufferedReader`、`java/io/IOException`、`java/io/InputStreamReader`、`java/lang/Exception`、`java/lang/StringBuilder`、`java/net/URL`、`javax/net/ssl/HttpsURLConnection`
+
+Java 级调用：方法引用 23 处、字段引用 0 处、JNI 直调 102 处
+
+- 引用类 `java/net/URL`
+- JNI `AllocObject` 参数常量 `java/net/URL`
+- JNI `ExceptionCheck` 参数常量 `java/net/URL`
+- JNI `ExceptionOccurred` 参数常量 `java/net/URL`
+- JNI `ExceptionClear` 参数常量 `java/net/URL`
+- instanceof `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Exception`
+- JNI `NewLocalRef` 参数常量 `java/lang/Exception`
+- JNI `NewLocalRef` 参数常量 `java/lang/Exception`
+- 调方法 `java/lang/Exception->printStackTrace()V`
+- 调方法 `java/io/BufferedReader->close()V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `ExceptionOccurred` 参数常量 `@`
+- JNI `ExceptionClear` 参数常量 `@`
+- instanceof `java/io/IOException`
+- 调方法 `java/io/IOException->printStackTrace()V`
+- instanceof `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable`
+- JNI `NewLocalRef` 参数常量 `java/lang/Throwable`
+- JNI `NewLocalRef` 参数常量 `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable`
+- JNI `NewLocalRef` 参数常量 `java/lang/Throwable`
+- 调方法 `java/net/URL-><init>(Ljava/lang/String;)V`
+- 调方法 `java/net/URL->openConnection()Ljava/net/URLConnection;`
+- 引用类 `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->disconnect()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 强转 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewStringUTF` 参数常量 `GET` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->setRequestMethod(Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `GET` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `GET` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->setConnectTimeout(I)V`
+- JNI `CallVoidMethodA` 参数常量 `GET` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `GET` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->setReadTimeout(I)V`
+- JNI `CallVoidMethodA` 参数常量 `GET` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `GET` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `com/didjdk/adbhelper/UnlockActivity->z(Ljavax/net/ssl/HttpsURLConnection;)V`
+- JNI `CallVoidMethodA` 参数常量 `GET` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `GET` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->getInputStream()Ljava/io/InputStream;`
+- JNI `CallObjectMethodA` 参数常量 `GET` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `GET` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `GET` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `java/io/BufferedReader`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- instanceof `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Exception` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Exception` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Exception` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- instanceof `java/lang/Throwable`
+- 调方法 `java/io/BufferedReader->close()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `@` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `@` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `@` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `@` `javax/net/ssl/HttpsURLConnection`
+- instanceof `java/io/IOException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/io/IOException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/IOException->printStackTrace()V`
+- JNI `CallVoidMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->disconnect()V`
+- JNI `CallVoidMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `Throw` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `Throw` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `Throw` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- instanceof `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Throwable` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewLocalRef` 参数常量 `java/lang/Throwable` `javax/net/ssl/HttpsURLConnection`
+- JNI `NewLocalRef` 参数常量 `java/lang/Throwable` `javax/net/ssl/HttpsURLConnection`
+- JNI `Throw` 参数常量 `java/lang/Throwable` `javax/net/ssl/HttpsURLConnection`
+- JNI `AllocObject` 参数常量 `java/lang/Throwable` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/Throwable` `javax/net/ssl/HttpsURLConnection`
+- 引用类 `java/io/InputStreamReader`
+- JNI `AllocObject` 参数常量 `java/io/InputStreamReader` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/io/InputStreamReader` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/InputStreamReader-><init>(Ljava/io/InputStream;)V`
+- JNI `CallVoidMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/BufferedReader-><init>(Ljava/io/Reader;)V`
+- JNI `CallVoidMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- 引用类 `java/lang/StringBuilder`
+- JNI `AllocObject` 参数常量 `java/lang/StringBuilder` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/StringBuilder` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/StringBuilder` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionClear` 参数常量 `java/lang/StringBuilder` `javax/net/ssl/HttpsURLConnection`
+- instanceof `java/lang/Exception`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/Exception` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder-><init>()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/BufferedReader->readLine()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->append(Ljava/lang/String;)Ljava/lang/StringBuilder;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/lang/StringBuilder->toString()Ljava/lang/String;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `javax/net/ssl/HttpsURLConnection`
+- 调方法 `java/io/BufferedReader->close()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException` `@` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException` `@` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `@` `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `@` `javax/net/ssl/HttpsURLConnection`
+- instanceof `java/io/IOException`
+- 调方法 `java/io/IOException->printStackTrace()V`
+- JNI `CallVoidMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- 调方法 `javax/net/ssl/HttpsURLConnection->disconnect()V`
+- JNI `CallVoidMethodA` 参数常量 `javax/net/ssl/HttpsURLConnection`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/HttpsURLConnection`
+
+## `Java_com_didjdk_adbhelper_UnlockActivity_y__Ljava_lang_String_2`  (3212 字节)
+
+涉及类：`android/app/Activity`、`android/content/SharedPreferences`、`android/content/SharedPreferences$Editor`、`b/s/j`、`b/s/m`、`java/io/File`、`java/io/FileOutputStream`、`java/io/OutputStream`、`java/lang/String`、`java/lang/Throwable`、`java/nio/charset/StandardCharsets`
+
+Java 级调用：方法引用 17 处、字段引用 1 处、JNI 直调 68 处
+
+- 引用类 `java/io/File`
+- JNI `AllocObject` 参数常量 `java/io/File`
+- JNI `ExceptionCheck` 参数常量 `java/io/File`
+- 调方法 `android/app/Activity->getFilesDir()Ljava/io/File;`
+- 调方法 `java/io/File->getAbsolutePath()Ljava/lang/String;`
+- JNI `NewStringUTF` 参数常量 `sign`
+- 调方法 `java/io/File-><init>(Ljava/lang/String;Ljava/lang/String;)V`
+- JNI `CallVoidMethodA` 参数常量 `sign`
+- JNI `ExceptionCheck` 参数常量 `sign`
+- JNI `DeleteLocalRef` 参数常量 `sign`
+- 引用类 `java/io/FileOutputStream`
+- JNI `AllocObject` 参数常量 `sign` `java/io/FileOutputStream`
+- JNI `ExceptionCheck` 参数常量 `sign` `java/io/FileOutputStream`
+- 调方法 `java/io/FileOutputStream-><init>(Ljava/io/File;)V`
+- JNI `CallVoidMethodA` 参数常量 `sign`
+- JNI `ExceptionCheck` 参数常量 `sign`
+- 用字段 `java/nio/charset/StandardCharsets->UTF_8 : Ljava/nio/charset/Charset;`
+- JNI `GetStaticObjectField` 参数常量 `sign`
+- JNI `ExceptionCheck` 参数常量 `sign`
+- JNI `ExceptionOccurred` 参数常量 `sign`
+- JNI `ExceptionClear` 参数常量 `sign`
+- instanceof `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `sign` `java/lang/Throwable`
+- JNI `Throw` 参数常量 `sign` `java/lang/Throwable`
+- JNI `ExceptionCheck` 参数常量 `sign` `java/lang/Throwable`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- instanceof `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Throwable`
+- 调方法 `java/io/OutputStream->close()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionOccurred` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- JNI `ExceptionClear` 参数常量 `java/lang/NullPointerException` `NullPointerException`
+- instanceof `java/lang/Throwable`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException` `java/lang/Throwable`
+- 调方法 `java/lang/Throwable->addSuppressed(Ljava/lang/Throwable;)V`
+- 调方法 `java/lang/String->getBytes(Ljava/nio/charset/Charset;)[B`
+- 调方法 `java/io/OutputStream->write([B)V`
+- 调方法 `java/io/OutputStream->flush()V`
+- JNI `Throw` 参数常量 `NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `NullPointerException`
+- 调方法 `java/io/OutputStream->close()V`
+- JNI `CallVoidMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- 调方法 `b/s/j->a(Landroid/content/Context;)Landroid/content/SharedPreferences;`
+- JNI `CallStaticObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `NullPointerException`
+- 调方法 `android/content/SharedPreferences->edit()Landroid/content/SharedPreferences$Editor;`
+- 调方法 `java/io/File->lastModified()J`
+- 调方法 `java/lang/String->valueOf(J)Ljava/lang/String;`
+- 调方法 `b/s/m->m(Ljava/lang/String;)Ljava/lang/String;`
+- JNI `CallStaticObjectMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- JNI `DeleteLocalRef` 参数常量 `@`
+- 调方法 `android/content/SharedPreferences$Editor->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;`
+- JNI `CallObjectMethodA` 参数常量 `java/lang/NullPointerException`
+- JNI `ExceptionCheck` 参数常量 `java/lang/NullPointerException`
+- JNI `DeleteLocalRef` 参数常量 `java/lang/NullPointerException`
+- 调方法 `android/content/SharedPreferences$Editor->apply()V`
+
+## `Java_com_didjdk_adbhelper_UnlockActivity_z__Ljavax_net_ssl_HttpsURLConnection_2`  (1784 字节)
+
+涉及类：`android/os/Build$VERSION`、`c/c/a/y1`、`c/c/a/z3/h`、`com/didjdk/adbhelper/UnlockActivity$a`、`javax/net/ssl/HttpsURLConnection`、`javax/net/ssl/SSLContext`
+
+Java 级调用：方法引用 8 处、字段引用 2 处、JNI 直调 35 处
+
+- 引用类 `javax/net/ssl/TrustManager`
+- JNI `ExceptionCheck` 参数常量 `javax/net/ssl/TrustManager`
+- 引用类 `com/didjdk/adbhelper/UnlockActivity$a`
+- JNI `AllocObject` 参数常量 `com/didjdk/adbhelper/UnlockActivity$a`
+- JNI `ExceptionCheck` 参数常量 `com/didjdk/adbhelper/UnlockActivity$a`
+- 调方法 `com/didjdk/adbhelper/UnlockActivity$a-><init>(Lcom/didjdk/adbhelper/UnlockActivity;)V`
+- JNI `NewStringUTF` 参数常量 `TLS`
+- 调方法 `javax/net/ssl/SSLContext->getInstance(Ljava/lang/String;)Ljavax/net/ssl/SSLContext;`
+- 用字段 `android/os/Build$VERSION->SDK_INT : I`
+- 调方法 `javax/net/ssl/SSLContext->init([Ljavax/net/ssl/KeyManager;[Ljavax/net/ssl/TrustManager;Ljava/security/SecureRandom;)V`
+- JNI `CallVoidMethodA` 参数常量 `@`
+- JNI `ExceptionCheck` 参数常量 `@`
+- 调方法 `javax/net/ssl/SSLContext->getSocketFactory()Ljavax/net/ssl/SSLSocketFactory;`
+- 调方法 `javax/net/ssl/HttpsURLConnection->setSSLSocketFactory(Ljavax/net/ssl/SSLSocketFactory;)V`
+- 用字段 `c/c/a/y1->a : Lc/c/a/y1;`
+- 调方法 `javax/net/ssl/HttpsURLConnection->setHostnameVerifier(Ljavax/net/ssl/HostnameVerifier;)V`
+- 引用类 `c/c/a/z3/h`
+- JNI `AllocObject` 参数常量 `c/c/a/z3/h`
+- JNI `ExceptionCheck` 参数常量 `c/c/a/z3/h`
+- 调方法 `javax/net/ssl/SSLContext->getSocketFactory()Ljavax/net/ssl/SSLSocketFactory;`
+- 调方法 `c/c/a/z3/h-><init>(Ljavax/net/ssl/SSLSocketFactory;)V`

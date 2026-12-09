@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Preference app:if="@drawable/av" app:jk="unlock_advanced" app:ps="未解锁" app:rv="解锁高级版" />
+    <PreferenceCategory app:rv="@string/hk">
+        <Preference app:if="@drawable/d9" app:jk="screencap_path" app:ps="/sdcard/Pictures" app:rv="@string/gf" />
+    </PreferenceCategory>
+    <PreferenceCategory app:rv="@string/cd">
+        <SwitchPreferenceCompat app:if="@drawable/db" app:jk="show_hide_files" app:pt="@string/cl" app:pu="@string/gn" app:rv="@string/bh" />
+    </PreferenceCategory>
+    <PreferenceCategory app:rv="设备信息">
+        <SwitchPreferenceCompat app:if="@drawable/dn" app:jk="no_device_info" app:ps="如果获取设备信息时连接自动断开请尝试开启" app:rv="不加载设备信息" />
+    </PreferenceCategory>
+    <PreferenceCategory app:rv="@string/ci">
+        <ListPreference app:fe="true" app:gp="@array/d" app:gq="@array/e" app:if="@drawable/d1" app:jk="default_fragment" app:rv="@string/bg" app:si="true" />
+        <Preference app:if="@drawable/cq" app:jk="clear_cache" app:rv="@string/az" />
+        <Preference app:if="@drawable/cn" app:jk="show_log" app:ps="最近一次异常退出的日志，请向开发者反馈以便修复" app:rv="崩溃日志" />
+        <Preference app:if="@drawable/d4" app:jk="contact_author" app:ps="邮箱: didjdk@163.com" app:rv="联系作者" />
+        <Preference app:if="@drawable/d2" app:jk="about_app" app:rv="关于软件" />
+    </PreferenceCategory>
+</PreferenceScreen>

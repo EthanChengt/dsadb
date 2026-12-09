@@ -1,0 +1,157 @@
+# Java_com_didjdk_adbhelper_FastbootActivity_onCreateOptionsMenu__Landroid_view_Menu_2  (229 insns)
+
+L_d0fc8:
+  d100c    JNI NewLocalRef        
+
+L_d1014:
+  d1024    JNI NewLocalRef        
+
+L_d102c:
+  d1030    if (x22) goto L_d1314  
+
+L_d1034:
+  d1040    str "b/b/c/j"          
+  d1044    str "getMenuInflater"  
+  d1048    str "()Landroid/view/MenuInflater;" 
+  d105c    _Z18d2c_resolve_method ['b/b/c/j', 'getMenuInflater', '()Landroid/view/MenuInflater;'] 
+
+L_d1060:
+  d1068    if (w8  #0) goto L_d1330 
+
+L_d1088:
+  d1094    JNI ExceptionCheck     
+
+L_d109c:
+  d10a0    if (w8) goto L_d132c   
+
+L_d10a4:
+  d10a4    if (x21) goto L_d1314  
+
+L_d10a8:
+  d10ac    if (x2) goto L_d10ec   
+
+L_d10b0:
+  d10bc    str "android/view/MenuInflater" 
+  d10c0    str "inflate"          
+  d10c4    str "(ILandroid/view/Menu;)V" 
+  d10d8    _Z18d2c_resolve_method ['android/view/MenuInflater', 'inflate', '(ILandroid/view/Menu;)V'] 
+
+L_d10dc:
+  d10e4    if (w8  #0) goto L_d1330 
+
+L_d10ec:
+  d10ec    const 0x7f0d0000       
+  d10f0    const 7                
+  d110c    JNI CallVoidMethodA    
+
+L_d1114:
+  d111c    JNI ExceptionCheck     
+
+L_d1124:
+  d1128    if (w8) goto L_d132c   
+
+L_d112c:
+  d1130    if (x2) goto L_d1168   
+
+L_d1134:
+  d1140    str "b/s/m"            
+  d1144    str "J"                
+  d1148    str "(Landroid/content/Context;)Z" 
+  d1154    const 1                
+  d115c    _Z18d2c_resolve_method ['b/s/m', 'J', '(Landroid/content/Context;)Z'] 
+
+L_d1160:
+  d1160    if (w0  #0) goto L_d132c 
+
+L_d1168:
+  d117c    JNI CallStaticBooleanMethodA 
+
+L_d1184:
+  d1190    JNI ExceptionCheck     
+
+L_d1198:
+  d119c    if (w8) goto L_d132c   
+
+L_d11a0:
+  d11a4    if (w8) goto L_d130c   
+
+L_d11a8:
+  d11a8    if (x20) goto L_d1314  
+
+L_d11ac:
+  d11b0    if (x2) goto L_d11f0   
+
+L_d11b4:
+  d11c0    str "android/view/Menu" 
+  d11c4    str "findItem"         
+  d11c8    str "(I)Landroid/view/MenuItem;" 
+  d11dc    _Z18d2c_resolve_method ['android/view/Menu', 'findItem', '(I)Landroid/view/MenuItem;'] 
+
+L_d11e0:
+  d11e8    if (w8  #0) goto L_d1330 
+
+L_d11f0:
+  d11f0    const 0x7f090000       
+  d11f4    const 360              
+  d120c    JNI CallObjectMethodA  
+
+L_d1214:
+  d1220    JNI ExceptionCheck     
+
+L_d1228:
+  d122c    if (w8) goto L_d132c   
+
+L_d1230:
+  d123c    JNI DeleteLocalRef     
+
+L_d1244:
+  d1250    JNI DeleteLocalRef     
+
+L_d1258:
+  d1260    str "使用ROOT运行"         
+  d1268    JNI NewStringUTF       
+
+L_d1270:
+  d1274    if (x22) goto L_d1314  
+
+L_d1278:
+  d127c    if (x2) goto L_d12bc   
+
+L_d1280:
+  d128c    str "android/view/MenuItem" 
+  d1290    str "setTitle"         
+  d1294    str "(Ljava/lang/CharSequence;)Landroid/view/MenuItem;" 
+  d12a8    _Z18d2c_resolve_method ['android/view/MenuItem', 'setTitle', '(Ljava/lang/CharSequence;)Landroid/view/MenuItem;'] 
+
+L_d12ac:
+  d12b4    if (w8  #0) goto L_d1330 
+
+L_d12bc:
+  d12d0    JNI CallObjectMethodA  
+
+L_d12d8:
+  d12e4    JNI ExceptionCheck     
+
+L_d12ec:
+  d12f0    if (w8) goto L_d132c   
+
+L_d12f4:
+  d12f4    if (x20) goto L_d130c  
+
+L_d12f8:
+  d1304    JNI DeleteLocalRef     
+
+L_d130c:
+  d130c    const 1                
+  d1310    goto L_d1330           
+
+L_d1314:
+  d131c    str "java/lang/NullPointerException" 
+  d1320    str "NullPointerException" 
+  d1328    _Z19d2c_throw_exception ['NullPointerException'] 
+
+L_d1330:
+  d1340    if (#0xd1358 ne) goto L_d1358 
+
+L_d1358:
+  d1358    __stack_chk_fail       

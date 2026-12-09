@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/run/csi/mount-root/nas/230b90426d30d6f7a905b59d76d731b0/outputs/adbhelper-reverse/tools/cfg.py", line 129, in <module>
+    main()
+    ~~~~^^
+  File "/run/csi/mount-root/nas/230b90426d30d6f7a905b59d76d731b0/outputs/adbhelper-reverse/tools/cfg.py", line 105, in main
+    so, target, outdir = sys.argv[1], sys.argv[2], sys.argv[3]
+                                                   ~~~~~~~~^^^
+IndexError: list index out of range

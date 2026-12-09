@@ -1,0 +1,504 @@
+# function 7a344 size=2012 insns=503
+  7a344     sub      sp, sp, #0x110                              
+  7a348     stp      x28, x27, [sp, #0xb0]                       
+  7a34c     stp      x26, x25, [sp, #0xc0]                       
+  7a350     stp      x24, x23, [sp, #0xd0]                       
+  7a354     stp      x22, x21, [sp, #0xe0]                       
+  7a358     stp      x20, x19, [sp, #0xf0]                       
+  7a35c     stp      x29, x30, [sp, #0x100]                      
+  7a360     add      x29, sp, #0x100                             
+  7a364     mrs      x8, tpidr_el0                               
+  7a368     ldr      x8, [x8, #0x28]                             
+  7a36c     mov      x19, x0                                     
+  7a370     stur     x8, [x29, #-0x58]                           
+  7a374     stp      xzr, xzr, [x29, #-0x78]                     
+  7a378     stp      xzr, xzr, [sp, #0x78]                       
+  7a37c     stp      xzr, xzr, [sp, #0x68]                       
+  7a380     stp      xzr, xzr, [sp, #0x58]                       
+  7a384     stp      xzr, xzr, [sp, #0x48]                       
+  7a388     stp      xzr, xzr, [sp, #0x38]                       
+  7a38c     stp      xzr, xzr, [sp, #0x28]                       
+  7a390     stp      xzr, xzr, [sp, #0x18]                       
+  7a394     stp      xzr, xzr, [sp, #8]                          
+  7a398     ldr      x8, [x19]                                   
+  7a39c     ldr      x8, [x8, #0xc8]                             
+  7a3a0     blr      x8                                          
+  7a3a4     adrp     x2, #0x17d000                               
+  7a3a8     mov      x21, x0                                     
+  7a3ac     add      x2, x2, #0x980                              
+  7a3b0     sub      x1, x29, #0x70                              
+  7a3b4     mov      x0, x19                                     
+  7a3b8     bl       #0xd190                                     
+  7a3bc     tbnz     w0, #0, #0x7aae8                            
+  7a3c0     ldr      x8, [x19]                                   
+  7a3c4     ldur     x1, [x29, #-0x70]                           
+  7a3c8     mov      x0, x19                                     
+  7a3cc     ldr      x8, [x8, #0xd8]                             
+  7a3d0     blr      x8                                          
+  7a3d4     ldr      x8, [x19]                                   
+  7a3d8     mov      x20, x0                                     
+  7a3dc     mov      x0, x19                                     
+  7a3e0     ldr      x8, [x8, #0x720]                            
+  7a3e4     blr      x8                                          
+  7a3e8     and      w8, w0, #0xff                               
+  7a3ec     cbnz     w8, #0x7aae8                                
+  7a3f0     cbz      x20, #0x7aad0                               
+  7a3f4     ldr      x2, [sp, #0x48]                             
+  7a3f8     cbnz     x2, #0x7a430                                
+  7a3fc     adrp     x4, #0x17d000                               
+  7a400     adrp     x5, #0x17d000                               
+  7a404     adrp     x6, #0x17d000                               
+  7a408     add      x4, x4, #0x980                              
+  7a40c     add      x5, x5, #0x9d8                              
+  7a410     add      x6, x6, #0x9e0                              
+  7a414     sub      x1, x29, #0x70                              
+  7a418     add      x2, sp, #0x48                               
+  7a41c     mov      x0, x19                                     
+  7a420     mov      w3, wzr                                     
+  7a424     bl       #0xd390                                     
+  7a428     tbnz     w0, #0, #0x7aae8                            
+  7a42c     ldr      x2, [sp, #0x48]                             
+  7a430     ldr      x8, [x19]                                   
+  7a434     sub      x3, x29, #0x68                              
+  7a438     mov      x0, x19                                     
+  7a43c     mov      x1, x20                                     
+  7a440     ldr      x8, [x8, #0x1f8]                            
+  7a444     blr      x8                                          
+  7a448     ldr      x8, [x19]                                   
+  7a44c     mov      x0, x19                                     
+  7a450     ldr      x8, [x8, #0x720]                            
+  7a454     blr      x8                                          
+  7a458     and      w8, w0, #0xff                               
+  7a45c     cbnz     w8, #0x7aae8                                
+  7a460     cbz      x21, #0x7aad0                               
+  7a464     ldr      x2, [sp, #0x58]                             
+  7a468     cbnz     x2, #0x7a4a0                                
+  7a46c     adrp     x4, #0x17d000                               
+  7a470     adrp     x5, #0x17d000                               
+  7a474     adrp     x6, #0x17d000                               
+  7a478     add      x4, x4, #0x9f0                              
+  7a47c     add      x5, x5, #0xa18                              
+  7a480     add      x6, x6, #0xa20                              
+  7a484     sub      x1, x29, #0x78                              
+  7a488     add      x2, sp, #0x58                               
+  7a48c     mov      x0, x19                                     
+  7a490     mov      w3, wzr                                     
+  7a494     bl       #0xd160                                     
+  7a498     tbnz     w0, #0, #0x7aae8                            
+  7a49c     ldr      x2, [sp, #0x58]                             
+  7a4a0     ldr      x8, [x19]                                   
+  7a4a4     mov      x0, x19                                     
+  7a4a8     mov      x1, x21                                     
+  7a4ac     ldr      x8, [x8, #0x2f8]                            
+  7a4b0     blr      x8                                          
+  7a4b4     ldr      x8, [x19]                                   
+  7a4b8     mov      x23, x0                                     
+  7a4bc     mov      x0, x19                                     
+  7a4c0     ldr      x8, [x8, #0x720]                            
+  7a4c4     blr      x8                                          
+  7a4c8     and      w8, w0, #0xff                               
+  7a4cc     cbnz     w8, #0x7aae8                                
+  7a4d0     cbz      x23, #0x7aad0                               
+  7a4d4     ldr      x2, [sp, #0x40]                             
+  7a4d8     cbnz     x2, #0x7a510                                
+  7a4dc     adrp     x4, #0x17d000                               
+  7a4e0     adrp     x5, #0x17d000                               
+  7a4e4     adrp     x6, #0x17d000                               
+  7a4e8     add      x4, x4, #0xa34                              
+  7a4ec     add      x5, x5, #0xa44                              
+  7a4f0     add      x6, x6, #0xa50                              
+  7a4f4     add      x1, sp, #0x80                               
+  7a4f8     add      x2, sp, #0x40                               
+  7a4fc     mov      x0, x19                                     
+  7a500     mov      w3, wzr                                     
+  7a504     bl       #0xd390                                     
+  7a508     tbnz     w0, #0, #0x7aae8                            
+  7a50c     ldr      x2, [sp, #0x40]                             
+  7a510     ldr      x8, [x19]                                   
+  7a514     sub      x3, x29, #0x68                              
+  7a518     mov      x0, x19                                     
+  7a51c     mov      x1, x23                                     
+  7a520     ldr      x8, [x8, #0x120]                            
+  7a524     blr      x8                                          
+  7a528     ldr      x8, [x19]                                   
+  7a52c     mov      x22, x0                                     
+  7a530     mov      x0, x19                                     
+  7a534     ldr      x8, [x8, #0x720]                            
+  7a538     blr      x8                                          
+  7a53c     and      w8, w0, #0xff                               
+  7a540     cbnz     w8, #0x7aae8                                
+  7a544     ldr      x8, [x19]                                   
+  7a548     mov      x0, x19                                     
+  7a54c     mov      x1, x23                                     
+  7a550     ldr      x8, [x8, #0xb8]                             
+  7a554     blr      x8                                          
+  7a558     cbz      x22, #0x7aad0                               
+  7a55c     adrp     x24, #0x17d000                              
+  7a560     adrp     x27, #0x17d000                              
+  7a564     adrp     x26, #0x17d000                              
+  7a568     adrp     x28, #0x17d000                              
+  7a56c     mov      x23, xzr                                    
+  7a570     add      x24, x24, #0xa70                            
+  7a574     add      x27, x27, #0xac0                            
+  7a578     add      x26, x26, #0xae0                            
+  7a57c     add      x28, x28, #0xb10                            
+  7a580     ldr      x2, [sp, #0x38]                             
+  7a584     cbnz     x2, #0x7a5d8                                
+  7a588     b        #0x7a5a8                                    
+  7a58c     ldr      x8, [x19]                                   
+  7a590     mov      x0, x19                                     
+  7a594     mov      x1, x25                                     
+  7a598     ldr      x8, [x8, #0xb8]                             
+  7a59c     blr      x8                                          
+  7a5a0     ldr      x2, [sp, #0x38]                             
+  7a5a4     cbnz     x2, #0x7a5d8                                
+  7a5a8     adrp     x5, #0x17d000                               
+  7a5ac     adrp     x6, #0x17d000                               
+  7a5b0     add      x1, sp, #0x78                               
+  7a5b4     add      x2, sp, #0x38                               
+  7a5b8     mov      x0, x19                                     
+  7a5bc     mov      w3, wzr                                     
+  7a5c0     mov      x4, x24                                     
+  7a5c4     add      x5, x5, #0xa84                              
+  7a5c8     add      x6, x6, #0xa8c                              
+  7a5cc     bl       #0xd390                                     
+  7a5d0     tbnz     w0, #0, #0x7aae8                            
+  7a5d4     ldr      x2, [sp, #0x38]                             
+  7a5d8     ldr      x8, [x19]                                   
+  7a5dc     sub      x3, x29, #0x68                              
+  7a5e0     mov      x0, x19                                     
+  7a5e4     mov      x1, x22                                     
+  7a5e8     ldr      x8, [x8, #0x138]                            
+  7a5ec     blr      x8                                          
+  7a5f0     ldr      x8, [x19]                                   
+  7a5f4     mov      w25, w0                                     
+  7a5f8     mov      x0, x19                                     
+  7a5fc     ldr      x8, [x8, #0x720]                            
+  7a600     blr      x8                                          
+  7a604     and      w8, w0, #0xff                               
+  7a608     cbnz     w8, #0x7aae8                                
+  7a60c     and      w8, w25, #0xff                              
+  7a610     cbz      w8, #0x7a814                                
+  7a614     ldr      x2, [sp, #0x30]                             
+  7a618     cbnz     x2, #0x7a64c                                
+  7a61c     adrp     x5, #0x17d000                               
+  7a620     adrp     x6, #0x17d000                               
+  7a624     add      x1, sp, #0x78                               
+  7a628     add      x2, sp, #0x30                               
+  7a62c     mov      x0, x19                                     
+  7a630     mov      w3, wzr                                     
+  7a634     mov      x4, x24                                     
+  7a638     add      x5, x5, #0xa90                              
+  7a63c     add      x6, x6, #0xaa0                              
+  7a640     bl       #0xd390                                     
+  7a644     tbnz     w0, #0, #0x7aae8                            
+  7a648     ldr      x2, [sp, #0x30]                             
+  7a64c     ldr      x8, [x19]                                   
+  7a650     sub      x3, x29, #0x68                              
+  7a654     mov      x0, x19                                     
+  7a658     mov      x1, x22                                     
+  7a65c     ldr      x8, [x8, #0x120]                            
+  7a660     blr      x8                                          
+  7a664     ldr      x8, [x19]                                   
+  7a668     mov      x25, x0                                     
+  7a66c     mov      x0, x19                                     
+  7a670     ldr      x8, [x8, #0x720]                            
+  7a674     blr      x8                                          
+  7a678     and      w8, w0, #0xff                               
+  7a67c     cbnz     w8, #0x7aae8                                
+  7a680     cbz      x23, #0x7a698                               
+  7a684     ldr      x8, [x19]                                   
+  7a688     mov      x0, x19                                     
+  7a68c     mov      x1, x23                                     
+  7a690     ldr      x8, [x8, #0xb8]                             
+  7a694     blr      x8                                          
+  7a698     ldr      x2, [sp, #0x70]                             
+  7a69c     cbnz     x2, #0x7a6b8                                
+  7a6a0     add      x1, sp, #0x70                               
+  7a6a4     mov      x0, x19                                     
+  7a6a8     mov      x2, x27                                     
+  7a6ac     bl       #0xd190                                     
+  7a6b0     tbnz     w0, #0, #0x7aae8                            
+  7a6b4     ldr      x2, [sp, #0x70]                             
+  7a6b8     mov      x0, x19                                     
+  7a6bc     mov      x1, x25                                     
+  7a6c0     mov      x3, x27                                     
+  7a6c4     bl       #0xd310                                     
+  7a6c8     tbnz     w0, #0, #0x7aae8                            
+  7a6cc     ldr      x8, [x19]                                   
+  7a6d0     mov      x0, x19                                     
+  7a6d4     ldr      x8, [x8, #0x720]                            
+  7a6d8     blr      x8                                          
+  7a6dc     and      w8, w0, #0xff                               
+  7a6e0     cbnz     w8, #0x7aae8                                
+  7a6e4     ldr      x2, [sp, #0x28]                             
+  7a6e8     cbnz     x2, #0x7a71c                                
+  7a6ec     adrp     x4, #0x17d000                               
+  7a6f0     adrp     x5, #0x17d000                               
+  7a6f4     sub      x1, x29, #0x70                              
+  7a6f8     add      x2, sp, #0x28                               
+  7a6fc     mov      x0, x19                                     
+  7a700     mov      w3, wzr                                     
+  7a704     add      x4, x4, #0x980                              
+  7a708     add      x5, x5, #0xad4                              
+  7a70c     mov      x6, x26                                     
+  7a710     bl       #0xd390                                     
+  7a714     tbnz     w0, #0, #0x7aae8                            
+  7a718     ldr      x2, [sp, #0x28]                             
+  7a71c     stur     x25, [x29, #-0x68]                          
+  7a720     ldr      x8, [x19]                                   
+  7a724     sub      x3, x29, #0x68                              
+  7a728     mov      x0, x19                                     
+  7a72c     mov      x1, x20                                     
+  7a730     ldr      x8, [x8, #0x120]                            
+  7a734     blr      x8                                          
+  7a738     ldr      x8, [x19]                                   
+  7a73c     mov      x23, x0                                     
+  7a740     mov      x0, x19                                     
+  7a744     ldr      x8, [x8, #0x720]                            
+  7a748     blr      x8                                          
+  7a74c     and      w8, w0, #0xff                               
+  7a750     cbnz     w8, #0x7aae8                                
+  7a754     cbz      x23, #0x7a76c                               
+  7a758     ldr      x8, [x19]                                   
+  7a75c     mov      x0, x19                                     
+  7a760     mov      x1, x23                                     
+  7a764     ldr      x8, [x8, #0xb8]                             
+  7a768     blr      x8                                          
+  7a76c     cbz      x25, #0x7a784                               
+  7a770     ldr      x8, [x19]                                   
+  7a774     mov      x0, x19                                     
+  7a778     mov      x1, x25                                     
+  7a77c     ldr      x8, [x8, #0xb8]                             
+  7a780     blr      x8                                          
+  7a784     ldr      x8, [x19]                                   
+  7a788     mov      x0, x19                                     
+  7a78c     mov      x1, x28                                     
+  7a790     ldr      x8, [x8, #0x538]                            
+  7a794     blr      x8                                          
+  7a798     ldr      x2, [sp, #0x28]                             
+  7a79c     mov      x23, x0                                     
+  7a7a0     cbnz     x2, #0x7a7d4                                
+  7a7a4     adrp     x4, #0x17d000                               
+  7a7a8     adrp     x5, #0x17d000                               
+  7a7ac     sub      x1, x29, #0x70                              
+  7a7b0     add      x2, sp, #0x28                               
+  7a7b4     mov      x0, x19                                     
+  7a7b8     mov      w3, wzr                                     
+  7a7bc     add      x4, x4, #0x980                              
+  7a7c0     add      x5, x5, #0xad4                              
+  7a7c4     mov      x6, x26                                     
+  7a7c8     bl       #0xd390                                     
+  7a7cc     tbnz     w0, #0, #0x7aae8                            
+  7a7d0     ldr      x2, [sp, #0x28]                             
+  7a7d4     stur     x23, [x29, #-0x68]                          
+  7a7d8     ldr      x8, [x19]                                   
+  7a7dc     sub      x3, x29, #0x68                              
+  7a7e0     mov      x0, x19                                     
+  7a7e4     mov      x1, x20                                     
+  7a7e8     ldr      x8, [x8, #0x120]                            
+  7a7ec     blr      x8                                          
+  7a7f0     ldr      x8, [x19]                                   
+  7a7f4     mov      x25, x0                                     
+  7a7f8     mov      x0, x19                                     
+  7a7fc     ldr      x8, [x8, #0x720]                            
+  7a800     blr      x8                                          
+  7a804     and      w8, w0, #0xff                               
+  7a808     cbnz     w8, #0x7aae8                                
+  7a80c     cbz      x25, #0x7a5a0                               
+  7a810     b        #0x7a58c                                    
+  7a814     ldr      x2, [sp, #0x50]                             
+  7a818     cbnz     x2, #0x7a850                                
+  7a81c     adrp     x4, #0x17d000                               
+  7a820     adrp     x5, #0x17d000                               
+  7a824     adrp     x6, #0x17d000                               
+  7a828     add      x4, x4, #0x9f0                              
+  7a82c     add      x5, x5, #0xb14                              
+  7a830     add      x6, x6, #0xb20                              
+  7a834     sub      x1, x29, #0x78                              
+  7a838     add      x2, sp, #0x50                               
+  7a83c     mov      x0, x19                                     
+  7a840     mov      w3, wzr                                     
+  7a844     bl       #0xd160                                     
+  7a848     tbnz     w0, #0, #0x7aae8                            
+  7a84c     ldr      x2, [sp, #0x50]                             
+  7a850     ldr      x8, [x19]                                   
+  7a854     mov      x0, x19                                     
+  7a858     mov      x1, x21                                     
+  7a85c     ldr      x8, [x8, #0x2f8]                            
+  7a860     blr      x8                                          
+  7a864     ldr      x8, [x19]                                   
+  7a868     mov      x24, x0                                     
+  7a86c     mov      x0, x19                                     
+  7a870     ldr      x8, [x8, #0x720]                            
+  7a874     blr      x8                                          
+  7a878     and      w8, w0, #0xff                               
+  7a87c     cbnz     w8, #0x7aae8                                
+  7a880     ldr      x8, [x19]                                   
+  7a884     mov      x0, x19                                     
+  7a888     mov      x1, x22                                     
+  7a88c     ldr      x8, [x8, #0xb8]                             
+  7a890     blr      x8                                          
+  7a894     cbz      x24, #0x7aad0                               
+  7a898     ldr      x2, [sp, #0x20]                             
+  7a89c     cbnz     x2, #0x7a8d4                                
+  7a8a0     adrp     x4, #0x17d000                               
+  7a8a4     adrp     x5, #0x17d000                               
+  7a8a8     adrp     x6, #0x17d000                               
+  7a8ac     add      x4, x4, #0xb50                              
+  7a8b0     add      x5, x5, #0xb74                              
+  7a8b4     add      x6, x6, #0xb80                              
+  7a8b8     add      x1, sp, #0x68                               
+  7a8bc     add      x2, sp, #0x20                               
+  7a8c0     mov      x0, x19                                     
+  7a8c4     mov      w3, wzr                                     
+  7a8c8     bl       #0xd390                                     
+  7a8cc     tbnz     w0, #0, #0x7aae8                            
+  7a8d0     ldr      x2, [sp, #0x20]                             
+  7a8d4     ldr      x8, [x19]                                   
+  7a8d8     sub      x3, x29, #0x68                              
+  7a8dc     mov      x0, x19                                     
+  7a8e0     mov      x1, x24                                     
+  7a8e4     ldr      x8, [x8, #0x120]                            
+  7a8e8     blr      x8                                          
+  7a8ec     ldr      x8, [x19]                                   
+  7a8f0     mov      x21, x0                                     
+  7a8f4     mov      x0, x19                                     
+  7a8f8     ldr      x8, [x8, #0x720]                            
+  7a8fc     blr      x8                                          
+  7a900     and      w8, w0, #0xff                               
+  7a904     cbnz     w8, #0x7aae8                                
+  7a908     ldr      x8, [x19]                                   
+  7a90c     mov      x0, x19                                     
+  7a910     mov      x1, x24                                     
+  7a914     ldr      x8, [x8, #0xb8]                             
+  7a918     blr      x8                                          
+  7a91c     ldr      x2, [sp, #0x18]                             
+  7a920     cbnz     x2, #0x7a958                                
+  7a924     adrp     x4, #0x17d000                               
+  7a928     adrp     x5, #0x17d000                               
+  7a92c     adrp     x6, #0x17d000                               
+  7a930     add      x4, x4, #0x980                              
+  7a934     add      x5, x5, #0xbb0                              
+  7a938     add      x6, x6, #0xbc0                              
+  7a93c     sub      x1, x29, #0x70                              
+  7a940     add      x2, sp, #0x18                               
+  7a944     mov      x0, x19                                     
+  7a948     mov      w3, wzr                                     
+  7a94c     bl       #0xd390                                     
+  7a950     tbnz     w0, #0, #0x7aae8                            
+  7a954     ldr      x2, [sp, #0x18]                             
+  7a958     ldr      x8, [x19]                                   
+  7a95c     sub      x3, x29, #0x68                              
+  7a960     mov      x0, x19                                     
+  7a964     mov      x1, x20                                     
+  7a968     ldr      x8, [x8, #0x120]                            
+  7a96c     blr      x8                                          
+  7a970     ldr      x8, [x19]                                   
+  7a974     mov      x22, x0                                     
+  7a978     mov      x0, x19                                     
+  7a97c     ldr      x8, [x8, #0x720]                            
+  7a980     blr      x8                                          
+  7a984     and      w8, w0, #0xff                               
+  7a988     cbnz     w8, #0x7aae8                                
+  7a98c     ldr      x8, [x19]                                   
+  7a990     mov      x0, x19                                     
+  7a994     mov      x1, x20                                     
+  7a998     ldr      x8, [x8, #0xb8]                             
+  7a99c     blr      x8                                          
+  7a9a0     cbz      x23, #0x7a9b8                               
+  7a9a4     ldr      x8, [x19]                                   
+  7a9a8     mov      x0, x19                                     
+  7a9ac     mov      x1, x23                                     
+  7a9b0     ldr      x8, [x8, #0xb8]                             
+  7a9b4     blr      x8                                          
+  7a9b8     ldr      x8, [x19]                                   
+  7a9bc     adrp     x1, #0x17d000                               
+  7a9c0     add      x1, x1, #0xbd8                              
+  7a9c4     mov      x0, x19                                     
+  7a9c8     ldr      x8, [x8, #0x538]                            
+  7a9cc     blr      x8                                          
+  7a9d0     mov      x20, x0                                     
+  7a9d4     cbz      x21, #0x7aad0                               
+  7a9d8     ldr      x2, [sp, #0x10]                             
+  7a9dc     cbnz     x2, #0x7aa14                                
+  7a9e0     adrp     x4, #0x17d000                               
+  7a9e4     adrp     x5, #0x17d000                               
+  7a9e8     adrp     x6, #0x17d000                               
+  7a9ec     add      x4, x4, #0xbe0                              
+  7a9f0     add      x5, x5, #0xc0c                              
+  7a9f4     add      x6, x6, #0xc20                              
+  7a9f8     add      x1, sp, #0x60                               
+  7a9fc     add      x2, sp, #0x10                               
+  7aa00     mov      x0, x19                                     
+  7aa04     mov      w3, wzr                                     
+  7aa08     bl       #0xd390                                     
+  7aa0c     tbnz     w0, #0, #0x7aae8                            
+  7aa10     ldr      x2, [sp, #0x10]                             
+  7aa14     stp      x20, x22, [x29, #-0x68]                     
+  7aa18     ldr      x8, [x19]                                   
+  7aa1c     sub      x3, x29, #0x68                              
+  7aa20     mov      x0, x19                                     
+  7aa24     mov      x1, x21                                     
+  7aa28     ldr      x8, [x8, #0x120]                            
+  7aa2c     blr      x8                                          
+  7aa30     ldr      x8, [x19]                                   
+  7aa34     mov      x20, x0                                     
+  7aa38     mov      x0, x19                                     
+  7aa3c     ldr      x8, [x8, #0x720]                            
+  7aa40     blr      x8                                          
+  7aa44     and      w8, w0, #0xff                               
+  7aa48     cbnz     w8, #0x7aae8                                
+  7aa4c     cbz      x22, #0x7aa64                               
+  7aa50     ldr      x8, [x19]                                   
+  7aa54     mov      x0, x19                                     
+  7aa58     mov      x1, x22                                     
+  7aa5c     ldr      x8, [x8, #0xb8]                             
+  7aa60     blr      x8                                          
+  7aa64     cbz      x20, #0x7aad0                               
+  7aa68     ldr      x2, [sp, #8]                                
+  7aa6c     cbnz     x2, #0x7aaa4                                
+  7aa70     adrp     x4, #0x17d000                               
+  7aa74     adrp     x5, #0x17d000                               
+  7aa78     adrp     x6, #0x17d000                               
+  7aa7c     add      x4, x4, #0xbe0                              
+  7aa80     add      x5, x5, #0xc74                              
+  7aa84     add      x6, x6, #0x9e0                              
+  7aa88     add      x1, sp, #0x60                               
+  7aa8c     add      x2, sp, #8                                  
+  7aa90     mov      x0, x19                                     
+  7aa94     mov      w3, wzr                                     
+  7aa98     bl       #0xd390                                     
+  7aa9c     tbnz     w0, #0, #0x7aae8                            
+  7aaa0     ldr      x2, [sp, #8]                                
+  7aaa4     ldr      x8, [x19]                                   
+  7aaa8     sub      x3, x29, #0x68                              
+  7aaac     mov      x0, x19                                     
+  7aab0     mov      x1, x20                                     
+  7aab4     ldr      x8, [x8, #0x1f8]                            
+  7aab8     blr      x8                                          
+  7aabc     ldr      x8, [x19]                                   
+  7aac0     mov      x0, x19                                     
+  7aac4     ldr      x8, [x8, #0x720]                            
+  7aac8     blr      x8                                          
+  7aacc     b        #0x7aae8                                    
+  7aad0     adrp     x1, #0x17d000                               
+  7aad4     adrp     x2, #0x17d000                               
+  7aad8     add      x1, x1, #0x9a0                              
+  7aadc     add      x2, x2, #0x9c0                              
+  7aae0     mov      x0, x19                                     
+  7aae4     bl       #0xd6f0                                     
+  7aae8     mrs      x8, tpidr_el0                               
+  7aaec     ldr      x8, [x8, #0x28]                             
+  7aaf0     ldur     x9, [x29, #-0x58]                           
+  7aaf4     cmp      x8, x9                                      
+  7aaf8     b.ne     #0x7ab1c                                    
+  7aafc     ldp      x29, x30, [sp, #0x100]                      
+  7ab00     ldp      x20, x19, [sp, #0xf0]                       
+  7ab04     ldp      x22, x21, [sp, #0xe0]                       
+  7ab08     ldp      x24, x23, [sp, #0xd0]                       
+  7ab0c     ldp      x26, x25, [sp, #0xc0]                       
+  7ab10     ldp      x28, x27, [sp, #0xb0]                       
+  7ab14     add      sp, sp, #0x110                              
+  7ab18     ret                                                  
+  7ab1c     bl       #0xd420                                     

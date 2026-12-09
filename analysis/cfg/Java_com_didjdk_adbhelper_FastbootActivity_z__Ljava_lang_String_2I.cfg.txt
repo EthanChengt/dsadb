@@ -1,0 +1,218 @@
+# Java_com_didjdk_adbhelper_FastbootActivity_z__Ljava_lang_String_2I  (272 insns)
+
+L_ddcf8:
+  ddd38    JNI NewLocalRef        
+
+L_ddd40:
+  ddd4c    JNI NewLocalRef        
+
+L_ddd54:
+  ddd5c    str "android/text/SpannableString" 
+  ddd68    _Z17d2c_resolve_class ['android/text/SpannableString'] 
+
+L_ddd6c:
+  ddd70    if (w0  #0) goto L_ddda8 
+
+L_ddd74:
+  ddd80    JNI AllocObject        
+
+L_ddd88:
+  ddd94    JNI ExceptionCheck     
+
+L_ddd9c:
+  ddda0    if (w8) goto L_dddd4   
+
+L_ddda8:
+  dddb8    if (#0xde134 ne) goto L_de134 
+
+L_dddd4:
+  dddd4    if (x20) goto L_dde78  
+
+L_dddd8:
+  ddddc    if (x2) goto L_dde14   
+
+L_ddde0:
+  dddec    str "android/text/SpannableString" 
+  dddf0    str "<init>"           
+  dddf4    str "(Ljava/lang/CharSequence;)V" 
+  dde08    _Z18d2c_resolve_method ['android/text/SpannableString', '<init>', '(Ljava/lang/CharSequence;)V'] 
+
+L_dde0c:
+  dde0c    if (w0  #0) goto L_ddda4 
+
+L_dde14:
+  dde28    JNI CallVoidMethodA    
+
+L_dde30:
+  dde38    JNI ExceptionCheck     
+
+L_dde40:
+  dde44    if (w8) goto L_ddda4   
+
+L_dde48:
+  dde48    if (w21) goto L_dde94  
+
+L_dde4c:
+  dde50    if (#0xddeb8 ne) goto L_ddeb8 
+
+L_dde54:
+  dde54    if (x22) goto L_dde6c  
+
+L_dde58:
+  dde64    JNI DeleteLocalRef     
+
+L_dde6c:
+  dde70    str "#FFFF0000"        
+  dde74    goto L_dded8           
+
+L_dde78:
+  dde80    str "java/lang/NullPointerException" 
+  dde84    str "NullPointerException" 
+  dde8c    _Z19d2c_throw_exception ['NullPointerException'] 
+
+L_dde90:
+  dde90    goto L_ddda8           
+
+L_dde94:
+  dde94    if (x22) goto L_ddeac  
+
+L_dde98:
+  ddea4    JNI DeleteLocalRef     
+
+L_ddeac:
+  ddeb0    str "#FF3AA23A"        
+  ddeb4    goto L_dded8           
+
+L_ddeb8:
+  ddeb8    if (x22) goto L_dded0  
+
+L_ddebc:
+  ddec8    JNI DeleteLocalRef     
+
+L_dded0:
+  dded4    str "#FFFFFF"          
+
+L_dded8:
+  ddee0    JNI NewStringUTF       
+
+L_ddee8:
+  ddef0    if (x1) goto L_ddf10   
+
+L_ddef4:
+  ddef8    str "android/text/style/ForegroundColorSpan" 
+  ddf04    _Z17d2c_resolve_class ['android/text/style/ForegroundColorSpan'] 
+
+L_ddf08:
+  ddf08    if (w0  #0) goto L_ddda4 
+
+L_ddf10:
+  ddf18    JNI AllocObject        
+
+L_ddf20:
+  ddf2c    JNI ExceptionCheck     
+
+L_ddf34:
+  ddf38    if (w8) goto L_ddda4   
+
+L_ddf3c:
+  ddf40    if (x2) goto L_ddf78   
+
+L_ddf44:
+  ddf50    str "android/graphics/Color" 
+  ddf54    str "parseColor"       
+  ddf58    str "(Ljava/lang/String;)I" 
+  ddf64    const 1                
+  ddf6c    _Z18d2c_resolve_method ['android/graphics/Color', 'parseColor', '(Ljava/lang/String;)I'] 
+
+L_ddf70:
+  ddf70    if (w0  #0) goto L_ddda4 
+
+L_ddf78:
+  ddf8c    JNI CallStaticIntMethodA 
+
+L_ddf94:
+  ddfa0    JNI ExceptionCheck     
+
+L_ddfa8:
+  ddfac    if (w8) goto L_ddda4   
+
+L_ddfb0:
+  ddfb0    if (x21) goto L_de118  
+
+L_ddfb4:
+  ddfb8    if (x2) goto L_ddff0   
+
+L_ddfbc:
+  ddfc8    str "android/text/style/ForegroundColorSpan" 
+  ddfcc    str "<init>"           
+  ddfd0    str "(I)V"             
+  ddfe4    _Z18d2c_resolve_method ['android/text/style/ForegroundColorSpan', '<init>', '(I)V'] 
+
+L_ddfe8:
+  ddfe8    if (w0  #0) goto L_ddda4 
+
+L_ddff0:
+  de004    JNI CallVoidMethodA    
+
+L_de00c:
+  de014    JNI ExceptionCheck     
+
+L_de01c:
+  de020    if (w8) goto L_ddda4   
+
+L_de024:
+  de028    if (x2) goto L_de060   
+
+L_de02c:
+  de038    str "android/text/SpannableString" 
+  de03c    str "length"           
+  de040    str "()I"              
+  de054    _Z18d2c_resolve_method ['android/text/SpannableString', 'length', '()I'] 
+
+L_de058:
+  de058    if (w0  #0) goto L_ddda4 
+
+L_de060:
+  de070    JNI CallIntMethodA     
+
+L_de078:
+  de084    JNI ExceptionCheck     
+
+L_de08c:
+  de090    if (w8) goto L_ddda4   
+
+L_de094:
+  de098    if (x2) goto L_de0d0   
+
+L_de09c:
+  de0a8    str "android/text/SpannableString" 
+  de0ac    str "setSpan"          
+  de0b0    str "(Ljava/lang/Object;III)V" 
+  de0c4    _Z18d2c_resolve_method ['android/text/SpannableString', 'setSpan', '(Ljava/lang/Object;III)V'] 
+
+L_de0c8:
+  de0c8    if (w0  #0) goto L_ddda4 
+
+L_de0d0:
+  de0d0    const 33               
+  de0f4    JNI CallVoidMethodA    
+
+L_de0fc:
+  de104    JNI ExceptionCheck     
+
+L_de10c:
+  de110    if (w8) goto L_ddda4   
+
+L_de114:
+  de114    goto L_ddda8           
+
+L_de118:
+  de120    str "java/lang/NullPointerException" 
+  de124    str "NullPointerException" 
+  de12c    _Z19d2c_throw_exception ['NullPointerException'] 
+
+L_de130:
+  de130    goto L_ddda4           
+
+L_de134:
+  de134    __stack_chk_fail       

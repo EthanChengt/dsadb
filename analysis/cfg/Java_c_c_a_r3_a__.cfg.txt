@@ -1,0 +1,1506 @@
+# Java_c_c_a_r3_a__  (1866 insns)
+
+L_41b74:
+  41be4    JNI NewLocalRef        
+
+L_41bec:
+  41bf0    if (x21) goto L_42e20  
+
+L_41bf4:
+  41c00    str "c/c/a/r3"         
+  41c04    str "c"                
+  41c08    str "Ljava/io/DataInputStream;" 
+  41c1c    _Z17d2c_resolve_field ['c/c/a/r3', 'c', 'Ljava/io/DataInputStream;'] 
+
+L_41c20:
+  41c20    if (w0  #0) goto L_42e38 
+
+L_41c24:
+  41c34    JNI GetObjectField     
+
+L_41c3c:
+  41c48    JNI ExceptionCheck     
+
+L_41c50:
+  41c54    if (w8) goto L_42e38   
+
+L_41c58:
+  41c58    if (x20) goto L_43878  
+
+L_41c5c:
+  41c60    if (x2) goto L_41c98   
+
+L_41c64:
+  41c70    str "java/io/DataInputStream" 
+  41c74    str "available"        
+  41c78    str "()I"              
+  41c8c    _Z18d2c_resolve_method ['java/io/DataInputStream', 'available', '()I'] 
+
+L_41c90:
+  41c90    if (w0  #0) goto L_42e3c 
+
+L_41c98:
+  41ca8    JNI CallIntMethodA     
+
+L_41cb0:
+  41cbc    JNI ExceptionCheck     
+
+L_41cc4:
+  41cc8    if (w8) goto L_42e3c   
+
+L_41ccc:
+  41cd4    str "utf-8"            
+  41cdc    JNI NewStringUTF       
+
+L_41d00:
+  41d08    if (#0x42bf8 lt) goto L_42bf8 
+
+L_41d20:
+  41d2c    JNI DeleteLocalRef     
+
+L_41d34:
+  41d40    JNI NewLocalRef        
+
+L_41d50:
+  41d54    if (x2) goto L_41d8c   
+
+L_41d58:
+  41d74    str "c/c/a/r3"         
+  41d78    str "c"                
+  41d7c    str "Ljava/io/DataInputStream;" 
+  41d80    _Z17d2c_resolve_field ['c/c/a/r3', 'c', 'Ljava/io/DataInputStream;'] 
+
+L_41d84:
+  41d84    if (w0  #0) goto L_42e3c 
+
+L_41d8c:
+  41d98    JNI GetObjectField     
+
+L_41da0:
+  41dac    JNI ExceptionCheck     
+
+L_41db4:
+  41db8    if (w8) goto L_42e3c   
+
+L_41dbc:
+  41dbc    if (x27) goto L_41dd4  
+
+L_41dc0:
+  41dcc    JNI DeleteLocalRef     
+
+L_41dd4:
+  41dd4    if (x26) goto L_43878  
+
+L_41dd8:
+  41ddc    if (x2) goto L_41e14   
+
+L_41de0:
+  41dfc    str "java/io/DataInputStream" 
+  41e00    str "available"        
+  41e04    str "()I"              
+  41e08    _Z18d2c_resolve_method ['java/io/DataInputStream', 'available', '()I'] 
+
+L_41e0c:
+  41e0c    if (w0  #0) goto L_42e3c 
+
+L_41e14:
+  41e24    JNI CallIntMethodA     
+
+L_41e2c:
+  41e38    JNI ExceptionCheck     
+
+L_41e40:
+  41e44    if (w8) goto L_42e3c   
+
+L_41e48:
+  41e4c    if (#0x42cc8 lt) goto L_42cc8 
+
+L_41e50:
+  41e54    if (x2) goto L_41e8c   
+
+L_41e58:
+  41e74    str "c/c/a/r3"         
+  41e78    str "c"                
+  41e7c    str "Ljava/io/DataInputStream;" 
+  41e80    _Z17d2c_resolve_field ['c/c/a/r3', 'c', 'Ljava/io/DataInputStream;'] 
+
+L_41e84:
+  41e84    if (w0  #0) goto L_42e3c 
+
+L_41e8c:
+  41e98    JNI GetObjectField     
+
+L_41ea0:
+  41eac    JNI ExceptionCheck     
+
+L_41eb4:
+  41eb8    if (w8) goto L_42e3c   
+
+L_41ebc:
+  41ec8    JNI DeleteLocalRef     
+
+L_41ed0:
+  41ed0    if (x27) goto L_43878  
+
+L_41ed4:
+  41ed8    if (x2) goto L_41f10   
+
+L_41edc:
+  41ef8    str "java/io/DataInputStream" 
+  41efc    str "available"        
+  41f00    str "()I"              
+  41f04    _Z18d2c_resolve_method ['java/io/DataInputStream', 'available', '()I'] 
+
+L_41f08:
+  41f08    if (w0  #0) goto L_42e3c 
+
+L_41f10:
+  41f20    JNI CallIntMethodA     
+
+L_41f28:
+  41f34    JNI ExceptionCheck     
+
+L_41f3c:
+  41f40    if (w8) goto L_42e3c   
+
+L_41f44:
+  41f44    if (w25  #0x1f) goto L_436c0 
+
+L_41f48:
+  41f4c    if (x1) goto L_41f60   
+
+L_41f50:
+  41f58    JNI DeleteLocalRef     
+
+L_41f60:
+  41f6c    JNI NewByteArray       
+
+L_41f88:
+  41f8c    if (w8) goto L_42e3c   
+
+L_41f90:
+  41f94    if (x2) goto L_41fcc   
+
+L_41f98:
+  41fb4    str "c/c/a/r3"         
+  41fb8    str "c"                
+  41fbc    str "Ljava/io/DataInputStream;" 
+  41fc0    _Z17d2c_resolve_field ['c/c/a/r3', 'c', 'Ljava/io/DataInputStream;'] 
+
+L_41fc4:
+  41fc4    if (w0  #0) goto L_42e3c 
+
+L_41fcc:
+  41fd8    JNI GetObjectField     
+
+L_41fe0:
+  41fec    JNI ExceptionCheck     
+
+L_41ff4:
+  41ff8    if (w8) goto L_42e3c   
+
+L_41ffc:
+  41ffc    if (x24) goto L_42014  
+
+L_42000:
+  4200c    JNI DeleteLocalRef     
+
+L_42014:
+  42014    if (x23) goto L_43878  
+
+L_42018:
+  4201c    if (x2) goto L_42054   
+
+L_42020:
+  4203c    str "java/io/DataInputStream" 
+  42040    str "read"             
+  42044    str "([B)I"            
+  42048    _Z18d2c_resolve_method ['java/io/DataInputStream', 'read', '([B)I'] 
+
+L_4204c:
+  4204c    if (w0  #0) goto L_42e3c 
+
+L_42054:
+  4206c    JNI CallIntMethodA     
+
+L_42074:
+  4207c    JNI ExceptionCheck     
+
+L_42084:
+  42088    if (w8) goto L_42e3c   
+
+L_4208c:
+  42094    if (#0x4227c lt) goto L_4227c 
+
+L_420a0:
+  420a4    if (x2) goto L_420dc   
+
+L_420a8:
+  420c4    str "c/c/a/r3"         
+  420c8    str "f"                
+  420cc    str "Ljava/util/ArrayList;" 
+  420d0    _Z17d2c_resolve_field ['c/c/a/r3', 'f', 'Ljava/util/ArrayList;'] 
+
+L_420d4:
+  420d4    if (w0  #0) goto L_42e3c 
+
+L_420dc:
+  420e8    JNI GetObjectField     
+
+L_420f0:
+  420fc    JNI ExceptionCheck     
+
+L_42104:
+  42108    if (w8) goto L_42e3c   
+
+L_4210c:
+  4210c    if (x22) goto L_42124  
+
+L_42110:
+  4211c    JNI DeleteLocalRef     
+
+L_42124:
+  42128    if (x9) goto L_43878   
+
+L_4212c:
+  42130    const 1                
+
+L_4214c:
+  42158    JNI ExceptionCheck     
+
+L_42160:
+  42164    if (w8) goto L_42e3c   
+
+L_42168:
+  4216c    if (x2) goto L_421a4   
+
+L_42170:
+  42184    const 1                
+  4218c    str "java/lang/Byte"   
+  42190    str "valueOf"          
+  42194    str "(B)Ljava/lang/Byte;" 
+  42198    _Z18d2c_resolve_method ['java/lang/Byte', 'valueOf', '(B)Ljava/lang/Byte;'] 
+
+L_4219c:
+  4219c    if (w0  #0) goto L_42e3c 
+
+L_421a4:
+  421b8    JNI CallStaticObjectMethodA 
+
+L_421c0:
+  421cc    JNI ExceptionCheck     
+
+L_421d4:
+  421d8    if (w8) goto L_42e3c   
+
+L_421dc:
+  421e0    if (x23) goto L_421f8  
+
+L_421e4:
+  421f0    JNI DeleteLocalRef     
+
+L_421f8:
+  421f8    if (x22) goto L_43878  
+
+L_421fc:
+  42200    if (x2) goto L_42238   
+
+L_42204:
+  42220    str "java/util/ArrayList" 
+  42224    str "add"              
+  42228    str "(Ljava/lang/Object;)Z" 
+  4222c    _Z18d2c_resolve_method ['java/util/ArrayList', 'add', '(Ljava/lang/Object;)Z'] 
+
+L_42230:
+  42230    if (w0  #0) goto L_42e3c 
+
+L_42238:
+  4224c    JNI CallBooleanMethodA 
+
+L_42254:
+  4225c    JNI ExceptionCheck     
+
+L_42264:
+  42268    if (w8) goto L_42e3c   
+
+L_4226c:
+  42278    if (#0x420a0 lt) goto L_420a0 
+
+L_4227c:
+  42280    if (x10) goto L_43878  
+
+L_42284:
+  42288    const -1477705728      
+  4228c    const 14395            
+  422a0    const 1                
+
+L_422b4:
+  422c0    JNI ExceptionCheck     
+
+L_422c8:
+  422cc    if (w8) goto L_42e3c   
+
+L_422d0:
+  422d8    if (#0x41d50 ne) goto L_41d50 
+
+L_422dc:
+  422e0    if (x2) goto L_42318   
+
+L_422e4:
+  42300    str "c/c/a/r3"         
+  42304    str "f"                
+  42308    str "Ljava/util/ArrayList;" 
+  4230c    _Z17d2c_resolve_field ['c/c/a/r3', 'f', 'Ljava/util/ArrayList;'] 
+
+L_42310:
+  42310    if (w0  #0) goto L_42e3c 
+
+L_42318:
+  42324    JNI GetObjectField     
+
+L_4232c:
+  42338    JNI ExceptionCheck     
+
+L_42340:
+  42344    if (w8) goto L_42e3c   
+
+L_42348:
+  42348    if (x20) goto L_42360  
+
+L_4234c:
+  42358    JNI DeleteLocalRef     
+
+L_42360:
+  42360    if (x23) goto L_42e20  
+
+L_42364:
+  42368    if (x2) goto L_423a0   
+
+L_4236c:
+  42388    str "java/util/ArrayList" 
+  4238c    str "size"             
+  42390    str "()I"              
+  42394    _Z18d2c_resolve_method ['java/util/ArrayList', 'size', '()I'] 
+
+L_42398:
+  42398    if (w0  #0) goto L_436fc 
+
+L_423a0:
+  423b0    JNI CallIntMethodA     
+
+L_423b8:
+  423c4    JNI ExceptionCheck     
+
+L_423cc:
+  423d0    if (w8) goto L_436d4   
+
+L_423d4:
+  423d4    if (w20  #0x1f) goto L_436dc 
+
+L_423d8:
+  423e4    JNI DeleteLocalRef     
+
+L_423ec:
+  423f8    JNI NewByteArray       
+
+L_42400:
+  4240c    JNI ExceptionCheck     
+
+L_42414:
+  42418    if (w8) goto L_42e3c   
+
+L_42420:
+  42424    if (x2) goto L_4245c   
+
+L_42428:
+  42444    str "c/c/a/r3"         
+  42448    str "f"                
+  4244c    str "Ljava/util/ArrayList;" 
+  42450    _Z17d2c_resolve_field ['c/c/a/r3', 'f', 'Ljava/util/ArrayList;'] 
+
+L_42454:
+  42454    if (w0  #0) goto L_42e3c 
+
+L_4245c:
+  42468    JNI GetObjectField     
+
+L_42470:
+  4247c    JNI ExceptionCheck     
+
+L_42484:
+  42488    if (w8) goto L_42e3c   
+
+L_4248c:
+  4248c    if (x27) goto L_424a4  
+
+L_42490:
+  4249c    JNI DeleteLocalRef     
+
+L_424a4:
+  424a4    if (x24) goto L_43878  
+
+L_424a8:
+  424ac    if (x2) goto L_424e4   
+
+L_424b0:
+  424cc    str "java/util/ArrayList" 
+  424d0    str "size"             
+  424d4    str "()I"              
+  424d8    _Z18d2c_resolve_method ['java/util/ArrayList', 'size', '()I'] 
+
+L_424dc:
+  424dc    if (w0  #0) goto L_42e3c 
+
+L_424e4:
+  424f4    JNI CallIntMethodA     
+
+L_424fc:
+  42508    JNI ExceptionCheck     
+
+L_42510:
+  42514    if (w8) goto L_42e3c   
+
+L_42518:
+  42520    if (#0x4274c ge) goto L_4274c 
+
+L_42524:
+  42524    if (x2) goto L_4255c   
+
+L_42528:
+  42544    str "c/c/a/r3"         
+  42548    str "f"                
+  4254c    str "Ljava/util/ArrayList;" 
+  42550    _Z17d2c_resolve_field ['c/c/a/r3', 'f', 'Ljava/util/ArrayList;'] 
+
+L_42554:
+  42554    if (w0  #0) goto L_42e3c 
+
+L_4255c:
+  42568    JNI GetObjectField     
+
+L_42570:
+  4257c    JNI ExceptionCheck     
+
+L_42584:
+  42588    if (w8) goto L_42e3c   
+
+L_4258c:
+  42598    JNI DeleteLocalRef     
+
+L_425a0:
+  425a0    if (x23) goto L_43878  
+
+L_425a4:
+  425a8    if (x2) goto L_425e0   
+
+L_425ac:
+  425c8    str "java/util/ArrayList" 
+  425cc    str "get"              
+  425d0    str "(I)Ljava/lang/Object;" 
+  425d4    _Z18d2c_resolve_method ['java/util/ArrayList', 'get', '(I)Ljava/lang/Object;'] 
+
+L_425d8:
+  425d8    if (w0  #0) goto L_42e3c 
+
+L_425e0:
+  425f4    JNI CallObjectMethodA  
+
+L_425fc:
+  42608    JNI ExceptionCheck     
+
+L_42610:
+  42614    if (w8) goto L_42e3c   
+
+L_42618:
+  42624    JNI DeleteLocalRef     
+
+L_4262c:
+  42630    if (x2) goto L_42650   
+
+L_42634:
+  42640    str "java/lang/Byte"   
+  42644    _Z17d2c_resolve_class ['java/lang/Byte'] 
+
+L_42648:
+  42648    if (w0  #0) goto L_42e3c 
+
+L_42650:
+  4265c    str "java/lang/Byte"   
+  42660    _Z14d2c_check_cast ['java/lang/Byte'] 
+
+L_42664:
+  42664    if (w0  #0) goto L_42e3c 
+
+L_42668:
+  42670    JNI ExceptionCheck     
+
+L_42678:
+  4267c    if (w8) goto L_42e3c   
+
+L_42680:
+  42680    if (x27) goto L_43878  
+
+L_42684:
+  42688    if (x2) goto L_426c0   
+
+L_4268c:
+  426a8    str "java/lang/Byte"   
+  426ac    str "byteValue"        
+  426b0    str "()B"              
+  426b4    _Z18d2c_resolve_method ['java/lang/Byte', 'byteValue', '()B'] 
+
+L_426b8:
+  426b8    if (w0  #0) goto L_42e3c 
+
+L_426c0:
+  426d0    JNI CallByteMethodA    
+
+L_426d8:
+  426e4    JNI ExceptionCheck     
+
+L_426ec:
+  426f0    if (w8) goto L_42e3c   
+
+L_426f4:
+  426f4    if (x20) goto L_43878  
+
+L_426f8:
+  42700    const 1                
+
+L_4271c:
+  42724    JNI ExceptionCheck     
+
+L_4272c:
+  4272c    const 0x509c0000       
+  42730    const 8763             
+  42744    if (w8) goto L_42420   
+
+L_42748:
+  42748    goto L_42e3c           
+
+L_4274c:
+  4274c    if (x2) goto L_42784   
+
+L_42750:
+  4276c    str "c/c/a/r3"         
+  42770    str "f"                
+  42774    str "Ljava/util/ArrayList;" 
+  42778    _Z17d2c_resolve_field ['c/c/a/r3', 'f', 'Ljava/util/ArrayList;'] 
+
+L_4277c:
+  4277c    if (w0  #0) goto L_42e3c 
+
+L_42784:
+  42790    JNI GetObjectField     
+
+L_42798:
+  427a4    JNI ExceptionCheck     
+
+L_427ac:
+  427b0    if (w8) goto L_42e3c   
+
+L_427b4:
+  427c0    JNI DeleteLocalRef     
+
+L_427c8:
+  427c8    if (x23) goto L_43878  
+
+L_427cc:
+  427d0    if (x2) goto L_42808   
+
+L_427d4:
+  427f0    str "java/util/ArrayList" 
+  427f4    str "clear"            
+  427f8    str "()V"              
+  427fc    _Z18d2c_resolve_method ['java/util/ArrayList', 'clear', '()V'] 
+
+L_42800:
+  42800    if (w0  #0) goto L_42e3c 
+
+L_42808:
+  42818    JNI CallVoidMethodA    
+
+L_42820:
+  42828    JNI ExceptionCheck     
+
+L_42830:
+  42834    if (w8) goto L_42e3c   
+
+L_42838:
+  42844    JNI DeleteLocalRef     
+
+L_4284c:
+  42850    if (x1) goto L_42870   
+
+L_42854:
+  42860    str "java/lang/String" 
+  42864    _Z17d2c_resolve_class ['java/lang/String'] 
+
+L_42868:
+  42868    if (w0  #0) goto L_42e3c 
+
+L_42870:
+  42878    JNI AllocObject        
+
+L_42880:
+  4288c    JNI ExceptionCheck     
+
+L_42894:
+  42898    if (w8) goto L_42e3c   
+
+L_4289c:
+  4289c    if (x25) goto L_43878  
+
+L_428a0:
+  428a4    if (x2) goto L_428dc   
+
+L_428a8:
+  428c4    str "java/lang/String" 
+  428c8    str "<init>"           
+  428cc    str "([BLjava/lang/String;)V" 
+  428d0    _Z18d2c_resolve_method ['java/lang/String', '<init>', '([BLjava/lang/String;)V'] 
+
+L_428d4:
+  428d4    if (w0  #0) goto L_42e3c 
+
+L_428dc:
+  428f8    JNI CallVoidMethodA    
+
+L_42900:
+  42908    JNI ExceptionCheck     
+
+L_42910:
+  42914    if (w8) goto L_42e3c   
+
+L_42918:
+  4291c    if (x2) goto L_42954   
+
+L_42920:
+  4293c    str "c/c/a/r3"         
+  42940    str "j"                
+  42944    str "Landroid/os/Handler;" 
+  42948    _Z17d2c_resolve_field ['c/c/a/r3', 'j', 'Landroid/os/Handler;'] 
+
+L_4294c:
+  4294c    if (w0  #0) goto L_42e3c 
+
+L_42954:
+  42960    JNI GetObjectField     
+
+L_42968:
+  42974    JNI ExceptionCheck     
+
+L_4297c:
+  42980    if (w8) goto L_42e3c   
+
+L_42984:
+  42984    if (x20) goto L_4299c  
+
+L_42988:
+  42994    JNI DeleteLocalRef     
+
+L_4299c:
+  4299c    if (x23) goto L_42e20  
+
+L_429a0:
+  429a4    if (x2) goto L_429dc   
+
+L_429a8:
+  429c4    str "android/os/Handler" 
+  429c8    str "obtainMessage"    
+  429cc    str "()Landroid/os/Message;" 
+  429d0    _Z18d2c_resolve_method ['android/os/Handler', 'obtainMessage', '()Landroid/os/Message;'] 
+
+L_429d4:
+  429d4    if (w0  #0) goto L_43894 
+
+L_429dc:
+  429ec    JNI CallObjectMethodA  
+
+L_429f4:
+  42a00    JNI ExceptionCheck     
+
+L_42a08:
+  42a0c    if (w8) goto L_43708   
+
+L_42a10:
+  42a1c    JNI DeleteLocalRef     
+
+L_42a24:
+  42a24    if (x20) goto L_43878  
+
+L_42a28:
+  42a2c    if (x2) goto L_42a64   
+
+L_42a30:
+  42a4c    str "android/os/Message" 
+  42a50    str "what"             
+  42a54    str "I"                
+  42a58    _Z17d2c_resolve_field ['android/os/Message', 'what', 'I'] 
+
+L_42a5c:
+  42a5c    if (w0  #0) goto L_42e3c 
+
+L_42a64:
+  42a68    const 1                
+  42a74    JNI SetIntField        
+
+L_42a7c:
+  42a84    JNI ExceptionCheck     
+
+L_42a8c:
+  42a90    if (w8) goto L_42e3c   
+
+L_42a94:
+  42a98    if (x2) goto L_42ad0   
+
+L_42a9c:
+  42ab8    str "android/os/Message" 
+  42abc    str "obj"              
+  42ac0    str "Ljava/lang/Object;" 
+  42ac4    _Z17d2c_resolve_field ['android/os/Message', 'obj', 'Ljava/lang/Object;'] 
+
+L_42ac8:
+  42ac8    if (w0  #0) goto L_42e3c 
+
+L_42ad0:
+  42ae0    JNI SetObjectField     
+
+L_42ae8:
+  42af0    JNI ExceptionCheck     
+
+L_42af8:
+  42afc    if (w8) goto L_42e3c   
+
+L_42b00:
+  42b04    if (x2) goto L_42b3c   
+
+L_42b08:
+  42b24    str "c/c/a/r3"         
+  42b28    str "j"                
+  42b2c    str "Landroid/os/Handler;" 
+  42b30    _Z17d2c_resolve_field ['c/c/a/r3', 'j', 'Landroid/os/Handler;'] 
+
+L_42b34:
+  42b34    if (w0  #0) goto L_42e3c 
+
+L_42b3c:
+  42b48    JNI GetObjectField     
+
+L_42b50:
+  42b5c    JNI ExceptionCheck     
+
+L_42b64:
+  42b68    if (w8) goto L_42e3c   
+
+L_42b6c:
+  42b78    JNI DeleteLocalRef     
+
+L_42b80:
+  42b80    if (x27) goto L_43878  
+
+L_42b84:
+  42b88    if (x2) goto L_42bc0   
+
+L_42b8c:
+  42ba8    str "android/os/Handler" 
+  42bac    str "sendMessage"      
+  42bb0    str "(Landroid/os/Message;)Z" 
+  42bb4    _Z18d2c_resolve_method ['android/os/Handler', 'sendMessage', '(Landroid/os/Message;)Z'] 
+
+L_42bb8:
+  42bb8    if (w0  #0) goto L_42e3c 
+
+L_42bc0:
+  42bd4    JNI CallBooleanMethodA 
+
+L_42bdc:
+  42be4    JNI ExceptionCheck     
+
+L_42bec:
+  42bf0    if (w8) goto L_41d20   
+
+L_42bf4:
+  42bf4    goto L_42e3c           
+
+L_42bf8:
+  42c04    if (x2) goto L_42c3c   
+
+L_42c08:
+  42c14    str "c/c/a/r3"         
+  42c18    str "d"                
+  42c1c    str "Ljava/io/DataInputStream;" 
+  42c30    _Z17d2c_resolve_field ['c/c/a/r3', 'd', 'Ljava/io/DataInputStream;'] 
+
+L_42c34:
+  42c34    if (w0  #0) goto L_42e3c 
+
+L_42c3c:
+  42c48    JNI GetObjectField     
+
+L_42c50:
+  42c5c    JNI ExceptionCheck     
+
+L_42c64:
+  42c68    if (w8) goto L_42e3c   
+
+L_42c6c:
+  42c6c    if (x20) goto L_42c84  
+
+L_42c70:
+  42c7c    JNI DeleteLocalRef     
+
+L_42c84:
+  42c84    if (x22) goto L_42e20  
+
+L_42c88:
+  42c8c    if (x2) goto L_42d08   
+
+L_42c90:
+  42c9c    str "java/io/DataInputStream" 
+  42ca0    str "available"        
+  42ca4    str "()I"              
+  42cb8    _Z18d2c_resolve_method ['java/io/DataInputStream', 'available', '()I'] 
+
+L_42cbc:
+  42cbc    if (w0  #0) goto L_42d04 
+
+L_42cc0:
+  42cc4    goto L_42e3c           
+
+L_42cc8:
+  42ccc    if (x1) goto L_42ce0   
+
+L_42cd0:
+  42cd8    JNI DeleteLocalRef     
+
+L_42ce0:
+  42cec    JNI NewLocalRef        
+
+L_42cf4:
+  42cfc    if (x2) goto L_42c3c   
+
+L_42d00:
+  42d00    goto L_42c08           
+
+L_42d08:
+  42d18    JNI CallIntMethodA     
+
+L_42d20:
+  42d2c    JNI ExceptionCheck     
+
+L_42d34:
+  42d38    if (w8) goto L_42d44   
+
+L_42d3c:
+  42d40    goto L_42e3c           
+
+L_42d44:
+  42d48    if (#0x42f40 lt) goto L_42f40 
+
+L_42d4c:
+  42d50    if (x2) goto L_42d90   
+
+L_42d54:
+  42d60    str "c/c/a/r3"         
+  42d64    str "j"                
+  42d68    str "Landroid/os/Handler;" 
+  42d7c    _Z17d2c_resolve_field ['c/c/a/r3', 'j', 'Landroid/os/Handler;'] 
+
+L_42d80:
+  42d80    if (w0  #0) goto L_42d8c 
+
+L_42d84:
+  42d88    goto L_42e3c           
+
+L_42d90:
+  42d9c    JNI GetObjectField     
+
+L_42da4:
+  42db0    JNI ExceptionCheck     
+
+L_42db8:
+  42dbc    if (w8) goto L_42dc8   
+
+L_42dc0:
+  42dc4    goto L_42e3c           
+
+L_42dc8:
+  42dd4    JNI DeleteLocalRef     
+
+L_42ddc:
+  42ddc    if (x23) goto L_42e20  
+
+L_42de0:
+  42de4    if (x2) goto L_42f78   
+
+L_42de8:
+  42df4    str "android/os/Handler" 
+  42df8    str "obtainMessage"    
+  42dfc    str "()Landroid/os/Message;" 
+  42e10    _Z18d2c_resolve_method ['android/os/Handler', 'obtainMessage', '()Landroid/os/Message;'] 
+
+L_42e14:
+  42e14    if (w0  #0) goto L_42f74 
+
+L_42e18:
+  42e1c    goto L_42e3c           
+
+L_42e20:
+  42e28    str "java/lang/NullPointerException" 
+  42e2c    str "NullPointerException" 
+  42e34    _Z19d2c_throw_exception ['NullPointerException'] 
+
+L_42e3c:
+  42e44    JNI ExceptionOccurred  
+
+L_42e4c:
+  42e58    JNI ExceptionClear     
+
+L_42e60:
+  42e64    str "java/io/IOException" 
+  42e70    _Z18d2c_is_instance_of ['java/io/IOException'] 
+
+L_42e74:
+  42e74    if (w0  #0) goto L_42efc 
+
+L_42e78:
+  42e78    if (x20) goto L_42e90  
+
+L_42e7c:
+  42e88    JNI DeleteLocalRef     
+
+L_42e90:
+  42e90    if (x21) goto L_42f28  
+
+L_42e94:
+  42e98    if (x2) goto L_42ed0   
+
+L_42e9c:
+  42ea8    str "java/io/IOException" 
+  42eac    str "printStackTrace"  
+  42eb0    str "()V"              
+  42ec4    _Z18d2c_resolve_method ['java/io/IOException', 'printStackTrace', '()V'] 
+
+L_42ec8:
+  42ec8    if (w0  #0) goto L_42f40 
+
+L_42ed0:
+  42ee0    JNI CallVoidMethodA    
+
+L_42ee8:
+  42ef0    JNI ExceptionCheck     
+
+L_42ef8:
+  42ef8    goto L_42f40           
+
+L_42efc:
+  42f08    JNI Throw              
+
+L_42f10:
+  42f1c    JNI DeleteLocalRef     
+
+L_42f24:
+  42f24    goto L_42f40           
+
+L_42f28:
+  42f30    str "java/lang/NullPointerException" 
+  42f34    str "NullPointerException" 
+  42f3c    _Z19d2c_throw_exception ['NullPointerException'] 
+
+L_42f40:
+  42f50    if (#0x43704 ne) goto L_43704 
+
+L_42f78:
+  42f88    JNI CallObjectMethodA  
+
+L_42f90:
+  42f9c    JNI ExceptionCheck     
+
+L_42fa4:
+  42fa8    if (w8) goto L_42fb4   
+
+L_42fac:
+  42fb0    goto L_42e3c           
+
+L_42fb4:
+  42fc0    JNI DeleteLocalRef     
+
+L_42fc8:
+  42fc8    if (x20) goto L_43878  
+
+L_42fcc:
+  42fd0    if (x2) goto L_43008   
+
+L_42fd4:
+  42fe0    str "android/os/Message" 
+  42fe4    str "what"             
+  42fe8    str "I"                
+  42ffc    _Z17d2c_resolve_field ['android/os/Message', 'what', 'I'] 
+
+L_43000:
+  43000    if (w0  #0) goto L_42e3c 
+
+L_43008:
+  4300c    const 2                
+  43018    JNI SetIntField        
+
+L_43020:
+  43028    JNI ExceptionCheck     
+
+L_43030:
+  43034    if (w8) goto L_42e3c   
+
+L_43038:
+  43040    str "Ljava/io/DataInputStream;" 
+  43044    str "java/lang/StringBuilder" 
+  4304c    if (x2) goto L_430a0   
+
+L_43050:
+  43068    str "c/c/a/r3"         
+  4306c    str "d"                
+  43074    _Z17d2c_resolve_field ['c/c/a/r3', 'd'] 
+
+L_43078:
+  43078    if (w0  #0) goto L_42e3c 
+
+L_4307c:
+  43080    goto L_430a0           
+
+L_43084:
+  43090    JNI DeleteLocalRef     
+
+L_43098:
+  4309c    if (x2) goto L_43050   
+
+L_430a0:
+  430ac    JNI GetObjectField     
+
+L_430b4:
+  430c0    JNI ExceptionCheck     
+
+L_430c8:
+  430cc    if (w8) goto L_42e3c   
+
+L_430d0:
+  430d0    if (x26) goto L_430e8  
+
+L_430d4:
+  430e0    JNI DeleteLocalRef     
+
+L_430e8:
+  430e8    if (x23) goto L_43878  
+
+L_430ec:
+  430f0    if (x2) goto L_43128   
+
+L_430f4:
+  43110    str "java/io/DataInputStream" 
+  43114    str "available"        
+  43118    str "()I"              
+  4311c    _Z18d2c_resolve_method ['java/io/DataInputStream', 'available', '()I'] 
+
+L_43120:
+  43120    if (w0  #0) goto L_42e3c 
+
+L_43128:
+  43138    JNI CallIntMethodA     
+
+L_43140:
+  4314c    JNI ExceptionCheck     
+
+L_43154:
+  43158    if (w8) goto L_42e3c   
+
+L_4315c:
+  43160    if (#0x43710 lt) goto L_43710 
+
+L_43164:
+  43168    if (x2) goto L_4319c   
+
+L_4316c:
+  43184    str "c/c/a/r3"         
+  43188    str "d"                
+  43190    _Z17d2c_resolve_field ['c/c/a/r3', 'd'] 
+
+L_43194:
+  43194    if (w0  #0) goto L_42e3c 
+
+L_4319c:
+  431a8    JNI GetObjectField     
+
+L_431b0:
+  431bc    JNI ExceptionCheck     
+
+L_431c4:
+  431c8    if (w8) goto L_42e3c   
+
+L_431cc:
+  431d8    JNI DeleteLocalRef     
+
+L_431e0:
+  431e0    if (x24) goto L_43878  
+
+L_431e4:
+  431e8    if (x2) goto L_43220   
+
+L_431ec:
+  43208    str "java/io/DataInputStream" 
+  4320c    str "available"        
+  43210    str "()I"              
+  43214    _Z18d2c_resolve_method ['java/io/DataInputStream', 'available', '()I'] 
+
+L_43218:
+  43218    if (w0  #0) goto L_42e3c 
+
+L_43220:
+  43230    JNI CallIntMethodA     
+
+L_43238:
+  43244    JNI ExceptionCheck     
+
+L_4324c:
+  43250    if (w8) goto L_42e3c   
+
+L_43254:
+  43254    if (w23  #0x1f) goto L_436c0 
+
+L_43258:
+  43264    JNI DeleteLocalRef     
+
+L_4326c:
+  43278    JNI NewByteArray       
+
+L_43280:
+  4328c    JNI ExceptionCheck     
+
+L_43294:
+  43298    if (w8) goto L_42e3c   
+
+L_4329c:
+  432a0    if (x2) goto L_432d4   
+
+L_432a4:
+  432bc    str "c/c/a/r3"         
+  432c0    str "d"                
+  432c8    _Z17d2c_resolve_field ['c/c/a/r3', 'd'] 
+
+L_432cc:
+  432cc    if (w0  #0) goto L_42e3c 
+
+L_432d4:
+  432e0    JNI GetObjectField     
+
+L_432e8:
+  432f4    JNI ExceptionCheck     
+
+L_432fc:
+  43300    if (w8) goto L_42e3c   
+
+L_43304:
+  43308    if (x8) goto L_43320   
+
+L_4330c:
+  43318    JNI DeleteLocalRef     
+
+L_43320:
+  43320    if (x23) goto L_43878  
+
+L_43324:
+  43328    if (x2) goto L_43360   
+
+L_4332c:
+  43348    str "java/io/DataInputStream" 
+  4334c    str "read"             
+  43350    str "([B)I"            
+  43354    _Z18d2c_resolve_method ['java/io/DataInputStream', 'read', '([B)I'] 
+
+L_43358:
+  43358    if (w0  #0) goto L_42e3c 
+
+L_43360:
+  43374    JNI CallIntMethodA     
+
+L_4337c:
+  43384    JNI ExceptionCheck     
+
+L_4338c:
+  43390    if (w8) goto L_42e3c   
+
+L_43394:
+  433a0    JNI DeleteLocalRef     
+
+L_433a8:
+  433ac    if (x1) goto L_433c8   
+
+L_433b0:
+  433bc    _Z17d2c_resolve_class  
+
+L_433c0:
+  433c0    if (w0  #0) goto L_42e3c 
+
+L_433c8:
+  433d0    JNI AllocObject        
+
+L_433ec:
+  433f0    if (w8) goto L_42e3c   
+
+L_433f4:
+  433f8    if (x8) goto L_43878   
+
+L_433fc:
+  43400    if (x2) goto L_43434   
+
+L_43404:
+  43420    str "<init>"           
+  43424    str "()V"              
+  43428    _Z18d2c_resolve_method ['<init>', '()V'] 
+
+L_4342c:
+  4342c    if (w0  #0) goto L_42e3c 
+
+L_43434:
+  43444    JNI CallVoidMethodA    
+
+L_4344c:
+  43454    JNI ExceptionCheck     
+
+L_4345c:
+  43460    if (w8) goto L_42e3c   
+
+L_43464:
+  43468    if (x2) goto L_4349c   
+
+L_4346c:
+  43488    str "append"           
+  4348c    str "(Ljava/lang/String;)Ljava/lang/StringBuilder;" 
+  43490    _Z18d2c_resolve_method ['append', '(Ljava/lang/String;)Ljava/lang/StringBuilder;'] 
+
+L_43494:
+  43494    if (w0  #0) goto L_42e3c 
+
+L_4349c:
+  434b0    JNI CallObjectMethodA  
+
+L_434b8:
+  434c4    JNI ExceptionCheck     
+
+L_434cc:
+  434d0    if (w8) goto L_42e3c   
+
+L_434d4:
+  434d4    if (x23) goto L_434ec  
+
+L_434d8:
+  434e4    JNI DeleteLocalRef     
+
+L_434ec:
+  434ec    if (x27) goto L_43504  
+
+L_434f0:
+  434fc    JNI DeleteLocalRef     
+
+L_43504:
+  43508    if (x1) goto L_43528   
+
+L_4350c:
+  43518    str "java/lang/String" 
+  4351c    _Z17d2c_resolve_class ['java/lang/String'] 
+
+L_43520:
+  43520    if (w0  #0) goto L_42e3c 
+
+L_43528:
+  43530    JNI AllocObject        
+
+L_43538:
+  43544    JNI ExceptionCheck     
+
+L_4354c:
+  43550    if (w8) goto L_42e3c   
+
+L_43554:
+  43554    if (x24) goto L_43878  
+
+L_43558:
+  4355c    if (x2) goto L_43594   
+
+L_43560:
+  4357c    str "java/lang/String" 
+  43580    str "<init>"           
+  43584    str "([BLjava/lang/String;)V" 
+  43588    _Z18d2c_resolve_method ['java/lang/String', '<init>', '([BLjava/lang/String;)V'] 
+
+L_4358c:
+  4358c    if (w0  #0) goto L_42e3c 
+
+L_43594:
+  435a8    JNI CallVoidMethodA    
+
+L_435b0:
+  435b8    JNI ExceptionCheck     
+
+L_435c0:
+  435c4    if (w8) goto L_42e3c   
+
+L_435c8:
+  435cc    if (x2) goto L_43600   
+
+L_435d0:
+  435ec    str "append"           
+  435f0    str "(Ljava/lang/String;)Ljava/lang/StringBuilder;" 
+  435f4    _Z18d2c_resolve_method ['append', '(Ljava/lang/String;)Ljava/lang/StringBuilder;'] 
+
+L_435f8:
+  435f8    if (w0  #0) goto L_42e3c 
+
+L_43600:
+  43614    JNI CallObjectMethodA  
+
+L_4361c:
+  43628    JNI ExceptionCheck     
+
+L_43630:
+  43634    if (w8) goto L_42e3c   
+
+L_43638:
+  43638    if (x23) goto L_43650  
+
+L_4363c:
+  43648    JNI DeleteLocalRef     
+
+L_43650:
+  43654    if (x2) goto L_43688   
+
+L_43658:
+  43674    str "toString"         
+  43678    str "()Ljava/lang/String;" 
+  4367c    _Z18d2c_resolve_method ['toString', '()Ljava/lang/String;'] 
+
+L_43680:
+  43680    if (w0  #0) goto L_42e3c 
+
+L_43688:
+  43698    JNI CallObjectMethodA  
+
+L_436a0:
+  436ac    JNI ExceptionCheck     
+
+L_436b4:
+  436b8    if (w8) goto L_43084   
+
+L_436bc:
+  436bc    goto L_42e3c           
+
+L_436c0:
+  436c8    str "java/lang/NegativeArraySizeException" 
+  436cc    str "negative array size" 
+  436d0    goto L_43888           
+
+L_436d4:
+  436d8    goto L_42e3c           
+
+L_436dc:
+  436e4    str "java/lang/NegativeArraySizeException" 
+  436e8    str "negative array size" 
+  436f0    _Z19d2c_throw_exception ['negative array size'] 
+
+L_436f4:
+  436f8    goto L_42e3c           
+
+L_436fc:
+  43700    goto L_42e3c           
+
+L_43704:
+  43704    __stack_chk_fail       
+
+L_43708:
+  4370c    goto L_42e3c           
+
+L_43710:
+  43714    if (x2) goto L_4374c   
+
+L_43718:
+  43724    str "android/os/Message" 
+  43728    str "obj"              
+  4372c    str "Ljava/lang/Object;" 
+  43740    _Z17d2c_resolve_field ['android/os/Message', 'obj', 'Ljava/lang/Object;'] 
+
+L_43744:
+  43744    if (w0  #0) goto L_42e3c 
+
+L_4374c:
+  4375c    JNI SetObjectField     
+
+L_43764:
+  4376c    JNI ExceptionCheck     
+
+L_43774:
+  43778    if (w8) goto L_42e3c   
+
+L_4377c:
+  43780    if (x2) goto L_437b8   
+
+L_43784:
+  43790    str "c/c/a/r3"         
+  43794    str "j"                
+  43798    str "Landroid/os/Handler;" 
+  437ac    _Z17d2c_resolve_field ['c/c/a/r3', 'j', 'Landroid/os/Handler;'] 
+
+L_437b0:
+  437b0    if (w0  #0) goto L_42e3c 
+
+L_437b8:
+  437c4    JNI GetObjectField     
+
+L_437cc:
+  437d8    JNI ExceptionCheck     
+
+L_437e0:
+  437e4    if (w8) goto L_42e3c   
+
+L_437e8:
+  437e8    if (x25) goto L_43800  
+
+L_437ec:
+  437f8    JNI DeleteLocalRef     
+
+L_43800:
+  43800    if (x21) goto L_43878  
+
+L_43804:
+  43808    if (x2) goto L_43840   
+
+L_4380c:
+  43818    str "android/os/Handler" 
+  4381c    str "sendMessage"      
+  43820    str "(Landroid/os/Message;)Z" 
+  43834    _Z18d2c_resolve_method ['android/os/Handler', 'sendMessage', '(Landroid/os/Message;)Z'] 
+
+L_43838:
+  43838    if (w0  #0) goto L_42e3c 
+
+L_43840:
+  43854    JNI CallBooleanMethodA 
+
+L_4385c:
+  43864    JNI ExceptionCheck     
+
+L_4386c:
+  43870    if (w8) goto L_42e3c   
+
+L_43874:
+  43874    goto L_42f40           
+
+L_43878:
+  43880    str "java/lang/NullPointerException" 
+  43884    str "NullPointerException" 
+
+L_43888:
+  4388c    _Z19d2c_throw_exception 
+
+L_43890:
+  43890    goto L_42e3c           
+
+L_43894:
+  43898    goto L_42e3c           

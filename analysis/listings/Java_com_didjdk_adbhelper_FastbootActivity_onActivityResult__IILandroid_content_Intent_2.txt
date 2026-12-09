@@ -1,0 +1,180 @@
+# function c11e0 size=716 insns=179
+  c11e0     sub      sp, sp, #0xb0                               
+  c11e4     str      x25, [sp, #0x60]                            
+  c11e8     stp      x24, x23, [sp, #0x70]                       
+  c11ec     stp      x22, x21, [sp, #0x80]                       
+  c11f0     stp      x20, x19, [sp, #0x90]                       
+  c11f4     stp      x29, x30, [sp, #0xa0]                       
+  c11f8     add      x29, sp, #0xa0                              
+  c11fc     mrs      x8, tpidr_el0                               
+  c1200     ldr      x8, [x8, #0x28]                             
+  c1204     mov      x19, x0                                     
+  c1208     mov      x23, x4                                     
+  c120c     mov      w20, w3                                     
+  c1210     stur     x8, [x29, #-0x48]                           
+  c1214     stp      xzr, xzr, [sp, #0x30]                       
+  c1218     stp      xzr, xzr, [sp, #0x20]                       
+  c121c     stp      xzr, xzr, [sp, #0x10]                       
+  c1220     stp      xzr, xzr, [sp]                              
+  c1224     ldr      x8, [x19]                                   
+  c1228     mov      w21, w2                                     
+  c122c     ldr      x8, [x8, #0xc8]                             
+  c1230     blr      x8                                          
+  c1234     ldr      x8, [x19]                                   
+  c1238     mov      x22, x0                                     
+  c123c     mov      x0, x19                                     
+  c1240     mov      x1, x23                                     
+  c1244     ldr      x8, [x8, #0xc8]                             
+  c1248     blr      x8                                          
+  c124c     cmp      w20, #4                                     
+  c1250     mov      x23, x0                                     
+  c1254     b.ne     #0xc13ec                                    
+  c1258     ldr      x8, [x19]                                   
+  c125c     adrp     x1, #0x182000                               
+  c1260     add      x1, x1, #0x860                              
+  c1264     mov      x0, x19                                     
+  c1268     ldr      x8, [x8, #0x538]                            
+  c126c     blr      x8                                          
+  c1270     mov      x25, x0                                     
+  c1274     cbz      x23, #0xc1460                               
+  c1278     adrp     x4, #0x182000                               
+  c127c     adrp     x5, #0x182000                               
+  c1280     adrp     x6, #0x182000                               
+  c1284     add      x4, x4, #0x8c0                              
+  c1288     add      x5, x5, #0x8d8                              
+  c128c     add      x6, x6, #0x8f0                              
+  c1290     add      x1, sp, #0x38                               
+  c1294     add      x2, sp, #0x10                               
+  c1298     mov      x0, x19                                     
+  c129c     mov      w3, wzr                                     
+  c12a0     bl       #0xd390                                     
+  c12a4     tbnz     w0, #0, #0xc1478                            
+  c12a8     str      x25, [sp, #0x40]                            
+  c12ac     ldr      x8, [x19]                                   
+  c12b0     ldr      x2, [sp, #0x10]                             
+  c12b4     add      x3, sp, #0x40                               
+  c12b8     mov      x0, x19                                     
+  c12bc     ldr      x8, [x8, #0x120]                            
+  c12c0     mov      x1, x23                                     
+  c12c4     blr      x8                                          
+  c12c8     ldr      x8, [x19]                                   
+  c12cc     mov      x24, x0                                     
+  c12d0     mov      x0, x19                                     
+  c12d4     ldr      x8, [x8, #0x720]                            
+  c12d8     blr      x8                                          
+  c12dc     and      w8, w0, #0xff                               
+  c12e0     cbnz     w8, #0xc1478                                
+  c12e4     cbz      x25, #0xc12fc                               
+  c12e8     ldr      x8, [x19]                                   
+  c12ec     mov      x0, x19                                     
+  c12f0     mov      x1, x25                                     
+  c12f4     ldr      x8, [x8, #0xb8]                             
+  c12f8     blr      x8                                          
+  c12fc     cbz      x22, #0xc1460                               
+  c1300     ldr      x2, [sp, #0x18]                             
+  c1304     cbnz     x2, #0xc133c                                
+  c1308     adrp     x4, #0x182000                               
+  c130c     adrp     x5, #0x182000                               
+  c1310     adrp     x6, #0x182000                               
+  c1314     add      x4, x4, #0x920                              
+  c1318     add      x5, x5, #0x948                              
+  c131c     add      x6, x6, #0x950                              
+  c1320     add      x1, sp, #0x30                               
+  c1324     add      x2, sp, #0x18                               
+  c1328     mov      x0, x19                                     
+  c132c     mov      w3, wzr                                     
+  c1330     bl       #0xd160                                     
+  c1334     tbnz     w0, #0, #0xc1478                            
+  c1338     ldr      x2, [sp, #0x18]                             
+  c133c     ldr      x8, [x19]                                   
+  c1340     mov      x0, x19                                     
+  c1344     mov      x1, x22                                     
+  c1348     ldr      x8, [x8, #0x2f8]                            
+  c134c     blr      x8                                          
+  c1350     ldr      x8, [x19]                                   
+  c1354     mov      x25, x0                                     
+  c1358     mov      x0, x19                                     
+  c135c     ldr      x8, [x8, #0x720]                            
+  c1360     blr      x8                                          
+  c1364     and      w8, w0, #0xff                               
+  c1368     cbnz     w8, #0xc1478                                
+  c136c     cbz      x25, #0xc1460                               
+  c1370     ldr      x2, [sp, #8]                                
+  c1374     cbnz     x2, #0xc13ac                                
+  c1378     adrp     x4, #0x182000                               
+  c137c     adrp     x5, #0x182000                               
+  c1380     adrp     x6, #0x182000                               
+  c1384     add      x4, x4, #0x970                              
+  c1388     add      x5, x5, #0x988                              
+  c138c     add      x6, x6, #0x990                              
+  c1390     add      x1, sp, #0x28                               
+  c1394     add      x2, sp, #8                                  
+  c1398     mov      x0, x19                                     
+  c139c     mov      w3, wzr                                     
+  c13a0     bl       #0xd390                                     
+  c13a4     tbnz     w0, #0, #0xc1478                            
+  c13a8     ldr      x2, [sp, #8]                                
+  c13ac     str      x24, [sp, #0x40]                            
+  c13b0     ldr      x8, [x19]                                   
+  c13b4     add      x3, sp, #0x40                               
+  c13b8     mov      x0, x19                                     
+  c13bc     mov      x1, x25                                     
+  c13c0     ldr      x8, [x8, #0x1f8]                            
+  c13c4     blr      x8                                          
+  c13c8     ldr      x8, [x19]                                   
+  c13cc     mov      x0, x19                                     
+  c13d0     ldr      x8, [x8, #0x720]                            
+  c13d4     blr      x8                                          
+  c13d8     and      w8, w0, #0xff                               
+  c13dc     cbnz     w8, #0xc1478                                
+  c13e0     ldr      x3, [sp]                                    
+  c13e4     cbnz     x3, #0xc1424                                
+  c13e8     b        #0xc13f0                                    
+  c13ec     cbz      x22, #0xc1460                               
+  c13f0     adrp     x4, #0x182000                               
+  c13f4     adrp     x5, #0x182000                               
+  c13f8     adrp     x6, #0x182000                               
+  c13fc     add      x4, x4, #0x9ac                              
+  c1400     add      x5, x5, #0x9c0                              
+  c1404     add      x6, x6, #0x9e0                              
+  c1408     add      x1, sp, #0x20                               
+  c140c     mov      x2, sp                                      
+  c1410     mov      x0, x19                                     
+  c1414     mov      w3, wzr                                     
+  c1418     bl       #0xd390                                     
+  c141c     tbnz     w0, #0, #0xc1478                            
+  c1420     ldr      x3, [sp]                                    
+  c1424     str      w21, [sp, #0x40]                            
+  c1428     str      w20, [sp, #0x48]                            
+  c142c     str      x23, [sp, #0x50]                            
+  c1430     ldr      x8, [x19]                                   
+  c1434     ldr      x2, [sp, #0x20]                             
+  c1438     add      x4, sp, #0x40                               
+  c143c     mov      x0, x19                                     
+  c1440     ldr      x8, [x8, #0x2e8]                            
+  c1444     mov      x1, x22                                     
+  c1448     blr      x8                                          
+  c144c     ldr      x8, [x19]                                   
+  c1450     mov      x0, x19                                     
+  c1454     ldr      x8, [x8, #0x720]                            
+  c1458     blr      x8                                          
+  c145c     b        #0xc1478                                    
+  c1460     adrp     x1, #0x182000                               
+  c1464     adrp     x2, #0x182000                               
+  c1468     add      x1, x1, #0x880                              
+  c146c     add      x2, x2, #0x8a0                              
+  c1470     mov      x0, x19                                     
+  c1474     bl       #0xd6f0                                     
+  c1478     mrs      x8, tpidr_el0                               
+  c147c     ldr      x8, [x8, #0x28]                             
+  c1480     ldur     x9, [x29, #-0x48]                           
+  c1484     cmp      x8, x9                                      
+  c1488     b.ne     #0xc14a8                                    
+  c148c     ldp      x29, x30, [sp, #0xa0]                       
+  c1490     ldp      x20, x19, [sp, #0x90]                       
+  c1494     ldp      x22, x21, [sp, #0x80]                       
+  c1498     ldp      x24, x23, [sp, #0x70]                       
+  c149c     ldr      x25, [sp, #0x60]                            
+  c14a0     add      sp, sp, #0xb0                               
+  c14a4     ret                                                  
+  c14a8     bl       #0xd420                                     

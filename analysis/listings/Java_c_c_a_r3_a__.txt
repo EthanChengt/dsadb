@@ -1,0 +1,1877 @@
+# function 41b74 size=7464 insns=1866
+L_41b74:
+  41b74     sub      sp, sp, #0x190                                
+  41b78     stp      x28, x27, [sp, #0x130]                        
+  41b7c     stp      x26, x25, [sp, #0x140]                        
+  41b80     stp      x24, x23, [sp, #0x150]                        
+  41b84     stp      x22, x21, [sp, #0x160]                        
+  41b88     stp      x20, x19, [sp, #0x170]                        
+  41b8c     stp      x29, x30, [sp, #0x180]                        
+  41b90     add      x29, sp, #0x180                               
+  41b94     mrs      x8, tpidr_el0                                 
+  41b98     ldr      x8, [x8, #0x28]                               
+  41b9c     mov      x19, x0                                       
+  41ba0     stur     x8, [x29, #-0x58]                             
+  41ba4     stp      xzr, xzr, [x29, #-0x78]                       
+  41ba8     stp      xzr, xzr, [x29, #-0x88]                       
+  41bac     stp      xzr, xzr, [x29, #-0x98]                       
+  41bb0     stp      xzr, xzr, [x29, #-0xa8]                       
+  41bb4     stp      xzr, xzr, [x29, #-0xb8]                       
+  41bb8     stp      xzr, xzr, [sp, #0xb8]                         
+  41bbc     stp      xzr, xzr, [sp, #0xa8]                         
+  41bc0     stp      xzr, xzr, [sp, #0x98]                         
+  41bc4     stp      xzr, xzr, [sp, #0x88]                         
+  41bc8     stp      xzr, xzr, [sp, #0x78]                         
+  41bcc     stp      xzr, xzr, [sp, #0x68]                         
+  41bd0     stp      xzr, xzr, [sp, #0x58]                         
+  41bd4     stp      xzr, xzr, [sp, #0x48]                         
+  41bd8     stp      xzr, xzr, [sp, #0x38]                         
+  41bdc     stp      xzr, xzr, [sp, #0x28]                         
+  41be0     ldr      x8, [x19]                                     
+  41be4     ldr      x8, [x8, #0xc8]                                ; JNI NewLocalRef
+  41be8     blr      x8                                            
+  41bec     mov      x21, x0                                       
+  41bf0     cbz      x21, #0x42e20                                 
+  41bf4     adrp     x4, #0x17a000                                 
+  41bf8     adrp     x5, #0x17a000                                 
+  41bfc     adrp     x6, #0x17a000                                 
+  41c00     add      x4, x4, #0x2a8                                   ; "c/c/a/r3"
+  41c04     add      x5, x5, #0x2b4                                
+  41c08     add      x6, x6, #0x2c0                                   ; "Ljava/io/DataInputStream;"
+  41c0c     sub      x1, x29, #0x70                                
+  41c10     sub      x2, x29, #0xb8                                
+  41c14     mov      x0, x19                                       
+  41c18     mov      w3, wzr                                       
+  41c1c     bl       #0xd160                                        ; _Z17d2c_resolve_field ['c/c/a/r3', 'c', 'Ljava/io/DataInputStream;']
+  41c20     tbnz     w0, #0, #0x42e38                              
+  41c24     ldr      x8, [x19]                                     
+  41c28     ldur     x2, [x29, #-0xb8]                             
+  41c2c     mov      x0, x19                                       
+  41c30     mov      x1, x21                                       
+  41c34     ldr      x8, [x8, #0x2f8]                               ; JNI GetObjectField
+  41c38     blr      x8                                            
+  41c3c     ldr      x8, [x19]                                     
+  41c40     mov      x20, x0                                       
+  41c44     mov      x0, x19                                       
+  41c48     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  41c4c     blr      x8                                            
+  41c50     and      w8, w0, #0xff                                 
+  41c54     cbnz     w8, #0x42e38                                  
+  41c58     cbz      x20, #0x43878                                 
+  41c5c     ldr      x2, [sp, #0x98]                               
+  41c60     cbnz     x2, #0x41c98                                  
+  41c64     adrp     x4, #0x17a000                                 
+  41c68     adrp     x5, #0x17a000                                 
+  41c6c     adrp     x6, #0x17a000                                 
+  41c70     add      x4, x4, #0x2e0                                   ; "java/io/DataInputStream"
+  41c74     add      x5, x5, #0x2f8                                   ; "available"
+  41c78     add      x6, x6, #0x304                                   ; "()I"
+  41c7c     sub      x1, x29, #0x78                                
+  41c80     add      x2, sp, #0x98                                 
+  41c84     mov      x0, x19                                       
+  41c88     mov      w3, wzr                                       
+  41c8c     bl       #0xd390                                        ; _Z18d2c_resolve_method ['java/io/DataInputStream', 'available', '()I']
+  41c90     tbnz     w0, #0, #0x42e3c                              
+  41c94     ldr      x2, [sp, #0x98]                               
+  41c98     ldr      x8, [x19]                                     
+  41c9c     sub      x3, x29, #0x68                                
+  41ca0     mov      x0, x19                                       
+  41ca4     mov      x1, x20                                       
+  41ca8     ldr      x8, [x8, #0x198]                               ; JNI CallIntMethodA
+  41cac     blr      x8                                            
+  41cb0     ldr      x8, [x19]                                     
+  41cb4     mov      w22, w0                                       
+  41cb8     mov      x0, x19                                       
+  41cbc     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  41cc0     blr      x8                                            
+  41cc4     and      w8, w0, #0xff                                 
+  41cc8     cbnz     w8, #0x42e3c                                  
+  41ccc     ldr      x8, [x19]                                     
+  41cd0     adrp     x1, #0x17a000                                 
+  41cd4     add      x1, x1, #0x308                                   ; "utf-8"
+  41cd8     mov      x0, x19                                       
+  41cdc     ldr      x8, [x8, #0x538]                               ; JNI NewStringUTF
+  41ce0     blr      x8                                            
+  41ce4     ldr      x8, [x19]                                     
+  41ce8     adrp     x1, #0x15c000                                 
+  41cec     mov      x25, x0                                       
+  41cf0     add      x1, x1, #0x96a                                
+  41cf4     ldr      x8, [x8, #0x538]                              
+  41cf8     mov      x0, x19                                       
+  41cfc     blr      x8                                            
+  41d00     cmp      w22, #1                                       
+  41d04     mov      x27, x0                                       
+  41d08     b.lt     #0x42bf8                                         -> L_42bf8
+  41d0c     stp      x25, x27, [sp, #8]                            
+  41d10     mov      x28, xzr                                      
+  41d14     mov      x22, xzr                                      
+  41d18     mov      x27, xzr                                      
+  41d1c     stp      xzr, xzr, [sp, #0x18]                         
+  41d20     ldr      x8, [x19]                                     
+  41d24     mov      x0, x19                                       
+  41d28     mov      x1, x20                                       
+  41d2c     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  41d30     blr      x8                                            
+  41d34     ldr      x8, [x19]                                     
+  41d38     ldr      x1, [sp, #0x10]                               
+  41d3c     mov      x0, x19                                       
+  41d40     ldr      x8, [x8, #0xc8]                                ; JNI NewLocalRef
+  41d44     blr      x8                                            
+  41d48     ldr      x24, [sp, #0x18]                              
+  41d4c     mov      x20, x0                                       
+L_41d50:
+  41d50     ldur     x2, [x29, #-0xb8]                             
+  41d54     cbnz     x2, #0x41d8c                                  
+  41d58     adrp     x4, #0x17a000                                 
+  41d5c     adrp     x5, #0x17a000                                 
+  41d60     adrp     x6, #0x17a000                                 
+  41d64     sub      x1, x29, #0x70                                
+  41d68     sub      x2, x29, #0xb8                                
+  41d6c     mov      x0, x19                                       
+  41d70     mov      w3, wzr                                       
+  41d74     add      x4, x4, #0x2a8                                   ; "c/c/a/r3"
+  41d78     add      x5, x5, #0x2b4                                
+  41d7c     add      x6, x6, #0x2c0                                   ; "Ljava/io/DataInputStream;"
+  41d80     bl       #0xd160                                        ; _Z17d2c_resolve_field ['c/c/a/r3', 'c', 'Ljava/io/DataInputStream;']
+  41d84     tbnz     w0, #0, #0x42e3c                              
+  41d88     ldur     x2, [x29, #-0xb8]                             
+  41d8c     ldr      x8, [x19]                                     
+  41d90     mov      x0, x19                                       
+  41d94     mov      x1, x21                                       
+  41d98     ldr      x8, [x8, #0x2f8]                               ; JNI GetObjectField
+  41d9c     blr      x8                                            
+  41da0     ldr      x8, [x19]                                     
+  41da4     mov      x26, x0                                       
+  41da8     mov      x0, x19                                       
+  41dac     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  41db0     blr      x8                                            
+  41db4     and      w8, w0, #0xff                                 
+  41db8     cbnz     w8, #0x42e3c                                  
+  41dbc     cbz      x27, #0x41dd4                                 
+  41dc0     ldr      x8, [x19]                                     
+  41dc4     mov      x0, x19                                       
+  41dc8     mov      x1, x27                                       
+  41dcc     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  41dd0     blr      x8                                            
+  41dd4     cbz      x26, #0x43878                                 
+  41dd8     ldr      x2, [sp, #0x98]                               
+  41ddc     cbnz     x2, #0x41e14                                  
+  41de0     adrp     x4, #0x17a000                                 
+  41de4     adrp     x5, #0x17a000                                 
+  41de8     adrp     x6, #0x17a000                                 
+  41dec     sub      x1, x29, #0x78                                
+  41df0     add      x2, sp, #0x98                                 
+  41df4     mov      x0, x19                                       
+  41df8     mov      w3, wzr                                       
+  41dfc     add      x4, x4, #0x2e0                                   ; "java/io/DataInputStream"
+  41e00     add      x5, x5, #0x2f8                                   ; "available"
+  41e04     add      x6, x6, #0x304                                   ; "()I"
+  41e08     bl       #0xd390                                        ; _Z18d2c_resolve_method ['java/io/DataInputStream', 'available', '()I']
+  41e0c     tbnz     w0, #0, #0x42e3c                              
+  41e10     ldr      x2, [sp, #0x98]                               
+  41e14     ldr      x8, [x19]                                     
+  41e18     sub      x3, x29, #0x68                                
+  41e1c     mov      x0, x19                                       
+  41e20     mov      x1, x26                                       
+  41e24     ldr      x8, [x8, #0x198]                               ; JNI CallIntMethodA
+  41e28     blr      x8                                            
+  41e2c     ldr      x8, [x19]                                     
+  41e30     mov      w23, w0                                       
+  41e34     mov      x0, x19                                       
+  41e38     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  41e3c     blr      x8                                            
+  41e40     and      w8, w0, #0xff                                 
+  41e44     cbnz     w8, #0x42e3c                                  
+  41e48     cmp      w23, #1                                       
+  41e4c     b.lt     #0x42cc8                                         -> L_42cc8
+  41e50     ldur     x2, [x29, #-0xb8]                             
+  41e54     cbnz     x2, #0x41e8c                                  
+  41e58     adrp     x4, #0x17a000                                 
+  41e5c     adrp     x5, #0x17a000                                 
+  41e60     adrp     x6, #0x17a000                                 
+  41e64     sub      x1, x29, #0x70                                
+  41e68     sub      x2, x29, #0xb8                                
+  41e6c     mov      x0, x19                                       
+  41e70     mov      w3, wzr                                       
+  41e74     add      x4, x4, #0x2a8                                   ; "c/c/a/r3"
+  41e78     add      x5, x5, #0x2b4                                
+  41e7c     add      x6, x6, #0x2c0                                   ; "Ljava/io/DataInputStream;"
+  41e80     bl       #0xd160                                        ; _Z17d2c_resolve_field ['c/c/a/r3', 'c', 'Ljava/io/DataInputStream;']
+  41e84     tbnz     w0, #0, #0x42e3c                              
+  41e88     ldur     x2, [x29, #-0xb8]                             
+  41e8c     ldr      x8, [x19]                                     
+  41e90     mov      x0, x19                                       
+  41e94     mov      x1, x21                                       
+  41e98     ldr      x8, [x8, #0x2f8]                               ; JNI GetObjectField
+  41e9c     blr      x8                                            
+  41ea0     ldr      x8, [x19]                                     
+  41ea4     mov      x27, x0                                       
+  41ea8     mov      x0, x19                                       
+  41eac     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  41eb0     blr      x8                                            
+  41eb4     and      w8, w0, #0xff                                 
+  41eb8     cbnz     w8, #0x42e3c                                  
+  41ebc     ldr      x8, [x19]                                     
+  41ec0     mov      x0, x19                                       
+  41ec4     mov      x1, x26                                       
+  41ec8     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  41ecc     blr      x8                                            
+  41ed0     cbz      x27, #0x43878                                 
+  41ed4     ldr      x2, [sp, #0x98]                               
+  41ed8     cbnz     x2, #0x41f10                                  
+  41edc     adrp     x4, #0x17a000                                 
+  41ee0     adrp     x5, #0x17a000                                 
+  41ee4     adrp     x6, #0x17a000                                 
+  41ee8     sub      x1, x29, #0x78                                
+  41eec     add      x2, sp, #0x98                                 
+  41ef0     mov      x0, x19                                       
+  41ef4     mov      w3, wzr                                       
+  41ef8     add      x4, x4, #0x2e0                                   ; "java/io/DataInputStream"
+  41efc     add      x5, x5, #0x2f8                                   ; "available"
+  41f00     add      x6, x6, #0x304                                   ; "()I"
+  41f04     bl       #0xd390                                        ; _Z18d2c_resolve_method ['java/io/DataInputStream', 'available', '()I']
+  41f08     tbnz     w0, #0, #0x42e3c                              
+  41f0c     ldr      x2, [sp, #0x98]                               
+  41f10     ldr      x8, [x19]                                     
+  41f14     sub      x3, x29, #0x68                                
+  41f18     mov      x0, x19                                       
+  41f1c     mov      x1, x27                                       
+  41f20     ldr      x8, [x8, #0x198]                               ; JNI CallIntMethodA
+  41f24     blr      x8                                            
+  41f28     ldr      x8, [x19]                                     
+  41f2c     mov      w25, w0                                       
+  41f30     mov      x0, x19                                       
+  41f34     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  41f38     blr      x8                                            
+  41f3c     and      w8, w0, #0xff                                 
+  41f40     cbnz     w8, #0x42e3c                                  
+  41f44     tbnz     w25, #0x1f, #0x436c0                          
+  41f48     ldr      x1, [sp, #0x20]                               
+  41f4c     cbz      x1, #0x41f60                                  
+  41f50     ldr      x8, [x19]                                     
+  41f54     mov      x0, x19                                       
+  41f58     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  41f5c     blr      x8                                            
+  41f60     ldr      x8, [x19]                                     
+  41f64     mov      x0, x19                                       
+  41f68     mov      w1, w25                                       
+  41f6c     ldr      x8, [x8, #0x580]                               ; JNI NewByteArray
+  41f70     blr      x8                                            
+  41f74     ldr      x8, [x19]                                     
+  41f78     ldr      x8, [x8, #0x720]                              
+  41f7c     str      x0, [sp, #0x20]                               
+  41f80     mov      x0, x19                                       
+  41f84     blr      x8                                            
+  41f88     and      w8, w0, #0xff                                 
+  41f8c     cbnz     w8, #0x42e3c                                  
+  41f90     ldur     x2, [x29, #-0xb8]                             
+  41f94     cbnz     x2, #0x41fcc                                  
+  41f98     adrp     x4, #0x17a000                                 
+  41f9c     adrp     x5, #0x17a000                                 
+  41fa0     adrp     x6, #0x17a000                                 
+  41fa4     sub      x1, x29, #0x70                                
+  41fa8     sub      x2, x29, #0xb8                                
+  41fac     mov      x0, x19                                       
+  41fb0     mov      w3, wzr                                       
+  41fb4     add      x4, x4, #0x2a8                                   ; "c/c/a/r3"
+  41fb8     add      x5, x5, #0x2b4                                
+  41fbc     add      x6, x6, #0x2c0                                   ; "Ljava/io/DataInputStream;"
+  41fc0     bl       #0xd160                                        ; _Z17d2c_resolve_field ['c/c/a/r3', 'c', 'Ljava/io/DataInputStream;']
+  41fc4     tbnz     w0, #0, #0x42e3c                              
+  41fc8     ldur     x2, [x29, #-0xb8]                             
+  41fcc     ldr      x8, [x19]                                     
+  41fd0     mov      x0, x19                                       
+  41fd4     mov      x1, x21                                       
+  41fd8     ldr      x8, [x8, #0x2f8]                               ; JNI GetObjectField
+  41fdc     blr      x8                                            
+  41fe0     ldr      x8, [x19]                                     
+  41fe4     mov      x23, x0                                       
+  41fe8     mov      x0, x19                                       
+  41fec     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  41ff0     blr      x8                                            
+  41ff4     and      w8, w0, #0xff                                 
+  41ff8     cbnz     w8, #0x42e3c                                  
+  41ffc     cbz      x24, #0x42014                                 
+  42000     ldr      x8, [x19]                                     
+  42004     mov      x0, x19                                       
+  42008     mov      x1, x24                                       
+  4200c     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  42010     blr      x8                                            
+  42014     cbz      x23, #0x43878                                 
+  42018     ldr      x2, [sp, #0x90]                               
+  4201c     cbnz     x2, #0x42054                                  
+  42020     adrp     x4, #0x17a000                                 
+  42024     adrp     x5, #0x17a000                                 
+  42028     adrp     x6, #0x17a000                                 
+  4202c     sub      x1, x29, #0x78                                
+  42030     add      x2, sp, #0x90                                 
+  42034     mov      x0, x19                                       
+  42038     mov      w3, wzr                                       
+  4203c     add      x4, x4, #0x2e0                                   ; "java/io/DataInputStream"
+  42040     add      x5, x5, #0x354                                   ; "read"
+  42044     add      x6, x6, #0x35c                                   ; "([B)I"
+  42048     bl       #0xd390                                        ; _Z18d2c_resolve_method ['java/io/DataInputStream', 'read', '([B)I']
+  4204c     tbnz     w0, #0, #0x42e3c                              
+  42050     ldr      x2, [sp, #0x90]                               
+  42054     ldr      x8, [sp, #0x20]                               
+  42058     sub      x3, x29, #0x68                                
+  4205c     mov      x0, x19                                       
+  42060     mov      x1, x23                                       
+  42064     stur     x8, [x29, #-0x68]                             
+  42068     ldr      x8, [x19]                                     
+  4206c     ldr      x8, [x8, #0x198]                               ; JNI CallIntMethodA
+  42070     blr      x8                                            
+  42074     ldr      x8, [x19]                                     
+  42078     mov      x0, x19                                       
+  4207c     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  42080     blr      x8                                            
+  42084     and      w8, w0, #0xff                                 
+  42088     cbnz     w8, #0x42e3c                                  
+  4208c     cmp      w25, #1                                       
+  42090     str      x23, [sp, #0x18]                              
+  42094     b.lt     #0x4227c                                         -> L_4227c
+  42098     mov      w24, wzr                                      
+  4209c     mov      x23, x28                                      
+L_420a0:
+  420a0     ldr      x2, [sp, #0xc0]                               
+  420a4     cbnz     x2, #0x420dc                                  
+  420a8     adrp     x4, #0x17a000                                 
+  420ac     adrp     x5, #0x17a000                                 
+  420b0     adrp     x6, #0x17a000                                 
+  420b4     sub      x1, x29, #0x70                                
+  420b8     add      x2, sp, #0xc0                                 
+  420bc     mov      x0, x19                                       
+  420c0     mov      w3, wzr                                       
+  420c4     add      x4, x4, #0x2a8                                   ; "c/c/a/r3"
+  420c8     add      x5, x5, #0x364                                
+  420cc     add      x6, x6, #0x370                                   ; "Ljava/util/ArrayList;"
+  420d0     bl       #0xd160                                        ; _Z17d2c_resolve_field ['c/c/a/r3', 'f', 'Ljava/util/ArrayList;']
+  420d4     tbnz     w0, #0, #0x42e3c                              
+  420d8     ldr      x2, [sp, #0xc0]                               
+  420dc     ldr      x8, [x19]                                     
+  420e0     mov      x0, x19                                       
+  420e4     mov      x1, x21                                       
+  420e8     ldr      x8, [x8, #0x2f8]                               ; JNI GetObjectField
+  420ec     blr      x8                                            
+  420f0     ldr      x8, [x19]                                     
+  420f4     mov      x26, x0                                       
+  420f8     mov      x0, x19                                       
+  420fc     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  42100     blr      x8                                            
+  42104     and      w8, w0, #0xff                                 
+  42108     cbnz     w8, #0x42e3c                                  
+  4210c     cbz      x22, #0x42124                                 
+  42110     ldr      x8, [x19]                                     
+  42114     mov      x0, x19                                       
+  42118     mov      x1, x22                                       
+  4211c     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  42120     blr      x8                                            
+  42124     ldr      x9, [sp, #0x20]                               
+  42128     cbz      x9, #0x43878                                  
+  4212c     ldr      x8, [x19]                                     
+  42130     mov      w3, #1                                        
+  42134     sub      x4, x29, #0x68                                
+  42138     mov      x0, x19                                       
+  4213c     ldr      x8, [x8, #0x640]                              
+  42140     mov      x1, x9                                        
+  42144     mov      w2, w24                                       
+  42148     blr      x8                                            
+  4214c     ldr      x8, [x19]                                     
+  42150     ldurb    w22, [x29, #-0x68]                            
+  42154     mov      x0, x19                                       
+  42158     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  4215c     blr      x8                                            
+  42160     and      w8, w0, #0xff                                 
+  42164     cbnz     w8, #0x42e3c                                  
+  42168     ldr      x2, [sp, #0x88]                               
+  4216c     cbnz     x2, #0x421a4                                  
+  42170     adrp     x4, #0x17a000                                 
+  42174     adrp     x5, #0x17a000                                 
+  42178     adrp     x6, #0x17a000                                 
+  4217c     sub      x1, x29, #0x80                                
+  42180     add      x2, sp, #0x88                                 
+  42184     mov      w3, #1                                        
+  42188     mov      x0, x19                                       
+  4218c     add      x4, x4, #0x388                                   ; "java/lang/Byte"
+  42190     add      x5, x5, #0x398                                   ; "valueOf"
+  42194     add      x6, x6, #0x3a0                                   ; "(B)Ljava/lang/Byte;"
+  42198     bl       #0xd390                                        ; _Z18d2c_resolve_method ['java/lang/Byte', 'valueOf', '(B)Ljava/lang/Byte;']
+  4219c     tbnz     w0, #0, #0x42e3c                              
+  421a0     ldr      x2, [sp, #0x88]                               
+  421a4     sturb    w22, [x29, #-0x68]                            
+  421a8     ldr      x8, [x19]                                     
+  421ac     ldur     x1, [x29, #-0x80]                             
+  421b0     sub      x3, x29, #0x68                                
+  421b4     mov      x0, x19                                       
+  421b8     ldr      x8, [x8, #0x3a0]                               ; JNI CallStaticObjectMethodA
+  421bc     blr      x8                                            
+  421c0     ldr      x8, [x19]                                     
+  421c4     mov      x28, x0                                       
+  421c8     mov      x0, x19                                       
+  421cc     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  421d0     blr      x8                                            
+  421d4     and      w8, w0, #0xff                                 
+  421d8     cbnz     w8, #0x42e3c                                  
+  421dc     mov      x22, x26                                      
+  421e0     cbz      x23, #0x421f8                                 
+  421e4     ldr      x8, [x19]                                     
+  421e8     mov      x0, x19                                       
+  421ec     mov      x1, x23                                       
+  421f0     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  421f4     blr      x8                                            
+  421f8     cbz      x22, #0x43878                                 
+  421fc     ldr      x2, [sp, #0x80]                               
+  42200     cbnz     x2, #0x42238                                  
+  42204     adrp     x4, #0x17a000                                 
+  42208     adrp     x5, #0x17a000                                 
+  4220c     adrp     x6, #0x17a000                                 
+  42210     sub      x1, x29, #0x88                                
+  42214     add      x2, sp, #0x80                                 
+  42218     mov      x0, x19                                       
+  4221c     mov      w3, wzr                                       
+  42220     add      x4, x4, #0x3c0                                   ; "java/util/ArrayList"
+  42224     add      x5, x5, #0x3d4                                   ; "add"
+  42228     add      x6, x6, #0x3e0                                   ; "(Ljava/lang/Object;)Z"
+  4222c     bl       #0xd390                                        ; _Z18d2c_resolve_method ['java/util/ArrayList', 'add', '(Ljava/lang/Object;)Z']
+  42230     tbnz     w0, #0, #0x42e3c                              
+  42234     ldr      x2, [sp, #0x80]                               
+  42238     stur     x28, [x29, #-0x68]                            
+  4223c     ldr      x8, [x19]                                     
+  42240     sub      x3, x29, #0x68                                
+  42244     mov      x0, x19                                       
+  42248     mov      x1, x22                                       
+  4224c     ldr      x8, [x8, #0x138]                               ; JNI CallBooleanMethodA
+  42250     blr      x8                                            
+  42254     ldr      x8, [x19]                                     
+  42258     mov      x0, x19                                       
+  4225c     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  42260     blr      x8                                            
+  42264     and      w8, w0, #0xff                                 
+  42268     cbnz     w8, #0x42e3c                                  
+  4226c     add      w24, w24, #1                                  
+  42270     cmp      w24, w25                                      
+  42274     mov      x23, x28                                      
+  42278     b.lt     #0x420a0                                         -> L_420a0
+L_4227c:
+  4227c     ldr      x10, [sp, #0x20]                              
+  42280     cbz      x10, #0x43878                                 
+  42284     ldr      x8, [x19]                                     
+  42288     mov      w11, #-0x58140000                             
+  4228c     movk     w11, #0x383b                                  
+  42290     sub      w9, w25, w11                                  
+  42294     ldr      x8, [x8, #0x640]                              
+  42298     sub      w9, w9, #1                                    
+  4229c     add      w2, w9, w11                                   
+  422a0     mov      w3, #1                                        
+  422a4     sub      x4, x29, #0x68                                
+  422a8     mov      x0, x19                                       
+  422ac     mov      x1, x10                                       
+  422b0     blr      x8                                            
+  422b4     ldr      x8, [x19]                                     
+  422b8     ldurb    w23, [x29, #-0x68]                            
+  422bc     mov      x0, x19                                       
+  422c0     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  422c4     blr      x8                                            
+  422c8     and      w8, w0, #0xff                                 
+  422cc     cbnz     w8, #0x42e3c                                  
+  422d0     ldr      x24, [sp, #0x18]                              
+  422d4     cmp      w23, #0xa                                     
+  422d8     b.ne     #0x41d50                                         -> L_41d50
+  422dc     ldr      x2, [sp, #0xc0]                               
+  422e0     cbnz     x2, #0x42318                                  
+  422e4     adrp     x4, #0x17a000                                 
+  422e8     adrp     x5, #0x17a000                                 
+  422ec     adrp     x6, #0x17a000                                 
+  422f0     sub      x1, x29, #0x70                                
+  422f4     add      x2, sp, #0xc0                                 
+  422f8     mov      x0, x19                                       
+  422fc     mov      w3, wzr                                       
+  42300     add      x4, x4, #0x2a8                                   ; "c/c/a/r3"
+  42304     add      x5, x5, #0x364                                
+  42308     add      x6, x6, #0x370                                   ; "Ljava/util/ArrayList;"
+  4230c     bl       #0xd160                                        ; _Z17d2c_resolve_field ['c/c/a/r3', 'f', 'Ljava/util/ArrayList;']
+  42310     tbnz     w0, #0, #0x42e3c                              
+  42314     ldr      x2, [sp, #0xc0]                               
+  42318     ldr      x8, [x19]                                     
+  4231c     mov      x0, x19                                       
+  42320     mov      x1, x21                                       
+  42324     ldr      x8, [x8, #0x2f8]                               ; JNI GetObjectField
+  42328     blr      x8                                            
+  4232c     ldr      x8, [x19]                                     
+  42330     mov      x23, x0                                       
+  42334     mov      x0, x19                                       
+  42338     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  4233c     blr      x8                                            
+  42340     and      w8, w0, #0xff                                 
+  42344     cbnz     w8, #0x42e3c                                  
+  42348     cbz      x20, #0x42360                                 
+  4234c     ldr      x8, [x19]                                     
+  42350     mov      x0, x19                                       
+  42354     mov      x1, x20                                       
+  42358     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  4235c     blr      x8                                            
+  42360     cbz      x23, #0x42e20                                 
+  42364     ldr      x2, [sp, #0x78]                               
+  42368     cbnz     x2, #0x423a0                                  
+  4236c     adrp     x4, #0x17a000                                 
+  42370     adrp     x5, #0x17a000                                 
+  42374     adrp     x6, #0x17a000                                 
+  42378     sub      x1, x29, #0x88                                
+  4237c     add      x2, sp, #0x78                                 
+  42380     mov      x0, x19                                       
+  42384     mov      w3, wzr                                       
+  42388     add      x4, x4, #0x3c0                                   ; "java/util/ArrayList"
+  4238c     add      x5, x5, #0x3f8                                   ; "size"
+  42390     add      x6, x6, #0x304                                   ; "()I"
+  42394     bl       #0xd390                                        ; _Z18d2c_resolve_method ['java/util/ArrayList', 'size', '()I']
+  42398     tbnz     w0, #0, #0x436fc                              
+  4239c     ldr      x2, [sp, #0x78]                               
+  423a0     ldr      x8, [x19]                                     
+  423a4     sub      x3, x29, #0x68                                
+  423a8     mov      x0, x19                                       
+  423ac     mov      x1, x23                                       
+  423b0     ldr      x8, [x8, #0x198]                               ; JNI CallIntMethodA
+  423b4     blr      x8                                            
+  423b8     ldr      x8, [x19]                                     
+  423bc     mov      w20, w0                                       
+  423c0     mov      x0, x19                                       
+  423c4     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  423c8     blr      x8                                            
+  423cc     and      w8, w0, #0xff                                 
+  423d0     cbnz     w8, #0x436d4                                  
+  423d4     tbnz     w20, #0x1f, #0x436dc                          
+  423d8     ldr      x8, [x19]                                     
+  423dc     mov      x0, x19                                       
+  423e0     mov      x1, x23                                       
+  423e4     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  423e8     blr      x8                                            
+  423ec     ldr      x8, [x19]                                     
+  423f0     mov      x0, x19                                       
+  423f4     mov      w1, w20                                       
+  423f8     ldr      x8, [x8, #0x580]                               ; JNI NewByteArray
+  423fc     blr      x8                                            
+  42400     ldr      x8, [x19]                                     
+  42404     mov      x20, x0                                       
+  42408     mov      x0, x19                                       
+  4240c     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  42410     blr      x8                                            
+  42414     and      w8, w0, #0xff                                 
+  42418     cbnz     w8, #0x42e3c                                  
+  4241c     mov      w25, wzr                                      
+  42420     ldr      x2, [sp, #0xc0]                               
+  42424     cbnz     x2, #0x4245c                                  
+  42428     adrp     x4, #0x17a000                                 
+  4242c     adrp     x5, #0x17a000                                 
+  42430     adrp     x6, #0x17a000                                 
+  42434     sub      x1, x29, #0x70                                
+  42438     add      x2, sp, #0xc0                                 
+  4243c     mov      x0, x19                                       
+  42440     mov      w3, wzr                                       
+  42444     add      x4, x4, #0x2a8                                   ; "c/c/a/r3"
+  42448     add      x5, x5, #0x364                                
+  4244c     add      x6, x6, #0x370                                   ; "Ljava/util/ArrayList;"
+  42450     bl       #0xd160                                        ; _Z17d2c_resolve_field ['c/c/a/r3', 'f', 'Ljava/util/ArrayList;']
+  42454     tbnz     w0, #0, #0x42e3c                              
+  42458     ldr      x2, [sp, #0xc0]                               
+  4245c     ldr      x8, [x19]                                     
+  42460     mov      x0, x19                                       
+  42464     mov      x1, x21                                       
+  42468     ldr      x8, [x8, #0x2f8]                               ; JNI GetObjectField
+  4246c     blr      x8                                            
+  42470     ldr      x8, [x19]                                     
+  42474     mov      x24, x0                                       
+  42478     mov      x0, x19                                       
+  4247c     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  42480     blr      x8                                            
+  42484     and      w8, w0, #0xff                                 
+  42488     cbnz     w8, #0x42e3c                                  
+  4248c     cbz      x27, #0x424a4                                 
+  42490     ldr      x8, [x19]                                     
+  42494     mov      x0, x19                                       
+  42498     mov      x1, x27                                       
+  4249c     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  424a0     blr      x8                                            
+  424a4     cbz      x24, #0x43878                                 
+  424a8     ldr      x2, [sp, #0x78]                               
+  424ac     cbnz     x2, #0x424e4                                  
+  424b0     adrp     x4, #0x17a000                                 
+  424b4     adrp     x5, #0x17a000                                 
+  424b8     adrp     x6, #0x17a000                                 
+  424bc     sub      x1, x29, #0x88                                
+  424c0     add      x2, sp, #0x78                                 
+  424c4     mov      x0, x19                                       
+  424c8     mov      w3, wzr                                       
+  424cc     add      x4, x4, #0x3c0                                   ; "java/util/ArrayList"
+  424d0     add      x5, x5, #0x3f8                                   ; "size"
+  424d4     add      x6, x6, #0x304                                   ; "()I"
+  424d8     bl       #0xd390                                        ; _Z18d2c_resolve_method ['java/util/ArrayList', 'size', '()I']
+  424dc     tbnz     w0, #0, #0x42e3c                              
+  424e0     ldr      x2, [sp, #0x78]                               
+  424e4     ldr      x8, [x19]                                     
+  424e8     sub      x3, x29, #0x68                                
+  424ec     mov      x0, x19                                       
+  424f0     mov      x1, x24                                       
+  424f4     ldr      x8, [x8, #0x198]                               ; JNI CallIntMethodA
+  424f8     blr      x8                                            
+  424fc     ldr      x8, [x19]                                     
+  42500     mov      w23, w0                                       
+  42504     mov      x0, x19                                       
+  42508     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  4250c     blr      x8                                            
+  42510     and      w8, w0, #0xff                                 
+  42514     cbnz     w8, #0x42e3c                                  
+  42518     ldr      x2, [sp, #0xc0]                               
+  4251c     cmp      w25, w23                                      
+  42520     b.ge     #0x4274c                                         -> L_4274c
+  42524     cbnz     x2, #0x4255c                                  
+  42528     adrp     x4, #0x17a000                                 
+  4252c     adrp     x5, #0x17a000                                 
+  42530     adrp     x6, #0x17a000                                 
+  42534     sub      x1, x29, #0x70                                
+  42538     add      x2, sp, #0xc0                                 
+  4253c     mov      x0, x19                                       
+  42540     mov      w3, wzr                                       
+  42544     add      x4, x4, #0x2a8                                   ; "c/c/a/r3"
+  42548     add      x5, x5, #0x364                                
+  4254c     add      x6, x6, #0x370                                   ; "Ljava/util/ArrayList;"
+  42550     bl       #0xd160                                        ; _Z17d2c_resolve_field ['c/c/a/r3', 'f', 'Ljava/util/ArrayList;']
+  42554     tbnz     w0, #0, #0x42e3c                              
+  42558     ldr      x2, [sp, #0xc0]                               
+  4255c     ldr      x8, [x19]                                     
+  42560     mov      x0, x19                                       
+  42564     mov      x1, x21                                       
+  42568     ldr      x8, [x8, #0x2f8]                               ; JNI GetObjectField
+  4256c     blr      x8                                            
+  42570     ldr      x8, [x19]                                     
+  42574     mov      x23, x0                                       
+  42578     mov      x0, x19                                       
+  4257c     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  42580     blr      x8                                            
+  42584     and      w8, w0, #0xff                                 
+  42588     cbnz     w8, #0x42e3c                                  
+  4258c     ldr      x8, [x19]                                     
+  42590     mov      x0, x19                                       
+  42594     mov      x1, x24                                       
+  42598     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  4259c     blr      x8                                            
+  425a0     cbz      x23, #0x43878                                 
+  425a4     ldr      x2, [sp, #0x70]                               
+  425a8     cbnz     x2, #0x425e0                                  
+  425ac     adrp     x4, #0x17a000                                 
+  425b0     adrp     x5, #0x17a000                                 
+  425b4     adrp     x6, #0x17a000                                 
+  425b8     sub      x1, x29, #0x88                                
+  425bc     add      x2, sp, #0x70                                 
+  425c0     mov      x0, x19                                       
+  425c4     mov      w3, wzr                                       
+  425c8     add      x4, x4, #0x3c0                                   ; "java/util/ArrayList"
+  425cc     add      x5, x5, #0x400                                   ; "get"
+  425d0     add      x6, x6, #0x410                                   ; "(I)Ljava/lang/Object;"
+  425d4     bl       #0xd390                                        ; _Z18d2c_resolve_method ['java/util/ArrayList', 'get', '(I)Ljava/lang/Object;']
+  425d8     tbnz     w0, #0, #0x42e3c                              
+  425dc     ldr      x2, [sp, #0x70]                               
+  425e0     stur     w25, [x29, #-0x68]                            
+  425e4     ldr      x8, [x19]                                     
+  425e8     sub      x3, x29, #0x68                                
+  425ec     mov      x0, x19                                       
+  425f0     mov      x1, x23                                       
+  425f4     ldr      x8, [x8, #0x120]                               ; JNI CallObjectMethodA
+  425f8     blr      x8                                            
+  425fc     ldr      x8, [x19]                                     
+  42600     mov      x27, x0                                       
+  42604     mov      x0, x19                                       
+  42608     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  4260c     blr      x8                                            
+  42610     and      w8, w0, #0xff                                 
+  42614     cbnz     w8, #0x42e3c                                  
+  42618     ldr      x8, [x19]                                     
+  4261c     mov      x0, x19                                       
+  42620     mov      x1, x23                                       
+  42624     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  42628     blr      x8                                            
+  4262c     ldur     x2, [x29, #-0x80]                             
+  42630     cbnz     x2, #0x42650                                  
+  42634     adrp     x2, #0x17a000                                 
+  42638     sub      x1, x29, #0x80                                
+  4263c     mov      x0, x19                                       
+  42640     add      x2, x2, #0x388                                   ; "java/lang/Byte"
+  42644     bl       #0xd190                                        ; _Z17d2c_resolve_class ['java/lang/Byte', 'java/util/ArrayList', 'get', '(I)Ljava/lang/Object;']
+  42648     tbnz     w0, #0, #0x42e3c                              
+  4264c     ldur     x2, [x29, #-0x80]                             
+  42650     adrp     x3, #0x17a000                                 
+  42654     mov      x0, x19                                       
+  42658     mov      x1, x27                                       
+  4265c     add      x3, x3, #0x388                                   ; "java/lang/Byte"
+  42660     bl       #0xd310                                        ; _Z14d2c_check_cast ['java/lang/Byte', 'java/lang/Byte', 'java/util/ArrayList', 'get', '(I)Ljava/lang/Object;']
+  42664     tbnz     w0, #0, #0x42e3c                              
+  42668     ldr      x8, [x19]                                     
+  4266c     mov      x0, x19                                       
+  42670     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  42674     blr      x8                                            
+  42678     and      w8, w0, #0xff                                 
+  4267c     cbnz     w8, #0x42e3c                                  
+  42680     cbz      x27, #0x43878                                 
+  42684     ldr      x2, [sp, #0x68]                               
+  42688     cbnz     x2, #0x426c0                                  
+  4268c     adrp     x4, #0x17a000                                 
+  42690     adrp     x5, #0x17a000                                 
+  42694     adrp     x6, #0x17a000                                 
+  42698     sub      x1, x29, #0x80                                
+  4269c     add      x2, sp, #0x68                                 
+  426a0     mov      x0, x19                                       
+  426a4     mov      w3, wzr                                       
+  426a8     add      x4, x4, #0x388                                   ; "java/lang/Byte"
+  426ac     add      x5, x5, #0x428                                   ; "byteValue"
+  426b0     add      x6, x6, #0x434                                   ; "()B"
+  426b4     bl       #0xd390                                        ; _Z18d2c_resolve_method ['java/lang/Byte', 'java/lang/Byte', 'java/lang/Byte', 'byteValue', '()B']
+  426b8     tbnz     w0, #0, #0x42e3c                              
+  426bc     ldr      x2, [sp, #0x68]                               
+  426c0     ldr      x8, [x19]                                     
+  426c4     sub      x3, x29, #0x68                                
+  426c8     mov      x0, x19                                       
+  426cc     mov      x1, x27                                       
+  426d0     ldr      x8, [x8, #0x150]                               ; JNI CallByteMethodA
+  426d4     blr      x8                                            
+  426d8     ldr      x8, [x19]                                     
+  426dc     mov      w23, w0                                       
+  426e0     mov      x0, x19                                       
+  426e4     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  426e8     blr      x8                                            
+  426ec     and      w8, w0, #0xff                                 
+  426f0     cbnz     w8, #0x42e3c                                  
+  426f4     cbz      x20, #0x43878                                 
+  426f8     sturb    w23, [x29, #-0x68]                            
+  426fc     ldr      x8, [x19]                                     
+  42700     mov      w3, #1                                        
+  42704     sub      x4, x29, #0x68                                
+  42708     mov      x0, x19                                       
+  4270c     ldr      x8, [x8, #0x680]                              
+  42710     mov      x1, x20                                       
+  42714     mov      w2, w25                                       
+  42718     blr      x8                                            
+  4271c     ldr      x8, [x19]                                     
+  42720     mov      x0, x19                                       
+  42724     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  42728     blr      x8                                            
+  4272c     mov      w10, #0x509c0000                              
+  42730     movk     w10, #0x223b                                  
+  42734     add      w9, w25, w10                                  
+  42738     add      w9, w9, #1                                    
+  4273c     and      w8, w0, #0xff                                 
+  42740     sub      w25, w9, w10                                  
+  42744     cbz      w8, #0x42420                                  
+  42748     b        #0x42e3c                                      
+L_4274c:
+  4274c     cbnz     x2, #0x42784                                  
+  42750     adrp     x4, #0x17a000                                 
+  42754     adrp     x5, #0x17a000                                 
+  42758     adrp     x6, #0x17a000                                 
+  4275c     sub      x1, x29, #0x70                                
+  42760     add      x2, sp, #0xc0                                 
+  42764     mov      x0, x19                                       
+  42768     mov      w3, wzr                                       
+  4276c     add      x4, x4, #0x2a8                                   ; "c/c/a/r3"
+  42770     add      x5, x5, #0x364                                
+  42774     add      x6, x6, #0x370                                   ; "Ljava/util/ArrayList;"
+  42778     bl       #0xd160                                        ; _Z17d2c_resolve_field ['java/lang/Byte', 'java/lang/Byte', 'c/c/a/r3', 'f', 'Ljava/util/ArrayList;']
+  4277c     tbnz     w0, #0, #0x42e3c                              
+  42780     ldr      x2, [sp, #0xc0]                               
+  42784     ldr      x8, [x19]                                     
+  42788     mov      x0, x19                                       
+  4278c     mov      x1, x21                                       
+  42790     ldr      x8, [x8, #0x2f8]                               ; JNI GetObjectField
+  42794     blr      x8                                            
+  42798     ldr      x8, [x19]                                     
+  4279c     mov      x23, x0                                       
+  427a0     mov      x0, x19                                       
+  427a4     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  427a8     blr      x8                                            
+  427ac     and      w8, w0, #0xff                                 
+  427b0     cbnz     w8, #0x42e3c                                  
+  427b4     ldr      x8, [x19]                                     
+  427b8     mov      x0, x19                                       
+  427bc     mov      x1, x24                                       
+  427c0     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  427c4     blr      x8                                            
+  427c8     cbz      x23, #0x43878                                 
+  427cc     ldr      x2, [sp, #0x60]                               
+  427d0     cbnz     x2, #0x42808                                  
+  427d4     adrp     x4, #0x17a000                                 
+  427d8     adrp     x5, #0x17a000                                 
+  427dc     adrp     x6, #0x17a000                                 
+  427e0     sub      x1, x29, #0x88                                
+  427e4     add      x2, sp, #0x60                                 
+  427e8     mov      x0, x19                                       
+  427ec     mov      w3, wzr                                       
+  427f0     add      x4, x4, #0x3c0                                   ; "java/util/ArrayList"
+  427f4     add      x5, x5, #0x438                                   ; "clear"
+  427f8     add      x6, x6, #0x440                                   ; "()V"
+  427fc     bl       #0xd390                                        ; _Z18d2c_resolve_method ['java/lang/Byte', 'java/lang/Byte', 'java/util/ArrayList', 'clear', '()V']
+  42800     tbnz     w0, #0, #0x42e3c                              
+  42804     ldr      x2, [sp, #0x60]                               
+  42808     ldr      x8, [x19]                                     
+  4280c     sub      x3, x29, #0x68                                
+  42810     mov      x0, x19                                       
+  42814     mov      x1, x23                                       
+  42818     ldr      x8, [x8, #0x1f8]                               ; JNI CallVoidMethodA
+  4281c     blr      x8                                            
+  42820     ldr      x8, [x19]                                     
+  42824     mov      x0, x19                                       
+  42828     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  4282c     blr      x8                                            
+  42830     and      w8, w0, #0xff                                 
+  42834     cbnz     w8, #0x42e3c                                  
+  42838     ldr      x8, [x19]                                     
+  4283c     mov      x0, x19                                       
+  42840     mov      x1, x23                                       
+  42844     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  42848     blr      x8                                            
+  4284c     ldur     x1, [x29, #-0x90]                             
+  42850     cbnz     x1, #0x42870                                  
+  42854     adrp     x2, #0x17a000                                 
+  42858     sub      x1, x29, #0x90                                
+  4285c     mov      x0, x19                                       
+  42860     add      x2, x2, #0x450                                   ; "java/lang/String"
+  42864     bl       #0xd190                                        ; _Z17d2c_resolve_class ['java/lang/String', 'java/lang/Byte', 'java/util/ArrayList', 'clear', '()V']
+  42868     tbnz     w0, #0, #0x42e3c                              
+  4286c     ldur     x1, [x29, #-0x90]                             
+  42870     ldr      x8, [x19]                                     
+  42874     mov      x0, x19                                       
+  42878     ldr      x8, [x8, #0xd8]                                ; JNI AllocObject
+  4287c     blr      x8                                            
+  42880     ldr      x8, [x19]                                     
+  42884     mov      x25, x0                                       
+  42888     mov      x0, x19                                       
+  4288c     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  42890     blr      x8                                            
+  42894     and      w8, w0, #0xff                                 
+  42898     cbnz     w8, #0x42e3c                                  
+  4289c     cbz      x25, #0x43878                                 
+  428a0     ldr      x2, [sp, #0x58]                               
+  428a4     cbnz     x2, #0x428dc                                  
+  428a8     adrp     x4, #0x17a000                                 
+  428ac     adrp     x5, #0x17a000                                 
+  428b0     adrp     x6, #0x17a000                                 
+  428b4     sub      x1, x29, #0x90                                
+  428b8     add      x2, sp, #0x58                                 
+  428bc     mov      x0, x19                                       
+  428c0     mov      w3, wzr                                       
+  428c4     add      x4, x4, #0x450                                   ; "java/lang/String"
+  428c8     add      x5, x5, #0x464                                   ; "<init>"
+  428cc     add      x6, x6, #0x470                                   ; "([BLjava/lang/String;)V"
+  428d0     bl       #0xd390                                        ; _Z18d2c_resolve_method ['java/lang/String', 'java/lang/Byte', 'java/lang/String', '<init>', '([BLjava/lang/String;)V']
+  428d4     tbnz     w0, #0, #0x42e3c                              
+  428d8     ldr      x2, [sp, #0x58]                               
+  428dc     ldr      x8, [sp, #8]                                  
+  428e0     stur     x20, [x29, #-0x68]                            
+  428e4     sub      x3, x29, #0x68                                
+  428e8     mov      x0, x19                                       
+  428ec     stur     x8, [x29, #-0x60]                             
+  428f0     ldr      x8, [x19]                                     
+  428f4     mov      x1, x25                                       
+  428f8     ldr      x8, [x8, #0x1f8]                               ; JNI CallVoidMethodA
+  428fc     blr      x8                                            
+  42900     ldr      x8, [x19]                                     
+  42904     mov      x0, x19                                       
+  42908     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  4290c     blr      x8                                            
+  42910     and      w8, w0, #0xff                                 
+  42914     cbnz     w8, #0x42e3c                                  
+  42918     ldr      x2, [sp, #0xb8]                               
+  4291c     cbnz     x2, #0x42954                                  
+  42920     adrp     x4, #0x17a000                                 
+  42924     adrp     x5, #0x17a000                                 
+  42928     adrp     x6, #0x17a000                                 
+  4292c     sub      x1, x29, #0x70                                
+  42930     add      x2, sp, #0xb8                                 
+  42934     mov      x0, x19                                       
+  42938     mov      w3, wzr                                       
+  4293c     add      x4, x4, #0x2a8                                   ; "c/c/a/r3"
+  42940     add      x5, x5, #0x488                                
+  42944     add      x6, x6, #0x490                                   ; "Landroid/os/Handler;"
+  42948     bl       #0xd160                                        ; _Z17d2c_resolve_field ['java/lang/String', 'java/lang/Byte', 'c/c/a/r3', 'j', 'Landroid/os/Handler;']
+  4294c     tbnz     w0, #0, #0x42e3c                              
+  42950     ldr      x2, [sp, #0xb8]                               
+  42954     ldr      x8, [x19]                                     
+  42958     mov      x0, x19                                       
+  4295c     mov      x1, x21                                       
+  42960     ldr      x8, [x8, #0x2f8]                               ; JNI GetObjectField
+  42964     blr      x8                                            
+  42968     ldr      x8, [x19]                                     
+  4296c     mov      x23, x0                                       
+  42970     mov      x0, x19                                       
+  42974     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  42978     blr      x8                                            
+  4297c     and      w8, w0, #0xff                                 
+  42980     cbnz     w8, #0x42e3c                                  
+  42984     cbz      x20, #0x4299c                                 
+  42988     ldr      x8, [x19]                                     
+  4298c     mov      x0, x19                                       
+  42990     mov      x1, x20                                       
+  42994     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  42998     blr      x8                                            
+  4299c     cbz      x23, #0x42e20                                 
+  429a0     ldr      x2, [sp, #0x50]                               
+  429a4     cbnz     x2, #0x429dc                                  
+  429a8     adrp     x4, #0x17a000                                 
+  429ac     adrp     x5, #0x17a000                                 
+  429b0     adrp     x6, #0x17a000                                 
+  429b4     sub      x1, x29, #0x98                                
+  429b8     add      x2, sp, #0x50                                 
+  429bc     mov      x0, x19                                       
+  429c0     mov      w3, wzr                                       
+  429c4     add      x4, x4, #0x4b0                                   ; "android/os/Handler"
+  429c8     add      x5, x5, #0x4c4                                   ; "obtainMessage"
+  429cc     add      x6, x6, #0x4e0                                   ; "()Landroid/os/Message;"
+  429d0     bl       #0xd390                                        ; _Z18d2c_resolve_method ['java/lang/String', 'java/lang/Byte', 'android/os/Handler', 'obtainMessage', '()Landroid/os/Message;']
+  429d4     tbnz     w0, #0, #0x43894                              
+  429d8     ldr      x2, [sp, #0x50]                               
+  429dc     ldr      x8, [x19]                                     
+  429e0     sub      x3, x29, #0x68                                
+  429e4     mov      x0, x19                                       
+  429e8     mov      x1, x23                                       
+  429ec     ldr      x8, [x8, #0x120]                               ; JNI CallObjectMethodA
+  429f0     blr      x8                                            
+  429f4     ldr      x8, [x19]                                     
+  429f8     mov      x20, x0                                       
+  429fc     mov      x0, x19                                       
+  42a00     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  42a04     blr      x8                                            
+  42a08     and      w8, w0, #0xff                                 
+  42a0c     cbnz     w8, #0x43708                                  
+  42a10     ldr      x8, [x19]                                     
+  42a14     mov      x0, x19                                       
+  42a18     mov      x1, x23                                       
+  42a1c     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  42a20     blr      x8                                            
+  42a24     cbz      x20, #0x43878                                 
+  42a28     ldr      x2, [sp, #0xb0]                               
+  42a2c     cbnz     x2, #0x42a64                                  
+  42a30     adrp     x4, #0x17a000                                 
+  42a34     adrp     x5, #0x17a000                                 
+  42a38     adrp     x6, #0x17a000                                 
+  42a3c     sub      x1, x29, #0xa0                                
+  42a40     add      x2, sp, #0xb0                                 
+  42a44     mov      x0, x19                                       
+  42a48     mov      w3, wzr                                       
+  42a4c     add      x4, x4, #0x500                                   ; "android/os/Message"
+  42a50     add      x5, x5, #0x514                                   ; "what"
+  42a54     add      x6, x6, #0x51c                                
+  42a58     bl       #0xd160                                        ; _Z17d2c_resolve_field ['java/lang/String', 'java/lang/Byte', 'android/os/Message', 'what', 'I']
+  42a5c     tbnz     w0, #0, #0x42e3c                              
+  42a60     ldr      x2, [sp, #0xb0]                               
+  42a64     ldr      x8, [x19]                                     
+  42a68     mov      w3, #1                                        
+  42a6c     mov      x0, x19                                       
+  42a70     mov      x1, x20                                       
+  42a74     ldr      x8, [x8, #0x368]                               ; JNI SetIntField
+  42a78     blr      x8                                            
+  42a7c     ldr      x8, [x19]                                     
+  42a80     mov      x0, x19                                       
+  42a84     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  42a88     blr      x8                                            
+  42a8c     and      w8, w0, #0xff                                 
+  42a90     cbnz     w8, #0x42e3c                                  
+  42a94     ldr      x2, [sp, #0xa8]                               
+  42a98     cbnz     x2, #0x42ad0                                  
+  42a9c     adrp     x4, #0x17a000                                 
+  42aa0     adrp     x5, #0x17a000                                 
+  42aa4     adrp     x6, #0x17a000                                 
+  42aa8     sub      x1, x29, #0xa0                                
+  42aac     add      x2, sp, #0xa8                                 
+  42ab0     mov      x0, x19                                       
+  42ab4     mov      w3, wzr                                       
+  42ab8     add      x4, x4, #0x500                                   ; "android/os/Message"
+  42abc     add      x5, x5, #0x520                                   ; "obj"
+  42ac0     add      x6, x6, #0x530                                   ; "Ljava/lang/Object;"
+  42ac4     bl       #0xd160                                        ; _Z17d2c_resolve_field ['java/lang/String', 'java/lang/Byte', 'android/os/Message', 'obj', 'Ljava/lang/Object;']
+  42ac8     tbnz     w0, #0, #0x42e3c                              
+  42acc     ldr      x2, [sp, #0xa8]                               
+  42ad0     ldr      x8, [x19]                                     
+  42ad4     mov      x0, x19                                       
+  42ad8     mov      x1, x20                                       
+  42adc     mov      x3, x25                                       
+  42ae0     ldr      x8, [x8, #0x340]                               ; JNI SetObjectField
+  42ae4     blr      x8                                            
+  42ae8     ldr      x8, [x19]                                     
+  42aec     mov      x0, x19                                       
+  42af0     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  42af4     blr      x8                                            
+  42af8     and      w8, w0, #0xff                                 
+  42afc     cbnz     w8, #0x42e3c                                  
+  42b00     ldr      x2, [sp, #0xb8]                               
+  42b04     cbnz     x2, #0x42b3c                                  
+  42b08     adrp     x4, #0x17a000                                 
+  42b0c     adrp     x5, #0x17a000                                 
+  42b10     adrp     x6, #0x17a000                                 
+  42b14     sub      x1, x29, #0x70                                
+  42b18     add      x2, sp, #0xb8                                 
+  42b1c     mov      x0, x19                                       
+  42b20     mov      w3, wzr                                       
+  42b24     add      x4, x4, #0x2a8                                   ; "c/c/a/r3"
+  42b28     add      x5, x5, #0x488                                
+  42b2c     add      x6, x6, #0x490                                   ; "Landroid/os/Handler;"
+  42b30     bl       #0xd160                                        ; _Z17d2c_resolve_field ['java/lang/String', 'java/lang/Byte', 'c/c/a/r3', 'j', 'Landroid/os/Handler;']
+  42b34     tbnz     w0, #0, #0x42e3c                              
+  42b38     ldr      x2, [sp, #0xb8]                               
+  42b3c     ldr      x8, [x19]                                     
+  42b40     mov      x0, x19                                       
+  42b44     mov      x1, x21                                       
+  42b48     ldr      x8, [x8, #0x2f8]                               ; JNI GetObjectField
+  42b4c     blr      x8                                            
+  42b50     ldr      x8, [x19]                                     
+  42b54     mov      x27, x0                                       
+  42b58     mov      x0, x19                                       
+  42b5c     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  42b60     blr      x8                                            
+  42b64     and      w8, w0, #0xff                                 
+  42b68     cbnz     w8, #0x42e3c                                  
+  42b6c     ldr      x8, [x19]                                     
+  42b70     mov      x0, x19                                       
+  42b74     mov      x1, x25                                       
+  42b78     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  42b7c     blr      x8                                            
+  42b80     cbz      x27, #0x43878                                 
+  42b84     ldr      x2, [sp, #0x48]                               
+  42b88     cbnz     x2, #0x42bc0                                  
+  42b8c     adrp     x4, #0x17a000                                 
+  42b90     adrp     x5, #0x17a000                                 
+  42b94     adrp     x6, #0x17a000                                 
+  42b98     sub      x1, x29, #0x98                                
+  42b9c     add      x2, sp, #0x48                                 
+  42ba0     mov      x0, x19                                       
+  42ba4     mov      w3, wzr                                       
+  42ba8     add      x4, x4, #0x4b0                                   ; "android/os/Handler"
+  42bac     add      x5, x5, #0x544                                   ; "sendMessage"
+  42bb0     add      x6, x6, #0x550                                   ; "(Landroid/os/Message;)Z"
+  42bb4     bl       #0xd390                                        ; _Z18d2c_resolve_method ['java/lang/String', 'java/lang/Byte', 'android/os/Handler', 'sendMessage', '(Landroid/os/Message;)Z']
+  42bb8     tbnz     w0, #0, #0x42e3c                              
+  42bbc     ldr      x2, [sp, #0x48]                               
+  42bc0     stur     x20, [x29, #-0x68]                            
+  42bc4     ldr      x8, [x19]                                     
+  42bc8     sub      x3, x29, #0x68                                
+  42bcc     mov      x0, x19                                       
+  42bd0     mov      x1, x27                                       
+  42bd4     ldr      x8, [x8, #0x138]                               ; JNI CallBooleanMethodA
+  42bd8     blr      x8                                            
+  42bdc     ldr      x8, [x19]                                     
+  42be0     mov      x0, x19                                       
+  42be4     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  42be8     blr      x8                                            
+  42bec     and      w8, w0, #0xff                                 
+  42bf0     cbz      w8, #0x41d20                                  
+  42bf4     b        #0x42e3c                                      
+L_42bf8:
+  42bf8     str      xzr, [sp, #0x20]                              
+  42bfc     mov      x26, xzr                                      
+  42c00     ldr      x2, [sp, #0xa0]                               
+  42c04     cbnz     x2, #0x42c3c                                  
+  42c08     adrp     x4, #0x17a000                                 
+  42c0c     adrp     x5, #0x17a000                                 
+  42c10     adrp     x6, #0x17a000                                 
+  42c14     add      x4, x4, #0x2a8                                   ; "c/c/a/r3"
+  42c18     add      x5, x5, #0x568                                
+  42c1c     add      x6, x6, #0x2c0                                   ; "Ljava/io/DataInputStream;"
+  42c20     sub      x1, x29, #0x70                                
+  42c24     add      x2, sp, #0xa0                                 
+  42c28     mov      x0, x19                                       
+  42c2c     mov      w3, wzr                                       
+  42c30     bl       #0xd160                                        ; _Z17d2c_resolve_field ['java/lang/String', 'java/lang/Byte', 'c/c/a/r3', 'd', 'Ljava/io/DataInputStream;']
+  42c34     tbnz     w0, #0, #0x42e3c                              
+  42c38     ldr      x2, [sp, #0xa0]                               
+  42c3c     ldr      x8, [x19]                                     
+  42c40     mov      x0, x19                                       
+  42c44     mov      x1, x21                                       
+  42c48     ldr      x8, [x8, #0x2f8]                               ; JNI GetObjectField
+  42c4c     blr      x8                                            
+  42c50     ldr      x8, [x19]                                     
+  42c54     mov      x22, x0                                       
+  42c58     mov      x0, x19                                       
+  42c5c     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  42c60     blr      x8                                            
+  42c64     and      w8, w0, #0xff                                 
+  42c68     cbnz     w8, #0x42e3c                                  
+  42c6c     cbz      x20, #0x42c84                                 
+  42c70     ldr      x8, [x19]                                     
+  42c74     mov      x0, x19                                       
+  42c78     mov      x1, x20                                       
+  42c7c     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  42c80     blr      x8                                            
+  42c84     cbz      x22, #0x42e20                                 
+  42c88     ldr      x2, [sp, #0x98]                               
+  42c8c     cbnz     x2, #0x42d08                                  
+  42c90     adrp     x4, #0x17a000                                 
+  42c94     adrp     x5, #0x17a000                                 
+  42c98     adrp     x6, #0x17a000                                 
+  42c9c     add      x4, x4, #0x2e0                                   ; "java/io/DataInputStream"
+  42ca0     add      x5, x5, #0x2f8                                   ; "available"
+  42ca4     add      x6, x6, #0x304                                   ; "()I"
+  42ca8     sub      x1, x29, #0x78                                
+  42cac     add      x2, sp, #0x98                                 
+  42cb0     mov      x0, x19                                       
+  42cb4     mov      w3, wzr                                       
+  42cb8     bl       #0xd390                                        ; _Z18d2c_resolve_method ['java/lang/String', 'java/lang/Byte', 'java/io/DataInputStream', 'available', '()I']
+  42cbc     tbz      w0, #0, #0x42d04                              
+  42cc0     mov      x20, x22                                      
+  42cc4     b        #0x42e3c                                      
+L_42cc8:
+  42cc8     ldp      x25, x1, [sp, #8]                             
+  42ccc     cbz      x1, #0x42ce0                                  
+  42cd0     ldr      x8, [x19]                                     
+  42cd4     mov      x0, x19                                       
+  42cd8     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  42cdc     blr      x8                                            
+  42ce0     ldr      x8, [x19]                                     
+  42ce4     mov      x0, x19                                       
+  42ce8     mov      x1, x20                                       
+  42cec     ldr      x8, [x8, #0xc8]                                ; JNI NewLocalRef
+  42cf0     blr      x8                                            
+  42cf4     mov      x27, x0                                       
+  42cf8     ldr      x2, [sp, #0xa0]                               
+  42cfc     cbnz     x2, #0x42c3c                                  
+  42d00     b        #0x42c08                                      
+  42d04     ldr      x2, [sp, #0x98]                               
+  42d08     ldr      x8, [x19]                                     
+  42d0c     sub      x3, x29, #0x68                                
+  42d10     mov      x0, x19                                       
+  42d14     mov      x1, x22                                       
+  42d18     ldr      x8, [x8, #0x198]                               ; JNI CallIntMethodA
+  42d1c     blr      x8                                            
+  42d20     ldr      x8, [x19]                                     
+  42d24     mov      w20, w0                                       
+  42d28     mov      x0, x19                                       
+  42d2c     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  42d30     blr      x8                                            
+  42d34     and      w8, w0, #0xff                                 
+  42d38     cbz      w8, #0x42d44                                  
+  42d3c     mov      x20, x22                                      
+  42d40     b        #0x42e3c                                      
+  42d44     cmp      w20, #1                                       
+  42d48     b.lt     #0x42f40                                         -> L_42f40
+  42d4c     ldr      x2, [sp, #0xb8]                               
+  42d50     cbnz     x2, #0x42d90                                  
+  42d54     adrp     x4, #0x17a000                                 
+  42d58     adrp     x5, #0x17a000                                 
+  42d5c     adrp     x6, #0x17a000                                 
+  42d60     add      x4, x4, #0x2a8                                   ; "c/c/a/r3"
+  42d64     add      x5, x5, #0x488                                
+  42d68     add      x6, x6, #0x490                                   ; "Landroid/os/Handler;"
+  42d6c     sub      x1, x29, #0x70                                
+  42d70     add      x2, sp, #0xb8                                 
+  42d74     mov      x0, x19                                       
+  42d78     mov      w3, wzr                                       
+  42d7c     bl       #0xd160                                        ; _Z17d2c_resolve_field ['java/lang/String', 'java/lang/Byte', 'c/c/a/r3', 'j', 'Landroid/os/Handler;']
+  42d80     tbz      w0, #0, #0x42d8c                              
+  42d84     mov      x20, x22                                      
+  42d88     b        #0x42e3c                                      
+  42d8c     ldr      x2, [sp, #0xb8]                               
+  42d90     ldr      x8, [x19]                                     
+  42d94     mov      x0, x19                                       
+  42d98     mov      x1, x21                                       
+  42d9c     ldr      x8, [x8, #0x2f8]                               ; JNI GetObjectField
+  42da0     blr      x8                                            
+  42da4     ldr      x8, [x19]                                     
+  42da8     mov      x23, x0                                       
+  42dac     mov      x0, x19                                       
+  42db0     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  42db4     blr      x8                                            
+  42db8     and      w8, w0, #0xff                                 
+  42dbc     cbz      w8, #0x42dc8                                  
+  42dc0     mov      x20, x22                                      
+  42dc4     b        #0x42e3c                                      
+  42dc8     ldr      x8, [x19]                                     
+  42dcc     mov      x0, x19                                       
+  42dd0     mov      x1, x22                                       
+  42dd4     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  42dd8     blr      x8                                            
+  42ddc     cbz      x23, #0x42e20                                 
+  42de0     ldr      x2, [sp, #0x50]                               
+  42de4     cbnz     x2, #0x42f78                                  
+  42de8     adrp     x4, #0x17a000                                 
+  42dec     adrp     x5, #0x17a000                                 
+  42df0     adrp     x6, #0x17a000                                 
+  42df4     add      x4, x4, #0x4b0                                   ; "android/os/Handler"
+  42df8     add      x5, x5, #0x4c4                                   ; "obtainMessage"
+  42dfc     add      x6, x6, #0x4e0                                   ; "()Landroid/os/Message;"
+  42e00     sub      x1, x29, #0x98                                
+  42e04     add      x2, sp, #0x50                                 
+  42e08     mov      x0, x19                                       
+  42e0c     mov      w3, wzr                                       
+  42e10     bl       #0xd390                                        ; _Z18d2c_resolve_method ['java/lang/String', 'java/lang/Byte', 'android/os/Handler', 'obtainMessage', '()Landroid/os/Message;']
+  42e14     tbz      w0, #0, #0x42f74                              
+  42e18     mov      x20, x23                                      
+  42e1c     b        #0x42e3c                                      
+  42e20     adrp     x1, #0x17a000                                 
+  42e24     adrp     x2, #0x17a000                                 
+  42e28     add      x1, x1, #0x270                                   ; "java/lang/NullPointerException"
+  42e2c     add      x2, x2, #0x290                                   ; "NullPointerException"
+  42e30     mov      x0, x19                                       
+  42e34     bl       #0xd6f0                                        ; _Z19d2c_throw_exception ['NullPointerException', 'java/lang/Byte', 'android/os/Handler', 'obtainMessage', '()Landroid/os/Message;']
+  42e38     mov      x20, xzr                                      
+  42e3c     ldr      x8, [x19]                                     
+  42e40     mov      x0, x19                                       
+  42e44     ldr      x8, [x8, #0x78]                                ; JNI ExceptionOccurred
+  42e48     blr      x8                                            
+  42e4c     ldr      x8, [x19]                                     
+  42e50     mov      x21, x0                                       
+  42e54     mov      x0, x19                                       
+  42e58     ldr      x8, [x8, #0x88]                                ; JNI ExceptionClear
+  42e5c     blr      x8                                            
+  42e60     adrp     x2, #0x17a000                                 
+  42e64     add      x2, x2, #0x5f0                                   ; "java/io/IOException"
+  42e68     mov      x0, x19                                       
+  42e6c     mov      x1, x21                                       
+  42e70     bl       #0xd680                                        ; _Z18d2c_is_instance_of ['java/io/IOException', 'java/lang/Byte', 'android/os/Handler', 'obtainMessage', '()Landroid/os/Message;']
+  42e74     tbz      w0, #0, #0x42efc                              
+  42e78     cbz      x20, #0x42e90                                 
+  42e7c     ldr      x8, [x19]                                     
+  42e80     mov      x0, x19                                       
+  42e84     mov      x1, x20                                       
+  42e88     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  42e8c     blr      x8                                            
+  42e90     cbz      x21, #0x42f28                                 
+  42e94     ldr      x2, [sp, #0x28]                               
+  42e98     cbnz     x2, #0x42ed0                                  
+  42e9c     adrp     x4, #0x17a000                                 
+  42ea0     adrp     x5, #0x17a000                                 
+  42ea4     adrp     x6, #0x17a000                                 
+  42ea8     add      x4, x4, #0x5f0                                   ; "java/io/IOException"
+  42eac     add      x5, x5, #0x610                                   ; "printStackTrace"
+  42eb0     add      x6, x6, #0x440                                   ; "()V"
+  42eb4     sub      x1, x29, #0xb0                                
+  42eb8     add      x2, sp, #0x28                                 
+  42ebc     mov      x0, x19                                       
+  42ec0     mov      w3, wzr                                       
+  42ec4     bl       #0xd390                                        ; _Z18d2c_resolve_method ['java/io/IOException', 'java/lang/Byte', 'java/io/IOException', 'printStackTrace', '()V']
+  42ec8     tbnz     w0, #0, #0x42f40                              
+  42ecc     ldr      x2, [sp, #0x28]                               
+  42ed0     ldr      x8, [x19]                                     
+  42ed4     sub      x3, x29, #0x68                                
+  42ed8     mov      x0, x19                                       
+  42edc     mov      x1, x21                                       
+  42ee0     ldr      x8, [x8, #0x1f8]                               ; JNI CallVoidMethodA
+  42ee4     blr      x8                                            
+  42ee8     ldr      x8, [x19]                                     
+  42eec     mov      x0, x19                                       
+  42ef0     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  42ef4     blr      x8                                            
+  42ef8     b        #0x42f40                                      
+  42efc     ldr      x8, [x19]                                     
+  42f00     mov      x0, x19                                       
+  42f04     mov      x1, x21                                       
+  42f08     ldr      x8, [x8, #0x68]                                ; JNI Throw
+  42f0c     blr      x8                                            
+  42f10     ldr      x8, [x19]                                     
+  42f14     mov      x0, x19                                       
+  42f18     mov      x1, x21                                       
+  42f1c     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  42f20     blr      x8                                            
+  42f24     b        #0x42f40                                      
+  42f28     adrp     x1, #0x17a000                                 
+  42f2c     adrp     x2, #0x17a000                                 
+  42f30     add      x1, x1, #0x270                                   ; "java/lang/NullPointerException"
+  42f34     add      x2, x2, #0x290                                   ; "NullPointerException"
+  42f38     mov      x0, x19                                       
+  42f3c     bl       #0xd6f0                                        ; _Z19d2c_throw_exception ['NullPointerException', 'java/lang/Byte', 'java/io/IOException', 'printStackTrace', '()V']
+L_42f40:
+  42f40     mrs      x8, tpidr_el0                                 
+  42f44     ldr      x8, [x8, #0x28]                               
+  42f48     ldur     x9, [x29, #-0x58]                             
+  42f4c     cmp      x8, x9                                        
+  42f50     b.ne     #0x43704                                         -> L_43704
+  42f54     ldp      x29, x30, [sp, #0x180]                        
+  42f58     ldp      x20, x19, [sp, #0x170]                        
+  42f5c     ldp      x22, x21, [sp, #0x160]                        
+  42f60     ldp      x24, x23, [sp, #0x150]                        
+  42f64     ldp      x26, x25, [sp, #0x140]                        
+  42f68     ldp      x28, x27, [sp, #0x130]                        
+  42f6c     add      sp, sp, #0x190                                
+  42f70     ret                                                    
+  42f74     ldr      x2, [sp, #0x50]                               
+  42f78     ldr      x8, [x19]                                     
+  42f7c     sub      x3, x29, #0x68                                
+  42f80     mov      x0, x19                                       
+  42f84     mov      x1, x23                                       
+  42f88     ldr      x8, [x8, #0x120]                               ; JNI CallObjectMethodA
+  42f8c     blr      x8                                            
+  42f90     ldr      x8, [x19]                                     
+  42f94     mov      x20, x0                                       
+  42f98     mov      x0, x19                                       
+  42f9c     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  42fa0     blr      x8                                            
+  42fa4     and      w8, w0, #0xff                                 
+  42fa8     cbz      w8, #0x42fb4                                  
+  42fac     mov      x20, x23                                      
+  42fb0     b        #0x42e3c                                      
+  42fb4     ldr      x8, [x19]                                     
+  42fb8     mov      x0, x19                                       
+  42fbc     mov      x1, x23                                       
+  42fc0     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  42fc4     blr      x8                                            
+  42fc8     cbz      x20, #0x43878                                 
+  42fcc     ldr      x2, [sp, #0xb0]                               
+  42fd0     cbnz     x2, #0x43008                                  
+  42fd4     adrp     x4, #0x17a000                                 
+  42fd8     adrp     x5, #0x17a000                                 
+  42fdc     adrp     x6, #0x17a000                                 
+  42fe0     add      x4, x4, #0x500                                   ; "android/os/Message"
+  42fe4     add      x5, x5, #0x514                                   ; "what"
+  42fe8     add      x6, x6, #0x51c                                
+  42fec     sub      x1, x29, #0xa0                                
+  42ff0     add      x2, sp, #0xb0                                 
+  42ff4     mov      x0, x19                                       
+  42ff8     mov      w3, wzr                                       
+  42ffc     bl       #0xd160                                        ; _Z17d2c_resolve_field ['NullPointerException', 'java/lang/Byte', 'android/os/Message', 'what', 'I']
+  43000     tbnz     w0, #0, #0x42e3c                              
+  43004     ldr      x2, [sp, #0xb0]                               
+  43008     ldr      x8, [x19]                                     
+  4300c     mov      w3, #2                                        
+  43010     mov      x0, x19                                       
+  43014     mov      x1, x20                                       
+  43018     ldr      x8, [x8, #0x368]                               ; JNI SetIntField
+  4301c     blr      x8                                            
+  43020     ldr      x8, [x19]                                     
+  43024     mov      x0, x19                                       
+  43028     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  4302c     blr      x8                                            
+  43030     and      w8, w0, #0xff                                 
+  43034     cbnz     w8, #0x42e3c                                  
+  43038     adrp     x22, #0x17a000                                
+  4303c     adrp     x28, #0x17a000                                
+  43040     add      x22, x22, #0x2c0                                 ; "Ljava/io/DataInputStream;"
+  43044     add      x28, x28, #0x570                                 ; "java/lang/StringBuilder"
+  43048     ldr      x2, [sp, #0xa0]                               
+  4304c     cbnz     x2, #0x430a0                                  
+  43050     adrp     x4, #0x17a000                                 
+  43054     adrp     x5, #0x17a000                                 
+  43058     sub      x1, x29, #0x70                                
+  4305c     add      x2, sp, #0xa0                                 
+  43060     mov      x0, x19                                       
+  43064     mov      w3, wzr                                       
+  43068     add      x4, x4, #0x2a8                                   ; "c/c/a/r3"
+  4306c     add      x5, x5, #0x568                                
+  43070     mov      x6, x22                                       
+  43074     bl       #0xd160                                        ; _Z17d2c_resolve_field ['NullPointerException', 'java/lang/Byte', 'c/c/a/r3', 'd', 'I']
+  43078     tbnz     w0, #0, #0x42e3c                              
+  4307c     ldr      x2, [sp, #0xa0]                               
+  43080     b        #0x430a0                                      
+  43084     ldr      x8, [x19]                                     
+  43088     mov      x0, x19                                       
+  4308c     mov      x1, x24                                       
+  43090     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  43094     blr      x8                                            
+  43098     ldr      x2, [sp, #0xa0]                               
+  4309c     cbz      x2, #0x43050                                  
+  430a0     ldr      x8, [x19]                                     
+  430a4     mov      x0, x19                                       
+  430a8     mov      x1, x21                                       
+  430ac     ldr      x8, [x8, #0x2f8]                               ; JNI GetObjectField
+  430b0     blr      x8                                            
+  430b4     ldr      x8, [x19]                                     
+  430b8     mov      x23, x0                                       
+  430bc     mov      x0, x19                                       
+  430c0     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  430c4     blr      x8                                            
+  430c8     and      w8, w0, #0xff                                 
+  430cc     cbnz     w8, #0x42e3c                                  
+  430d0     cbz      x26, #0x430e8                                 
+  430d4     ldr      x8, [x19]                                     
+  430d8     mov      x0, x19                                       
+  430dc     mov      x1, x26                                       
+  430e0     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  430e4     blr      x8                                            
+  430e8     cbz      x23, #0x43878                                 
+  430ec     ldr      x2, [sp, #0x98]                               
+  430f0     cbnz     x2, #0x43128                                  
+  430f4     adrp     x4, #0x17a000                                 
+  430f8     adrp     x5, #0x17a000                                 
+  430fc     adrp     x6, #0x17a000                                 
+  43100     sub      x1, x29, #0x78                                
+  43104     add      x2, sp, #0x98                                 
+  43108     mov      x0, x19                                       
+  4310c     mov      w3, wzr                                       
+  43110     add      x4, x4, #0x2e0                                   ; "java/io/DataInputStream"
+  43114     add      x5, x5, #0x2f8                                   ; "available"
+  43118     add      x6, x6, #0x304                                   ; "()I"
+  4311c     bl       #0xd390                                        ; _Z18d2c_resolve_method ['NullPointerException', 'java/lang/Byte', 'java/io/DataInputStream', 'available', '()I']
+  43120     tbnz     w0, #0, #0x42e3c                              
+  43124     ldr      x2, [sp, #0x98]                               
+  43128     ldr      x8, [x19]                                     
+  4312c     sub      x3, x29, #0x68                                
+  43130     mov      x0, x19                                       
+  43134     mov      x1, x23                                       
+  43138     ldr      x8, [x8, #0x198]                               ; JNI CallIntMethodA
+  4313c     blr      x8                                            
+  43140     ldr      x8, [x19]                                     
+  43144     mov      w24, w0                                       
+  43148     mov      x0, x19                                       
+  4314c     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  43150     blr      x8                                            
+  43154     and      w8, w0, #0xff                                 
+  43158     cbnz     w8, #0x42e3c                                  
+  4315c     cmp      w24, #1                                       
+  43160     b.lt     #0x43710                                         -> L_43710
+  43164     ldr      x2, [sp, #0xa0]                               
+  43168     cbnz     x2, #0x4319c                                  
+  4316c     adrp     x4, #0x17a000                                 
+  43170     adrp     x5, #0x17a000                                 
+  43174     sub      x1, x29, #0x70                                
+  43178     add      x2, sp, #0xa0                                 
+  4317c     mov      x0, x19                                       
+  43180     mov      w3, wzr                                       
+  43184     add      x4, x4, #0x2a8                                   ; "c/c/a/r3"
+  43188     add      x5, x5, #0x568                                
+  4318c     mov      x6, x22                                       
+  43190     bl       #0xd160                                        ; _Z17d2c_resolve_field ['NullPointerException', 'java/lang/Byte', 'c/c/a/r3', 'd', '()I']
+  43194     tbnz     w0, #0, #0x42e3c                              
+  43198     ldr      x2, [sp, #0xa0]                               
+  4319c     ldr      x8, [x19]                                     
+  431a0     mov      x0, x19                                       
+  431a4     mov      x1, x21                                       
+  431a8     ldr      x8, [x8, #0x2f8]                               ; JNI GetObjectField
+  431ac     blr      x8                                            
+  431b0     ldr      x8, [x19]                                     
+  431b4     mov      x24, x0                                       
+  431b8     mov      x0, x19                                       
+  431bc     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  431c0     blr      x8                                            
+  431c4     and      w8, w0, #0xff                                 
+  431c8     cbnz     w8, #0x42e3c                                  
+  431cc     ldr      x8, [x19]                                     
+  431d0     mov      x0, x19                                       
+  431d4     mov      x1, x23                                       
+  431d8     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  431dc     blr      x8                                            
+  431e0     cbz      x24, #0x43878                                 
+  431e4     ldr      x2, [sp, #0x98]                               
+  431e8     cbnz     x2, #0x43220                                  
+  431ec     adrp     x4, #0x17a000                                 
+  431f0     adrp     x5, #0x17a000                                 
+  431f4     adrp     x6, #0x17a000                                 
+  431f8     sub      x1, x29, #0x78                                
+  431fc     add      x2, sp, #0x98                                 
+  43200     mov      x0, x19                                       
+  43204     mov      w3, wzr                                       
+  43208     add      x4, x4, #0x2e0                                   ; "java/io/DataInputStream"
+  4320c     add      x5, x5, #0x2f8                                   ; "available"
+  43210     add      x6, x6, #0x304                                   ; "()I"
+  43214     bl       #0xd390                                        ; _Z18d2c_resolve_method ['NullPointerException', 'java/lang/Byte', 'java/io/DataInputStream', 'available', '()I']
+  43218     tbnz     w0, #0, #0x42e3c                              
+  4321c     ldr      x2, [sp, #0x98]                               
+  43220     ldr      x8, [x19]                                     
+  43224     sub      x3, x29, #0x68                                
+  43228     mov      x0, x19                                       
+  4322c     mov      x1, x24                                       
+  43230     ldr      x8, [x8, #0x198]                               ; JNI CallIntMethodA
+  43234     blr      x8                                            
+  43238     ldr      x8, [x19]                                     
+  4323c     mov      w23, w0                                       
+  43240     mov      x0, x19                                       
+  43244     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  43248     blr      x8                                            
+  4324c     and      w8, w0, #0xff                                 
+  43250     cbnz     w8, #0x42e3c                                  
+  43254     tbnz     w23, #0x1f, #0x436c0                          
+  43258     ldr      x8, [x19]                                     
+  4325c     mov      x0, x19                                       
+  43260     mov      x1, x24                                       
+  43264     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  43268     blr      x8                                            
+  4326c     ldr      x8, [x19]                                     
+  43270     mov      x0, x19                                       
+  43274     mov      w1, w23                                       
+  43278     ldr      x8, [x8, #0x580]                               ; JNI NewByteArray
+  4327c     blr      x8                                            
+  43280     ldr      x8, [x19]                                     
+  43284     mov      x26, x0                                       
+  43288     mov      x0, x19                                       
+  4328c     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  43290     blr      x8                                            
+  43294     and      w8, w0, #0xff                                 
+  43298     cbnz     w8, #0x42e3c                                  
+  4329c     ldr      x2, [sp, #0xa0]                               
+  432a0     cbnz     x2, #0x432d4                                  
+  432a4     adrp     x4, #0x17a000                                 
+  432a8     adrp     x5, #0x17a000                                 
+  432ac     sub      x1, x29, #0x70                                
+  432b0     add      x2, sp, #0xa0                                 
+  432b4     mov      x0, x19                                       
+  432b8     mov      w3, wzr                                       
+  432bc     add      x4, x4, #0x2a8                                   ; "c/c/a/r3"
+  432c0     add      x5, x5, #0x568                                
+  432c4     mov      x6, x22                                       
+  432c8     bl       #0xd160                                        ; _Z17d2c_resolve_field ['NullPointerException', 'java/lang/Byte', 'c/c/a/r3', 'd', '()I']
+  432cc     tbnz     w0, #0, #0x42e3c                              
+  432d0     ldr      x2, [sp, #0xa0]                               
+  432d4     ldr      x8, [x19]                                     
+  432d8     mov      x0, x19                                       
+  432dc     mov      x1, x21                                       
+  432e0     ldr      x8, [x8, #0x2f8]                               ; JNI GetObjectField
+  432e4     blr      x8                                            
+  432e8     ldr      x8, [x19]                                     
+  432ec     mov      x23, x0                                       
+  432f0     mov      x0, x19                                       
+  432f4     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  432f8     blr      x8                                            
+  432fc     and      w8, w0, #0xff                                 
+  43300     cbnz     w8, #0x42e3c                                  
+  43304     ldr      x8, [sp, #0x20]                               
+  43308     cbz      x8, #0x43320                                  
+  4330c     ldr      x8, [x19]                                     
+  43310     ldr      x1, [sp, #0x20]                               
+  43314     mov      x0, x19                                       
+  43318     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  4331c     blr      x8                                            
+  43320     cbz      x23, #0x43878                                 
+  43324     ldr      x2, [sp, #0x90]                               
+  43328     cbnz     x2, #0x43360                                  
+  4332c     adrp     x4, #0x17a000                                 
+  43330     adrp     x5, #0x17a000                                 
+  43334     adrp     x6, #0x17a000                                 
+  43338     sub      x1, x29, #0x78                                
+  4333c     add      x2, sp, #0x90                                 
+  43340     mov      x0, x19                                       
+  43344     mov      w3, wzr                                       
+  43348     add      x4, x4, #0x2e0                                   ; "java/io/DataInputStream"
+  4334c     add      x5, x5, #0x354                                   ; "read"
+  43350     add      x6, x6, #0x35c                                   ; "([B)I"
+  43354     bl       #0xd390                                        ; _Z18d2c_resolve_method ['NullPointerException', 'java/lang/Byte', 'java/io/DataInputStream', 'read', '([B)I']
+  43358     tbnz     w0, #0, #0x42e3c                              
+  4335c     ldr      x2, [sp, #0x90]                               
+  43360     stur     x26, [x29, #-0x68]                            
+  43364     ldr      x8, [x19]                                     
+  43368     sub      x3, x29, #0x68                                
+  4336c     mov      x0, x19                                       
+  43370     mov      x1, x23                                       
+  43374     ldr      x8, [x8, #0x198]                               ; JNI CallIntMethodA
+  43378     blr      x8                                            
+  4337c     ldr      x8, [x19]                                     
+  43380     mov      x0, x19                                       
+  43384     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  43388     blr      x8                                            
+  4338c     and      w8, w0, #0xff                                 
+  43390     cbnz     w8, #0x42e3c                                  
+  43394     ldr      x8, [x19]                                     
+  43398     mov      x0, x19                                       
+  4339c     mov      x1, x23                                       
+  433a0     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  433a4     blr      x8                                            
+  433a8     ldur     x1, [x29, #-0xa8]                             
+  433ac     cbnz     x1, #0x433c8                                  
+  433b0     sub      x1, x29, #0xa8                                
+  433b4     mov      x0, x19                                       
+  433b8     mov      x2, x28                                       
+  433bc     bl       #0xd190                                        ; _Z17d2c_resolve_class ['NullPointerException', 'java/lang/Byte', 'java/io/DataInputStream', 'read', '([B)I']
+  433c0     tbnz     w0, #0, #0x42e3c                              
+  433c4     ldur     x1, [x29, #-0xa8]                             
+  433c8     ldr      x8, [x19]                                     
+  433cc     mov      x0, x19                                       
+  433d0     ldr      x8, [x8, #0xd8]                                ; JNI AllocObject
+  433d4     blr      x8                                            
+  433d8     ldr      x8, [x19]                                     
+  433dc     ldr      x8, [x8, #0x720]                              
+  433e0     str      x0, [sp, #0x20]                               
+  433e4     mov      x0, x19                                       
+  433e8     blr      x8                                            
+  433ec     and      w8, w0, #0xff                                 
+  433f0     cbnz     w8, #0x42e3c                                  
+  433f4     ldr      x8, [sp, #0x20]                               
+  433f8     cbz      x8, #0x43878                                  
+  433fc     ldr      x2, [sp, #0x40]                               
+  43400     cbnz     x2, #0x43434                                  
+  43404     adrp     x5, #0x17a000                                 
+  43408     adrp     x6, #0x17a000                                 
+  4340c     sub      x1, x29, #0xa8                                
+  43410     add      x2, sp, #0x40                                 
+  43414     mov      x0, x19                                       
+  43418     mov      w3, wzr                                       
+  4341c     mov      x4, x28                                       
+  43420     add      x5, x5, #0x464                                   ; "<init>"
+  43424     add      x6, x6, #0x440                                   ; "()V"
+  43428     bl       #0xd390                                        ; _Z18d2c_resolve_method ['NullPointerException', 'java/lang/Byte', 'java/io/DataInputStream', '<init>', '()V']
+  4342c     tbnz     w0, #0, #0x42e3c                              
+  43430     ldr      x2, [sp, #0x40]                               
+  43434     ldr      x8, [x19]                                     
+  43438     ldr      x1, [sp, #0x20]                               
+  4343c     sub      x3, x29, #0x68                                
+  43440     mov      x0, x19                                       
+  43444     ldr      x8, [x8, #0x1f8]                               ; JNI CallVoidMethodA
+  43448     blr      x8                                            
+  4344c     ldr      x8, [x19]                                     
+  43450     mov      x0, x19                                       
+  43454     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  43458     blr      x8                                            
+  4345c     and      w8, w0, #0xff                                 
+  43460     cbnz     w8, #0x42e3c                                  
+  43464     ldr      x2, [sp, #0x38]                               
+  43468     cbnz     x2, #0x4349c                                  
+  4346c     adrp     x5, #0x17a000                                 
+  43470     adrp     x6, #0x17a000                                 
+  43474     sub      x1, x29, #0xa8                                
+  43478     add      x2, sp, #0x38                                 
+  4347c     mov      x0, x19                                       
+  43480     mov      w3, wzr                                       
+  43484     mov      x4, x28                                       
+  43488     add      x5, x5, #0x588                                   ; "append"
+  4348c     add      x6, x6, #0x590                                   ; "(Ljava/lang/String;)Ljava/lang/StringBuilder;"
+  43490     bl       #0xd390                                        ; _Z18d2c_resolve_method ['NullPointerException', 'java/lang/Byte', 'java/io/DataInputStream', 'append', '(Ljava/lang/String;)Ljava/lang/StringBuilder;']
+  43494     tbnz     w0, #0, #0x42e3c                              
+  43498     ldr      x2, [sp, #0x38]                               
+  4349c     stur     x27, [x29, #-0x68]                            
+  434a0     ldr      x8, [x19]                                     
+  434a4     ldr      x1, [sp, #0x20]                               
+  434a8     sub      x3, x29, #0x68                                
+  434ac     mov      x0, x19                                       
+  434b0     ldr      x8, [x8, #0x120]                               ; JNI CallObjectMethodA
+  434b4     blr      x8                                            
+  434b8     ldr      x8, [x19]                                     
+  434bc     mov      x23, x0                                       
+  434c0     mov      x0, x19                                       
+  434c4     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  434c8     blr      x8                                            
+  434cc     and      w8, w0, #0xff                                 
+  434d0     cbnz     w8, #0x42e3c                                  
+  434d4     cbz      x23, #0x434ec                                 
+  434d8     ldr      x8, [x19]                                     
+  434dc     mov      x0, x19                                       
+  434e0     mov      x1, x23                                       
+  434e4     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  434e8     blr      x8                                            
+  434ec     cbz      x27, #0x43504                                 
+  434f0     ldr      x8, [x19]                                     
+  434f4     mov      x0, x19                                       
+  434f8     mov      x1, x27                                       
+  434fc     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  43500     blr      x8                                            
+  43504     ldur     x1, [x29, #-0x90]                             
+  43508     cbnz     x1, #0x43528                                  
+  4350c     adrp     x2, #0x17a000                                 
+  43510     sub      x1, x29, #0x90                                
+  43514     mov      x0, x19                                       
+  43518     add      x2, x2, #0x450                                   ; "java/lang/String"
+  4351c     bl       #0xd190                                        ; _Z17d2c_resolve_class ['java/lang/String', 'java/lang/Byte', 'java/io/DataInputStream', 'append', '(Ljava/lang/String;)Ljava/lang/StringBuilder;']
+  43520     tbnz     w0, #0, #0x42e3c                              
+  43524     ldur     x1, [x29, #-0x90]                             
+  43528     ldr      x8, [x19]                                     
+  4352c     mov      x0, x19                                       
+  43530     ldr      x8, [x8, #0xd8]                                ; JNI AllocObject
+  43534     blr      x8                                            
+  43538     ldr      x8, [x19]                                     
+  4353c     mov      x24, x0                                       
+  43540     mov      x0, x19                                       
+  43544     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  43548     blr      x8                                            
+  4354c     and      w8, w0, #0xff                                 
+  43550     cbnz     w8, #0x42e3c                                  
+  43554     cbz      x24, #0x43878                                 
+  43558     ldr      x2, [sp, #0x58]                               
+  4355c     cbnz     x2, #0x43594                                  
+  43560     adrp     x4, #0x17a000                                 
+  43564     adrp     x5, #0x17a000                                 
+  43568     adrp     x6, #0x17a000                                 
+  4356c     sub      x1, x29, #0x90                                
+  43570     add      x2, sp, #0x58                                 
+  43574     mov      x0, x19                                       
+  43578     mov      w3, wzr                                       
+  4357c     add      x4, x4, #0x450                                   ; "java/lang/String"
+  43580     add      x5, x5, #0x464                                   ; "<init>"
+  43584     add      x6, x6, #0x470                                   ; "([BLjava/lang/String;)V"
+  43588     bl       #0xd390                                        ; _Z18d2c_resolve_method ['java/lang/String', 'java/lang/Byte', 'java/lang/String', '<init>', '([BLjava/lang/String;)V']
+  4358c     tbnz     w0, #0, #0x42e3c                              
+  43590     ldr      x2, [sp, #0x58]                               
+  43594     stp      x26, x25, [x29, #-0x68]                       
+  43598     ldr      x8, [x19]                                     
+  4359c     sub      x3, x29, #0x68                                
+  435a0     mov      x0, x19                                       
+  435a4     mov      x1, x24                                       
+  435a8     ldr      x8, [x8, #0x1f8]                               ; JNI CallVoidMethodA
+  435ac     blr      x8                                            
+  435b0     ldr      x8, [x19]                                     
+  435b4     mov      x0, x19                                       
+  435b8     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  435bc     blr      x8                                            
+  435c0     and      w8, w0, #0xff                                 
+  435c4     cbnz     w8, #0x42e3c                                  
+  435c8     ldr      x2, [sp, #0x38]                               
+  435cc     cbnz     x2, #0x43600                                  
+  435d0     adrp     x5, #0x17a000                                 
+  435d4     adrp     x6, #0x17a000                                 
+  435d8     sub      x1, x29, #0xa8                                
+  435dc     add      x2, sp, #0x38                                 
+  435e0     mov      x0, x19                                       
+  435e4     mov      w3, wzr                                       
+  435e8     mov      x4, x28                                       
+  435ec     add      x5, x5, #0x588                                   ; "append"
+  435f0     add      x6, x6, #0x590                                   ; "(Ljava/lang/String;)Ljava/lang/StringBuilder;"
+  435f4     bl       #0xd390                                        ; _Z18d2c_resolve_method ['java/lang/String', 'java/lang/Byte', 'java/lang/String', 'append', '(Ljava/lang/String;)Ljava/lang/StringBuilder;']
+  435f8     tbnz     w0, #0, #0x42e3c                              
+  435fc     ldr      x2, [sp, #0x38]                               
+  43600     stur     x24, [x29, #-0x68]                            
+  43604     ldr      x8, [x19]                                     
+  43608     ldr      x1, [sp, #0x20]                               
+  4360c     sub      x3, x29, #0x68                                
+  43610     mov      x0, x19                                       
+  43614     ldr      x8, [x8, #0x120]                               ; JNI CallObjectMethodA
+  43618     blr      x8                                            
+  4361c     ldr      x8, [x19]                                     
+  43620     mov      x23, x0                                       
+  43624     mov      x0, x19                                       
+  43628     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  4362c     blr      x8                                            
+  43630     and      w8, w0, #0xff                                 
+  43634     cbnz     w8, #0x42e3c                                  
+  43638     cbz      x23, #0x43650                                 
+  4363c     ldr      x8, [x19]                                     
+  43640     mov      x0, x19                                       
+  43644     mov      x1, x23                                       
+  43648     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  4364c     blr      x8                                            
+  43650     ldr      x2, [sp, #0x30]                               
+  43654     cbnz     x2, #0x43688                                  
+  43658     adrp     x5, #0x17a000                                 
+  4365c     adrp     x6, #0x17a000                                 
+  43660     sub      x1, x29, #0xa8                                
+  43664     add      x2, sp, #0x30                                 
+  43668     mov      x0, x19                                       
+  4366c     mov      w3, wzr                                       
+  43670     mov      x4, x28                                       
+  43674     add      x5, x5, #0x5c0                                   ; "toString"
+  43678     add      x6, x6, #0x5d0                                   ; "()Ljava/lang/String;"
+  4367c     bl       #0xd390                                        ; _Z18d2c_resolve_method ['java/lang/String', 'java/lang/Byte', 'java/lang/String', 'toString', '()Ljava/lang/String;']
+  43680     tbnz     w0, #0, #0x42e3c                              
+  43684     ldr      x2, [sp, #0x30]                               
+  43688     ldr      x8, [x19]                                     
+  4368c     ldr      x1, [sp, #0x20]                               
+  43690     sub      x3, x29, #0x68                                
+  43694     mov      x0, x19                                       
+  43698     ldr      x8, [x8, #0x120]                               ; JNI CallObjectMethodA
+  4369c     blr      x8                                            
+  436a0     ldr      x8, [x19]                                     
+  436a4     mov      x27, x0                                       
+  436a8     mov      x0, x19                                       
+  436ac     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  436b0     blr      x8                                            
+  436b4     and      w8, w0, #0xff                                 
+  436b8     cbz      w8, #0x43084                                  
+  436bc     b        #0x42e3c                                      
+  436c0     adrp     x1, #0x17a000                                 
+  436c4     adrp     x2, #0x17a000                                 
+  436c8     add      x1, x1, #0x310                                   ; "java/lang/NegativeArraySizeException"
+  436cc     add      x2, x2, #0x340                                   ; "negative array size"
+  436d0     b        #0x43888                                      
+  436d4     mov      x20, x23                                      
+  436d8     b        #0x42e3c                                      
+  436dc     adrp     x1, #0x17a000                                 
+  436e0     adrp     x2, #0x17a000                                 
+  436e4     add      x1, x1, #0x310                                   ; "java/lang/NegativeArraySizeException"
+  436e8     add      x2, x2, #0x340                                   ; "negative array size"
+  436ec     mov      x0, x19                                       
+  436f0     bl       #0xd6f0                                        ; _Z19d2c_throw_exception ['negative array size', 'java/lang/Byte', 'java/lang/String', 'toString', '()Ljava/lang/String;']
+  436f4     mov      x20, x23                                      
+  436f8     b        #0x42e3c                                      
+  436fc     mov      x20, x23                                      
+  43700     b        #0x42e3c                                      
+L_43704:
+  43704     bl       #0xd420                                        ; __stack_chk_fail
+  43708     mov      x20, x23                                      
+  4370c     b        #0x42e3c                                      
+L_43710:
+  43710     ldr      x2, [sp, #0xa8]                               
+  43714     cbnz     x2, #0x4374c                                  
+  43718     adrp     x4, #0x17a000                                 
+  4371c     adrp     x5, #0x17a000                                 
+  43720     adrp     x6, #0x17a000                                 
+  43724     add      x4, x4, #0x500                                   ; "android/os/Message"
+  43728     add      x5, x5, #0x520                                   ; "obj"
+  4372c     add      x6, x6, #0x530                                   ; "Ljava/lang/Object;"
+  43730     sub      x1, x29, #0xa0                                
+  43734     add      x2, sp, #0xa8                                 
+  43738     mov      x0, x19                                       
+  4373c     mov      w3, wzr                                       
+  43740     bl       #0xd160                                        ; _Z17d2c_resolve_field ['negative array size', 'java/lang/Byte', 'android/os/Message', 'obj', 'Ljava/lang/Object;']
+  43744     tbnz     w0, #0, #0x42e3c                              
+  43748     ldr      x2, [sp, #0xa8]                               
+  4374c     ldr      x8, [x19]                                     
+  43750     mov      x0, x19                                       
+  43754     mov      x1, x20                                       
+  43758     mov      x3, x27                                       
+  4375c     ldr      x8, [x8, #0x340]                               ; JNI SetObjectField
+  43760     blr      x8                                            
+  43764     ldr      x8, [x19]                                     
+  43768     mov      x0, x19                                       
+  4376c     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  43770     blr      x8                                            
+  43774     and      w8, w0, #0xff                                 
+  43778     cbnz     w8, #0x42e3c                                  
+  4377c     ldr      x2, [sp, #0xb8]                               
+  43780     cbnz     x2, #0x437b8                                  
+  43784     adrp     x4, #0x17a000                                 
+  43788     adrp     x5, #0x17a000                                 
+  4378c     adrp     x6, #0x17a000                                 
+  43790     add      x4, x4, #0x2a8                                   ; "c/c/a/r3"
+  43794     add      x5, x5, #0x488                                
+  43798     add      x6, x6, #0x490                                   ; "Landroid/os/Handler;"
+  4379c     sub      x1, x29, #0x70                                
+  437a0     add      x2, sp, #0xb8                                 
+  437a4     mov      x0, x19                                       
+  437a8     mov      w3, wzr                                       
+  437ac     bl       #0xd160                                        ; _Z17d2c_resolve_field ['negative array size', 'java/lang/Byte', 'c/c/a/r3', 'j', 'Landroid/os/Handler;']
+  437b0     tbnz     w0, #0, #0x42e3c                              
+  437b4     ldr      x2, [sp, #0xb8]                               
+  437b8     ldr      x8, [x19]                                     
+  437bc     mov      x0, x19                                       
+  437c0     mov      x1, x21                                       
+  437c4     ldr      x8, [x8, #0x2f8]                               ; JNI GetObjectField
+  437c8     blr      x8                                            
+  437cc     ldr      x8, [x19]                                     
+  437d0     mov      x21, x0                                       
+  437d4     mov      x0, x19                                       
+  437d8     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  437dc     blr      x8                                            
+  437e0     and      w8, w0, #0xff                                 
+  437e4     cbnz     w8, #0x42e3c                                  
+  437e8     cbz      x25, #0x43800                                 
+  437ec     ldr      x8, [x19]                                     
+  437f0     mov      x0, x19                                       
+  437f4     mov      x1, x25                                       
+  437f8     ldr      x8, [x8, #0xb8]                                ; JNI DeleteLocalRef
+  437fc     blr      x8                                            
+  43800     cbz      x21, #0x43878                                 
+  43804     ldr      x2, [sp, #0x48]                               
+  43808     cbnz     x2, #0x43840                                  
+  4380c     adrp     x4, #0x17a000                                 
+  43810     adrp     x5, #0x17a000                                 
+  43814     adrp     x6, #0x17a000                                 
+  43818     add      x4, x4, #0x4b0                                   ; "android/os/Handler"
+  4381c     add      x5, x5, #0x544                                   ; "sendMessage"
+  43820     add      x6, x6, #0x550                                   ; "(Landroid/os/Message;)Z"
+  43824     sub      x1, x29, #0x98                                
+  43828     add      x2, sp, #0x48                                 
+  4382c     mov      x0, x19                                       
+  43830     mov      w3, wzr                                       
+  43834     bl       #0xd390                                        ; _Z18d2c_resolve_method ['negative array size', 'java/lang/Byte', 'android/os/Handler', 'sendMessage', '(Landroid/os/Message;)Z']
+  43838     tbnz     w0, #0, #0x42e3c                              
+  4383c     ldr      x2, [sp, #0x48]                               
+  43840     stur     x20, [x29, #-0x68]                            
+  43844     ldr      x8, [x19]                                     
+  43848     sub      x3, x29, #0x68                                
+  4384c     mov      x0, x19                                       
+  43850     mov      x1, x21                                       
+  43854     ldr      x8, [x8, #0x138]                               ; JNI CallBooleanMethodA
+  43858     blr      x8                                            
+  4385c     ldr      x8, [x19]                                     
+  43860     mov      x0, x19                                       
+  43864     ldr      x8, [x8, #0x720]                               ; JNI ExceptionCheck
+  43868     blr      x8                                            
+  4386c     and      w8, w0, #0xff                                 
+  43870     cbnz     w8, #0x42e3c                                  
+  43874     b        #0x42f40                                      
+  43878     adrp     x1, #0x17a000                                 
+  4387c     adrp     x2, #0x17a000                                 
+  43880     add      x1, x1, #0x270                                   ; "java/lang/NullPointerException"
+  43884     add      x2, x2, #0x290                                   ; "NullPointerException"
+  43888     mov      x0, x19                                       
+  4388c     bl       #0xd6f0                                        ; _Z19d2c_throw_exception ['NullPointerException', 'java/lang/Byte', 'android/os/Handler', 'sendMessage', '(Landroid/os/Message;)Z']
+  43890     b        #0x42e3c                                      
+  43894     mov      x20, x23                                      
+  43898     b        #0x42e3c                                      

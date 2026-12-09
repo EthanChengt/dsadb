@@ -1,0 +1,860 @@
+# function a5ca4 size=3436 insns=859
+  a5ca4     sub      sp, sp, #0x160                              
+  a5ca8     stp      x28, x27, [sp, #0x100]                      
+  a5cac     stp      x26, x25, [sp, #0x110]                      
+  a5cb0     stp      x24, x23, [sp, #0x120]                      
+  a5cb4     stp      x22, x21, [sp, #0x130]                      
+  a5cb8     stp      x20, x19, [sp, #0x140]                      
+  a5cbc     stp      x29, x30, [sp, #0x150]                      
+  a5cc0     add      x29, sp, #0x150                             
+  a5cc4     mrs      x8, tpidr_el0                               
+  a5cc8     ldr      x8, [x8, #0x28]                             
+  a5ccc     mov      x19, x0                                     
+  a5cd0     stur     x8, [x29, #-0x58]                           
+  a5cd4     stp      xzr, xzr, [x29, #-0x80]                     
+  a5cd8     stp      xzr, xzr, [x29, #-0x90]                     
+  a5cdc     stp      xzr, xzr, [x29, #-0xa0]                     
+  a5ce0     stp      xzr, xzr, [sp, #0xa0]                       
+  a5ce4     stp      xzr, xzr, [sp, #0x90]                       
+  a5ce8     stp      xzr, xzr, [sp, #0x80]                       
+  a5cec     stp      xzr, xzr, [sp, #0x70]                       
+  a5cf0     stp      xzr, xzr, [sp, #0x60]                       
+  a5cf4     stp      xzr, xzr, [sp, #0x50]                       
+  a5cf8     stp      xzr, xzr, [sp, #0x40]                       
+  a5cfc     stp      xzr, xzr, [sp, #0x30]                       
+  a5d00     stp      xzr, xzr, [sp, #0x20]                       
+  a5d04     stp      xzr, xzr, [sp, #0x10]                       
+  a5d08     ldr      x8, [x19]                                   
+  a5d0c     ldr      x8, [x8, #0xc8]                             
+  a5d10     blr      x8                                          
+  a5d14     mov      x20, x0                                     
+  a5d18     cbz      x20, #0xa69c0                               
+  a5d1c     adrp     x4, #0x180000                               
+  a5d20     adrp     x5, #0x180000                               
+  a5d24     adrp     x6, #0x180000                               
+  a5d28     add      x4, x4, #0xad0                              
+  a5d2c     add      x5, x5, #0xaf8                              
+  a5d30     add      x6, x6, #0xb00                              
+  a5d34     sub      x1, x29, #0x78                              
+  a5d38     add      x2, sp, #0x88                               
+  a5d3c     mov      x0, x19                                     
+  a5d40     mov      w3, wzr                                     
+  a5d44     bl       #0xd160                                     
+  a5d48     tbnz     w0, #0, #0xa69d8                            
+  a5d4c     ldr      x8, [x19]                                   
+  a5d50     ldr      x2, [sp, #0x88]                             
+  a5d54     mov      x0, x19                                     
+  a5d58     mov      x1, x20                                     
+  a5d5c     ldr      x8, [x8, #0x2f8]                            
+  a5d60     blr      x8                                          
+  a5d64     ldr      x8, [x19]                                   
+  a5d68     mov      x21, x0                                     
+  a5d6c     mov      x0, x19                                     
+  a5d70     ldr      x8, [x8, #0x720]                            
+  a5d74     blr      x8                                          
+  a5d78     and      w8, w0, #0xff                               
+  a5d7c     cbnz     w8, #0xa69d8                                
+  a5d80     ldr      x2, [sp, #0x80]                             
+  a5d84     cbnz     x2, #0xa5dbc                                
+  a5d88     adrp     x4, #0x180000                               
+  a5d8c     adrp     x5, #0x180000                               
+  a5d90     adrp     x6, #0x180000                               
+  a5d94     add      x4, x4, #0xad0                              
+  a5d98     add      x5, x5, #0xb28                              
+  a5d9c     add      x6, x6, #0xb30                              
+  a5da0     sub      x1, x29, #0x78                              
+  a5da4     add      x2, sp, #0x80                               
+  a5da8     mov      x0, x19                                     
+  a5dac     mov      w3, wzr                                     
+  a5db0     bl       #0xd160                                     
+  a5db4     tbnz     w0, #0, #0xa69d8                            
+  a5db8     ldr      x2, [sp, #0x80]                             
+  a5dbc     ldr      x8, [x19]                                   
+  a5dc0     mov      x0, x19                                     
+  a5dc4     mov      x1, x20                                     
+  a5dc8     ldr      x8, [x8, #0x2f8]                            
+  a5dcc     blr      x8                                          
+  a5dd0     ldr      x8, [x19]                                   
+  a5dd4     mov      x22, x0                                     
+  a5dd8     mov      x0, x19                                     
+  a5ddc     ldr      x8, [x8, #0x720]                            
+  a5de0     blr      x8                                          
+  a5de4     and      w8, w0, #0xff                               
+  a5de8     cbnz     w8, #0xa69d8                                
+  a5dec     ldr      x2, [sp, #0x78]                             
+  a5df0     cbnz     x2, #0xa5e28                                
+  a5df4     adrp     x4, #0x180000                               
+  a5df8     adrp     x5, #0x180000                               
+  a5dfc     adrp     x6, #0x180000                               
+  a5e00     add      x4, x4, #0xb60                              
+  a5e04     add      x5, x5, #0xb88                              
+  a5e08     add      x6, x6, #0xb8c                              
+  a5e0c     sub      x1, x29, #0x80                              
+  a5e10     add      x2, sp, #0x78                               
+  a5e14     mov      w3, #1                                      
+  a5e18     mov      x0, x19                                     
+  a5e1c     bl       #0xd160                                     
+  a5e20     tbnz     w0, #0, #0xa69d8                            
+  a5e24     ldr      x2, [sp, #0x78]                             
+  a5e28     ldr      x8, [x19]                                   
+  a5e2c     ldur     x1, [x29, #-0x80]                           
+  a5e30     mov      x0, x19                                     
+  a5e34     ldr      x8, [x8, #0x4b0]                            
+  a5e38     blr      x8                                          
+  a5e3c     ldr      x8, [x19]                                   
+  a5e40     mov      x0, x19                                     
+  a5e44     ldr      x8, [x8, #0x720]                            
+  a5e48     blr      x8                                          
+  a5e4c     and      w8, w0, #0xff                               
+  a5e50     cbnz     w8, #0xa69d8                                
+  a5e54     ldr      x2, [sp, #0x70]                             
+  a5e58     cbnz     x2, #0xa5e90                                
+  a5e5c     adrp     x4, #0x180000                               
+  a5e60     adrp     x5, #0x180000                               
+  a5e64     adrp     x6, #0x180000                               
+  a5e68     add      x4, x4, #0xb90                              
+  a5e6c     add      x5, x5, #0xba4                              
+  a5e70     add      x6, x6, #0xbc0                              
+  a5e74     sub      x1, x29, #0x88                              
+  a5e78     add      x2, sp, #0x70                               
+  a5e7c     mov      w3, #1                                      
+  a5e80     mov      x0, x19                                     
+  a5e84     bl       #0xd390                                     
+  a5e88     tbnz     w0, #0, #0xa69d8                            
+  a5e8c     ldr      x2, [sp, #0x70]                             
+  a5e90     stur     x21, [x29, #-0x70]                          
+  a5e94     ldr      x8, [x19]                                   
+  a5e98     ldur     x1, [x29, #-0x88]                           
+  a5e9c     sub      x3, x29, #0x70                              
+  a5ea0     mov      x0, x19                                     
+  a5ea4     ldr      x8, [x8, #0x3a0]                            
+  a5ea8     blr      x8                                          
+  a5eac     ldr      x8, [x19]                                   
+  a5eb0     mov      x23, x0                                     
+  a5eb4     mov      x0, x19                                     
+  a5eb8     ldr      x8, [x8, #0x720]                            
+  a5ebc     blr      x8                                          
+  a5ec0     and      w8, w0, #0xff                               
+  a5ec4     cbnz     w8, #0xa69d8                                
+  a5ec8     cbz      x23, #0xa5ee0                               
+  a5ecc     ldr      x8, [x19]                                   
+  a5ed0     mov      x0, x19                                     
+  a5ed4     mov      x1, x23                                     
+  a5ed8     ldr      x8, [x8, #0xb8]                             
+  a5edc     blr      x8                                          
+  a5ee0     cbz      x22, #0xa69c0                               
+  a5ee4     ldr      x2, [sp, #0x68]                             
+  a5ee8     cbnz     x2, #0xa5f20                                
+  a5eec     adrp     x4, #0x180000                               
+  a5ef0     adrp     x5, #0x180000                               
+  a5ef4     adrp     x6, #0x180000                               
+  a5ef8     add      x4, x4, #0xbf0                              
+  a5efc     add      x5, x5, #0xc10                              
+  a5f00     add      x6, x6, #0xc24                              
+  a5f04     sub      x1, x29, #0x90                              
+  a5f08     add      x2, sp, #0x68                               
+  a5f0c     mov      x0, x19                                     
+  a5f10     mov      w3, wzr                                     
+  a5f14     bl       #0xd390                                     
+  a5f18     tbnz     w0, #0, #0xa69d8                            
+  a5f1c     ldr      x2, [sp, #0x68]                             
+  a5f20     ldr      x8, [x19]                                   
+  a5f24     sub      x3, x29, #0x70                              
+  a5f28     mov      x0, x19                                     
+  a5f2c     mov      x1, x22                                     
+  a5f30     ldr      x8, [x8, #0x198]                            
+  a5f34     blr      x8                                          
+  a5f38     ldr      x8, [x19]                                   
+  a5f3c     mov      w24, w0                                     
+  a5f40     mov      x0, x19                                     
+  a5f44     ldr      x8, [x8, #0x720]                            
+  a5f48     blr      x8                                          
+  a5f4c     and      w8, w0, #0xff                               
+  a5f50     cbnz     w8, #0xa69d8                                
+  a5f54     cmp      w24, #1                                     
+  a5f58     b.lt     #0xa6670                                    
+  a5f5c     mov      w25, wzr                                    
+  a5f60     mov      x23, xzr                                    
+  a5f64     mov      x26, xzr                                    
+  a5f68     str      xzr, [sp, #8]                               
+  a5f6c     ldr      x2, [sp, #0x60]                             
+  a5f70     cbnz     x2, #0xa5fa8                                
+  a5f74     adrp     x4, #0x180000                               
+  a5f78     adrp     x5, #0x180000                               
+  a5f7c     adrp     x6, #0x180000                               
+  a5f80     sub      x1, x29, #0x90                              
+  a5f84     add      x2, sp, #0x60                               
+  a5f88     mov      x0, x19                                     
+  a5f8c     mov      w3, wzr                                     
+  a5f90     add      x4, x4, #0xbf0                              
+  a5f94     add      x5, x5, #0xc28                              
+  a5f98     add      x6, x6, #0xc40                              
+  a5f9c     bl       #0xd390                                     
+  a5fa0     tbnz     w0, #0, #0xa69d8                            
+  a5fa4     ldr      x2, [sp, #0x60]                             
+  a5fa8     stur     w25, [x29, #-0x70]                          
+  a5fac     ldr      x8, [x19]                                   
+  a5fb0     sub      x3, x29, #0x70                              
+  a5fb4     mov      x0, x19                                     
+  a5fb8     mov      x1, x22                                     
+  a5fbc     ldr      x8, [x8, #0x120]                            
+  a5fc0     blr      x8                                          
+  a5fc4     ldr      x8, [x19]                                   
+  a5fc8     mov      x27, x0                                     
+  a5fcc     mov      x0, x19                                     
+  a5fd0     ldr      x8, [x8, #0x720]                            
+  a5fd4     blr      x8                                          
+  a5fd8     and      w8, w0, #0xff                               
+  a5fdc     cbnz     w8, #0xa69d8                                
+  a5fe0     cbz      x23, #0xa5ff8                               
+  a5fe4     ldr      x8, [x19]                                   
+  a5fe8     mov      x0, x19                                     
+  a5fec     mov      x1, x23                                     
+  a5ff0     ldr      x8, [x8, #0xb8]                             
+  a5ff4     blr      x8                                          
+  a5ff8     cbz      x26, #0xa6010                               
+  a5ffc     ldr      x8, [x19]                                   
+  a6000     mov      x0, x19                                     
+  a6004     mov      x1, x26                                     
+  a6008     ldr      x8, [x8, #0xb8]                             
+  a600c     blr      x8                                          
+  a6010     ldr      x8, [x19]                                   
+  a6014     adrp     x1, #0x180000                               
+  a6018     mov      x0, x19                                     
+  a601c     add      x1, x1, #0xc70                              
+  a6020     ldr      x8, [x8, #0x538]                            
+  a6024     blr      x8                                          
+  a6028     ldr      x2, [sp, #0x58]                             
+  a602c     mov      x26, x0                                     
+  a6030     cbnz     x2, #0xa6068                                
+  a6034     adrp     x4, #0x180000                               
+  a6038     adrp     x5, #0x180000                               
+  a603c     adrp     x6, #0x180000                               
+  a6040     sub      x1, x29, #0x98                              
+  a6044     add      x2, sp, #0x58                               
+  a6048     mov      w3, #1                                      
+  a604c     mov      x0, x19                                     
+  a6050     add      x4, x4, #0xcc4                              
+  a6054     add      x5, x5, #0xcd0                              
+  a6058     add      x6, x6, #0xce0                              
+  a605c     bl       #0xd390                                     
+  a6060     tbnz     w0, #0, #0xa69d8                            
+  a6064     ldr      x2, [sp, #0x58]                             
+  a6068     stur     x26, [x29, #-0x70]                          
+  a606c     ldr      x8, [x19]                                   
+  a6070     ldur     x1, [x29, #-0x98]                           
+  a6074     sub      x3, x29, #0x70                              
+  a6078     mov      x0, x19                                     
+  a607c     ldr      x8, [x8, #0x3a0]                            
+  a6080     blr      x8                                          
+  a6084     ldr      x8, [x19]                                   
+  a6088     mov      x28, x0                                     
+  a608c     mov      x0, x19                                     
+  a6090     ldr      x8, [x8, #0x720]                            
+  a6094     blr      x8                                          
+  a6098     and      w8, w0, #0xff                               
+  a609c     cbnz     w8, #0xa69d8                                
+  a60a0     mov      x23, x27                                    
+  a60a4     cbz      x26, #0xa60bc                               
+  a60a8     ldr      x8, [x19]                                   
+  a60ac     mov      x0, x19                                     
+  a60b0     mov      x1, x26                                     
+  a60b4     ldr      x8, [x8, #0xb8]                             
+  a60b8     blr      x8                                          
+  a60bc     cbz      x23, #0xa69c0                               
+  a60c0     ldr      x2, [sp, #0x50]                             
+  a60c4     cbnz     x2, #0xa60fc                                
+  a60c8     adrp     x4, #0x180000                               
+  a60cc     adrp     x5, #0x180000                               
+  a60d0     adrp     x6, #0x180000                               
+  a60d4     sub      x1, x29, #0xa0                              
+  a60d8     add      x2, sp, #0x50                               
+  a60dc     mov      x0, x19                                     
+  a60e0     mov      w3, wzr                                     
+  a60e4     add      x4, x4, #0xd10                              
+  a60e8     add      x5, x5, #0xd40                              
+  a60ec     add      x6, x6, #0xc24                              
+  a60f0     bl       #0xd390                                     
+  a60f4     tbnz     w0, #0, #0xa69d8                            
+  a60f8     ldr      x2, [sp, #0x50]                             
+  a60fc     ldr      x8, [x19]                                   
+  a6100     sub      x3, x29, #0x70                              
+  a6104     mov      x0, x19                                     
+  a6108     mov      x1, x23                                     
+  a610c     ldr      x8, [x8, #0x198]                            
+  a6110     blr      x8                                          
+  a6114     ldr      x8, [x19]                                   
+  a6118     mov      w26, w0                                     
+  a611c     mov      x0, x19                                     
+  a6120     ldr      x8, [x8, #0x720]                            
+  a6124     blr      x8                                          
+  a6128     and      w8, w0, #0xff                               
+  a612c     cbnz     w8, #0xa69d8                                
+  a6130     cbz      x28, #0xa69c0                               
+  a6134     ldr      x2, [sp, #0x48]                             
+  a6138     cbnz     x2, #0xa6170                                
+  a613c     adrp     x4, #0x180000                               
+  a6140     adrp     x5, #0x180000                               
+  a6144     adrp     x6, #0x180000                               
+  a6148     add      x1, sp, #0xa8                               
+  a614c     add      x2, sp, #0x48                               
+  a6150     mov      x0, x19                                     
+  a6154     mov      w3, wzr                                     
+  a6158     add      x4, x4, #0xd60                              
+  a615c     add      x5, x5, #0xd78                              
+  a6160     add      x6, x6, #0xd80                              
+  a6164     bl       #0xd390                                     
+  a6168     tbnz     w0, #0, #0xa69d8                            
+  a616c     ldr      x2, [sp, #0x48]                             
+  a6170     stur     w26, [x29, #-0x70]                          
+  a6174     ldr      x8, [x19]                                   
+  a6178     sub      x3, x29, #0x70                              
+  a617c     mov      x0, x19                                     
+  a6180     mov      x1, x28                                     
+  a6184     ldr      x8, [x8, #0x120]                            
+  a6188     blr      x8                                          
+  a618c     ldr      x8, [x19]                                   
+  a6190     mov      x26, x0                                     
+  a6194     mov      x0, x19                                     
+  a6198     ldr      x8, [x8, #0x720]                            
+  a619c     blr      x8                                          
+  a61a0     and      w8, w0, #0xff                               
+  a61a4     cbnz     w8, #0xa69d8                                
+  a61a8     cbz      x26, #0xa61c0                               
+  a61ac     ldr      x8, [x19]                                   
+  a61b0     mov      x0, x19                                     
+  a61b4     mov      x1, x26                                     
+  a61b8     ldr      x8, [x8, #0xb8]                             
+  a61bc     blr      x8                                          
+  a61c0     ldr      x2, [sp, #0x40]                             
+  a61c4     cbnz     x2, #0xa61fc                                
+  a61c8     adrp     x4, #0x180000                               
+  a61cc     adrp     x5, #0x180000                               
+  a61d0     adrp     x6, #0x180000                               
+  a61d4     sub      x1, x29, #0xa0                              
+  a61d8     add      x2, sp, #0x40                               
+  a61dc     mov      x0, x19                                     
+  a61e0     mov      w3, wzr                                     
+  a61e4     add      x4, x4, #0xd10                              
+  a61e8     add      x5, x5, #0xda0                              
+  a61ec     add      x6, x6, #0xc24                              
+  a61f0     bl       #0xd390                                     
+  a61f4     tbnz     w0, #0, #0xa69d8                            
+  a61f8     ldr      x2, [sp, #0x40]                             
+  a61fc     ldr      x8, [x19]                                   
+  a6200     sub      x3, x29, #0x70                              
+  a6204     mov      x0, x19                                     
+  a6208     mov      x1, x23                                     
+  a620c     ldr      x8, [x8, #0x198]                            
+  a6210     blr      x8                                          
+  a6214     ldr      x8, [x19]                                   
+  a6218     mov      w26, w0                                     
+  a621c     mov      x0, x19                                     
+  a6220     ldr      x8, [x8, #0x720]                            
+  a6224     blr      x8                                          
+  a6228     and      w8, w0, #0xff                               
+  a622c     cbnz     w8, #0xa69d8                                
+  a6230     ldr      x2, [sp, #0x48]                             
+  a6234     cbnz     x2, #0xa626c                                
+  a6238     adrp     x4, #0x180000                               
+  a623c     adrp     x5, #0x180000                               
+  a6240     adrp     x6, #0x180000                               
+  a6244     add      x1, sp, #0xa8                               
+  a6248     add      x2, sp, #0x48                               
+  a624c     mov      x0, x19                                     
+  a6250     mov      w3, wzr                                     
+  a6254     add      x4, x4, #0xd60                              
+  a6258     add      x5, x5, #0xd78                              
+  a625c     add      x6, x6, #0xd80                              
+  a6260     bl       #0xd390                                     
+  a6264     tbnz     w0, #0, #0xa69d8                            
+  a6268     ldr      x2, [sp, #0x48]                             
+  a626c     stur     w26, [x29, #-0x70]                          
+  a6270     ldr      x8, [x19]                                   
+  a6274     sub      x3, x29, #0x70                              
+  a6278     mov      x0, x19                                     
+  a627c     mov      x1, x28                                     
+  a6280     ldr      x8, [x8, #0x120]                            
+  a6284     blr      x8                                          
+  a6288     ldr      x8, [x19]                                   
+  a628c     mov      x26, x0                                     
+  a6290     mov      x0, x19                                     
+  a6294     ldr      x8, [x8, #0x720]                            
+  a6298     blr      x8                                          
+  a629c     and      w8, w0, #0xff                               
+  a62a0     cbnz     w8, #0xa69d8                                
+  a62a4     cbz      x26, #0xa62bc                               
+  a62a8     ldr      x8, [x19]                                   
+  a62ac     mov      x0, x19                                     
+  a62b0     mov      x1, x26                                     
+  a62b4     ldr      x8, [x8, #0xb8]                             
+  a62b8     blr      x8                                          
+  a62bc     ldr      x2, [sp, #0x38]                             
+  a62c0     cbnz     x2, #0xa62f8                                
+  a62c4     adrp     x4, #0x180000                               
+  a62c8     adrp     x5, #0x180000                               
+  a62cc     adrp     x6, #0x180000                               
+  a62d0     sub      x1, x29, #0xa0                              
+  a62d4     add      x2, sp, #0x38                               
+  a62d8     mov      x0, x19                                     
+  a62dc     mov      w3, wzr                                     
+  a62e0     add      x4, x4, #0xd10                              
+  a62e4     add      x5, x5, #0xdc0                              
+  a62e8     add      x6, x6, #0xc24                              
+  a62ec     bl       #0xd390                                     
+  a62f0     tbnz     w0, #0, #0xa69d8                            
+  a62f4     ldr      x2, [sp, #0x38]                             
+  a62f8     ldr      x8, [x19]                                   
+  a62fc     sub      x3, x29, #0x70                              
+  a6300     mov      x0, x19                                     
+  a6304     mov      x1, x23                                     
+  a6308     ldr      x8, [x8, #0x198]                            
+  a630c     blr      x8                                          
+  a6310     ldr      x8, [x19]                                   
+  a6314     mov      w26, w0                                     
+  a6318     mov      x0, x19                                     
+  a631c     ldr      x8, [x8, #0x720]                            
+  a6320     blr      x8                                          
+  a6324     and      w8, w0, #0xff                               
+  a6328     cbnz     w8, #0xa69d8                                
+  a632c     ldr      x2, [sp, #0x48]                             
+  a6330     cbnz     x2, #0xa6368                                
+  a6334     adrp     x4, #0x180000                               
+  a6338     adrp     x5, #0x180000                               
+  a633c     adrp     x6, #0x180000                               
+  a6340     add      x1, sp, #0xa8                               
+  a6344     add      x2, sp, #0x48                               
+  a6348     mov      x0, x19                                     
+  a634c     mov      w3, wzr                                     
+  a6350     add      x4, x4, #0xd60                              
+  a6354     add      x5, x5, #0xd78                              
+  a6358     add      x6, x6, #0xd80                              
+  a635c     bl       #0xd390                                     
+  a6360     tbnz     w0, #0, #0xa69d8                            
+  a6364     ldr      x2, [sp, #0x48]                             
+  a6368     stur     w26, [x29, #-0x70]                          
+  a636c     ldr      x8, [x19]                                   
+  a6370     sub      x3, x29, #0x70                              
+  a6374     mov      x0, x19                                     
+  a6378     mov      x1, x28                                     
+  a637c     ldr      x8, [x8, #0x120]                            
+  a6380     blr      x8                                          
+  a6384     ldr      x8, [x19]                                   
+  a6388     mov      x26, x0                                     
+  a638c     mov      x0, x19                                     
+  a6390     ldr      x8, [x8, #0x720]                            
+  a6394     blr      x8                                          
+  a6398     and      w8, w0, #0xff                               
+  a639c     cbnz     w8, #0xa69d8                                
+  a63a0     cbz      x26, #0xa63b8                               
+  a63a4     ldr      x8, [x19]                                   
+  a63a8     mov      x0, x19                                     
+  a63ac     mov      x1, x26                                     
+  a63b0     ldr      x8, [x8, #0xb8]                             
+  a63b4     blr      x8                                          
+  a63b8     ldr      x2, [sp, #0x30]                             
+  a63bc     cbnz     x2, #0xa63f4                                
+  a63c0     adrp     x4, #0x180000                               
+  a63c4     adrp     x5, #0x180000                               
+  a63c8     adrp     x6, #0x180000                               
+  a63cc     add      x1, sp, #0xa8                               
+  a63d0     add      x2, sp, #0x30                               
+  a63d4     mov      x0, x19                                     
+  a63d8     mov      w3, wzr                                     
+  a63dc     add      x4, x4, #0xd60                              
+  a63e0     add      x5, x5, #0xdd8                              
+  a63e4     add      x6, x6, #0xdf0                              
+  a63e8     bl       #0xd390                                     
+  a63ec     tbnz     w0, #0, #0xa69d8                            
+  a63f0     ldr      x2, [sp, #0x30]                             
+  a63f4     ldr      x8, [x19]                                   
+  a63f8     sub      x3, x29, #0x70                              
+  a63fc     mov      x0, x19                                     
+  a6400     mov      x1, x28                                     
+  a6404     ldr      x8, [x8, #0x120]                            
+  a6408     blr      x8                                          
+  a640c     ldr      x8, [x19]                                   
+  a6410     mov      x26, x0                                     
+  a6414     mov      x0, x19                                     
+  a6418     ldr      x8, [x8, #0x720]                            
+  a641c     blr      x8                                          
+  a6420     and      w8, w0, #0xff                               
+  a6424     cbnz     w8, #0xa69d8                                
+  a6428     ldr      x8, [x19]                                   
+  a642c     mov      x0, x19                                     
+  a6430     mov      x1, x28                                     
+  a6434     ldr      x8, [x8, #0xb8]                             
+  a6438     blr      x8                                          
+  a643c     ldr      x1, [sp, #8]                                
+  a6440     cbz      x1, #0xa6454                                
+  a6444     ldr      x8, [x19]                                   
+  a6448     mov      x0, x19                                     
+  a644c     ldr      x8, [x8, #0xb8]                             
+  a6450     blr      x8                                          
+  a6454     ldr      x8, [x19]                                   
+  a6458     adrp     x1, #0x180000                               
+  a645c     mov      x0, x19                                     
+  a6460     add      x1, x1, #0xe08                              
+  a6464     ldr      x8, [x8, #0x538]                            
+  a6468     blr      x8                                          
+  a646c     ldr      x2, [sp, #0x28]                             
+  a6470     cbnz     x2, #0xa64b0                                
+  a6474     adrp     x4, #0x180000                               
+  a6478     adrp     x5, #0x180000                               
+  a647c     adrp     x6, #0x180000                               
+  a6480     mov      x27, x0                                     
+  a6484     add      x1, sp, #0xa0                               
+  a6488     add      x2, sp, #0x28                               
+  a648c     mov      w3, #1                                      
+  a6490     mov      x0, x19                                     
+  a6494     add      x4, x4, #0xe10                              
+  a6498     add      x5, x5, #0xe24                              
+  a649c     add      x6, x6, #0xe30                              
+  a64a0     bl       #0xd390                                     
+  a64a4     tbnz     w0, #0, #0xa69d8                            
+  a64a8     ldr      x2, [sp, #0x28]                             
+  a64ac     mov      x0, x27                                     
+  a64b0     str      x0, [sp, #8]                                
+  a64b4     stp      x0, x26, [x29, #-0x70]                      
+  a64b8     ldr      x8, [x19]                                   
+  a64bc     ldr      x1, [sp, #0xa0]                             
+  a64c0     sub      x3, x29, #0x70                              
+  a64c4     mov      x0, x19                                     
+  a64c8     ldr      x8, [x8, #0x418]                            
+  a64cc     blr      x8                                          
+  a64d0     ldr      x8, [x19]                                   
+  a64d4     mov      x0, x19                                     
+  a64d8     ldr      x8, [x8, #0x720]                            
+  a64dc     blr      x8                                          
+  a64e0     and      w8, w0, #0xff                               
+  a64e4     cbnz     w8, #0xa69d8                                
+  a64e8     ldr      x2, [sp, #0x50]                             
+  a64ec     cbnz     x2, #0xa6524                                
+  a64f0     adrp     x4, #0x180000                               
+  a64f4     adrp     x5, #0x180000                               
+  a64f8     adrp     x6, #0x180000                               
+  a64fc     sub      x1, x29, #0xa0                              
+  a6500     add      x2, sp, #0x50                               
+  a6504     mov      x0, x19                                     
+  a6508     mov      w3, wzr                                     
+  a650c     add      x4, x4, #0xd10                              
+  a6510     add      x5, x5, #0xd40                              
+  a6514     add      x6, x6, #0xc24                              
+  a6518     bl       #0xd390                                     
+  a651c     tbnz     w0, #0, #0xa69d8                            
+  a6520     ldr      x2, [sp, #0x50]                             
+  a6524     ldr      x8, [x19]                                   
+  a6528     sub      x3, x29, #0x70                              
+  a652c     mov      x0, x19                                     
+  a6530     mov      x1, x23                                     
+  a6534     ldr      x8, [x8, #0x198]                            
+  a6538     blr      x8                                          
+  a653c     ldr      x8, [x19]                                   
+  a6540     mov      w27, w0                                     
+  a6544     mov      x0, x19                                     
+  a6548     ldr      x8, [x8, #0x720]                            
+  a654c     blr      x8                                          
+  a6550     and      w8, w0, #0xff                               
+  a6554     cbnz     w8, #0xa69d8                                
+  a6558     cmp      w27, #0xff                                  
+  a655c     b.ne     #0xa6650                                    
+  a6560     ldr      x2, [sp, #0x40]                             
+  a6564     cbnz     x2, #0xa659c                                
+  a6568     adrp     x4, #0x180000                               
+  a656c     adrp     x5, #0x180000                               
+  a6570     adrp     x6, #0x180000                               
+  a6574     sub      x1, x29, #0xa0                              
+  a6578     add      x2, sp, #0x40                               
+  a657c     mov      x0, x19                                     
+  a6580     mov      w3, wzr                                     
+  a6584     add      x4, x4, #0xd10                              
+  a6588     add      x5, x5, #0xda0                              
+  a658c     add      x6, x6, #0xc24                              
+  a6590     bl       #0xd390                                     
+  a6594     tbnz     w0, #0, #0xa69d8                            
+  a6598     ldr      x2, [sp, #0x40]                             
+  a659c     ldr      x8, [x19]                                   
+  a65a0     sub      x3, x29, #0x70                              
+  a65a4     mov      x0, x19                                     
+  a65a8     mov      x1, x23                                     
+  a65ac     ldr      x8, [x8, #0x198]                            
+  a65b0     blr      x8                                          
+  a65b4     ldr      x8, [x19]                                   
+  a65b8     mov      w27, w0                                     
+  a65bc     mov      x0, x19                                     
+  a65c0     ldr      x8, [x8, #0x720]                            
+  a65c4     blr      x8                                          
+  a65c8     and      w8, w0, #0xff                               
+  a65cc     cbnz     w8, #0xa69d8                                
+  a65d0     cmp      w27, #0x42                                  
+  a65d4     b.ne     #0xa6650                                    
+  a65d8     ldr      x2, [sp, #0x38]                             
+  a65dc     cbnz     x2, #0xa6614                                
+  a65e0     adrp     x4, #0x180000                               
+  a65e4     adrp     x5, #0x180000                               
+  a65e8     adrp     x6, #0x180000                               
+  a65ec     sub      x1, x29, #0xa0                              
+  a65f0     add      x2, sp, #0x38                               
+  a65f4     mov      x0, x19                                     
+  a65f8     mov      w3, wzr                                     
+  a65fc     add      x4, x4, #0xd10                              
+  a6600     add      x5, x5, #0xdc0                              
+  a6604     add      x6, x6, #0xc24                              
+  a6608     bl       #0xd390                                     
+  a660c     tbnz     w0, #0, #0xa69d8                            
+  a6610     ldr      x2, [sp, #0x38]                             
+  a6614     ldr      x8, [x19]                                   
+  a6618     sub      x3, x29, #0x70                              
+  a661c     mov      x0, x19                                     
+  a6620     mov      x1, x23                                     
+  a6624     ldr      x8, [x8, #0x198]                            
+  a6628     blr      x8                                          
+  a662c     ldr      x8, [x19]                                   
+  a6630     mov      w27, w0                                     
+  a6634     mov      x0, x19                                     
+  a6638     ldr      x8, [x8, #0x720]                            
+  a663c     blr      x8                                          
+  a6640     and      w8, w0, #0xff                               
+  a6644     cbnz     w8, #0xa69d8                                
+  a6648     cmp      w27, #3                                     
+  a664c     b.eq     #0xa67dc                                    
+  a6650     mov      w9, #0x649d0000                             
+  a6654     movk     w9, #0x6a1                                  
+  a6658     add      w8, w25, w9                                 
+  a665c     add      w8, w8, #1                                  
+  a6660     sub      w25, w8, w9                                 
+  a6664     cmp      w25, w24                                    
+  a6668     b.lt     #0xa5f6c                                    
+  a666c     b        #0xa6674                                    
+  a6670     mov      x23, xzr                                    
+  a6674     ldr      x8, [x19]                                   
+  a6678     mov      x0, x19                                     
+  a667c     mov      x1, x22                                     
+  a6680     ldr      x8, [x8, #0xb8]                             
+  a6684     blr      x8                                          
+  a6688     ldr      x1, [sp, #0x98]                             
+  a668c     cbnz     x1, #0xa66ac                                
+  a6690     adrp     x2, #0x180000                               
+  a6694     add      x2, x2, #0xe58                              
+  a6698     add      x1, sp, #0x98                               
+  a669c     mov      x0, x19                                     
+  a66a0     bl       #0xd190                                     
+  a66a4     tbnz     w0, #0, #0xa69d8                            
+  a66a8     ldr      x1, [sp, #0x98]                             
+  a66ac     ldr      x8, [x19]                                   
+  a66b0     mov      x0, x19                                     
+  a66b4     ldr      x8, [x8, #0xd8]                             
+  a66b8     blr      x8                                          
+  a66bc     ldr      x8, [x19]                                   
+  a66c0     mov      x22, x0                                     
+  a66c4     mov      x0, x19                                     
+  a66c8     ldr      x8, [x8, #0x720]                            
+  a66cc     blr      x8                                          
+  a66d0     and      w8, w0, #0xff                               
+  a66d4     cbnz     w8, #0xa69d8                                
+  a66d8     cbz      x22, #0xa69c0                               
+  a66dc     ldr      x2, [sp, #0x20]                             
+  a66e0     cbnz     x2, #0xa6718                                
+  a66e4     adrp     x4, #0x180000                               
+  a66e8     adrp     x5, #0x180000                               
+  a66ec     adrp     x6, #0x180000                               
+  a66f0     add      x4, x4, #0xe58                              
+  a66f4     add      x5, x5, #0xe64                              
+  a66f8     add      x6, x6, #0xe70                              
+  a66fc     add      x1, sp, #0x98                               
+  a6700     add      x2, sp, #0x20                               
+  a6704     mov      x0, x19                                     
+  a6708     mov      w3, wzr                                     
+  a670c     bl       #0xd390                                     
+  a6710     tbnz     w0, #0, #0xa69d8                            
+  a6714     ldr      x2, [sp, #0x20]                             
+  a6718     stur     x21, [x29, #-0x70]                          
+  a671c     ldr      x8, [x19]                                   
+  a6720     sub      x3, x29, #0x70                              
+  a6724     mov      x0, x19                                     
+  a6728     mov      x1, x22                                     
+  a672c     ldr      x8, [x8, #0x1f8]                            
+  a6730     blr      x8                                          
+  a6734     ldr      x8, [x19]                                   
+  a6738     mov      x0, x19                                     
+  a673c     ldr      x8, [x8, #0x720]                            
+  a6740     blr      x8                                          
+  a6744     and      w8, w0, #0xff                               
+  a6748     cbnz     w8, #0xa69d8                                
+  a674c     cbz      x21, #0xa69c0                               
+  a6750     ldr      x2, [sp, #0x18]                             
+  a6754     cbnz     x2, #0xa678c                                
+  a6758     adrp     x4, #0x180000                               
+  a675c     adrp     x5, #0x180000                               
+  a6760     adrp     x6, #0x180000                               
+  a6764     add      x4, x4, #0xea0                              
+  a6768     add      x5, x5, #0xeb8                              
+  a676c     add      x6, x6, #0xed0                              
+  a6770     add      x1, sp, #0x90                               
+  a6774     add      x2, sp, #0x18                               
+  a6778     mov      x0, x19                                     
+  a677c     mov      w3, wzr                                     
+  a6780     bl       #0xd390                                     
+  a6784     tbnz     w0, #0, #0xa69d8                            
+  a6788     ldr      x2, [sp, #0x18]                             
+  a678c     stur     x22, [x29, #-0x70]                          
+  a6790     ldr      x8, [x19]                                   
+  a6794     sub      x3, x29, #0x70                              
+  a6798     mov      x0, x19                                     
+  a679c     mov      x1, x21                                     
+  a67a0     ldr      x8, [x8, #0x1f8]                            
+  a67a4     blr      x8                                          
+  a67a8     ldr      x8, [x19]                                   
+  a67ac     mov      x0, x19                                     
+  a67b0     ldr      x8, [x8, #0x720]                            
+  a67b4     blr      x8                                          
+  a67b8     and      w8, w0, #0xff                               
+  a67bc     cbnz     w8, #0xa69d8                                
+  a67c0     cbz      x23, #0xa67dc                               
+  a67c4     ldr      x8, [x19]                                   
+  a67c8     mov      x0, x19                                     
+  a67cc     mov      x1, x23                                     
+  a67d0     ldr      x8, [x8, #0xb8]                             
+  a67d4     blr      x8                                          
+  a67d8     mov      x23, xzr                                    
+  a67dc     ldr      x2, [sp, #0x88]                             
+  a67e0     cbnz     x2, #0xa6818                                
+  a67e4     adrp     x4, #0x180000                               
+  a67e8     adrp     x5, #0x180000                               
+  a67ec     adrp     x6, #0x180000                               
+  a67f0     add      x4, x4, #0xad0                              
+  a67f4     add      x5, x5, #0xaf8                              
+  a67f8     add      x6, x6, #0xb00                              
+  a67fc     sub      x1, x29, #0x78                              
+  a6800     add      x2, sp, #0x88                               
+  a6804     mov      x0, x19                                     
+  a6808     mov      w3, wzr                                     
+  a680c     bl       #0xd160                                     
+  a6810     tbnz     w0, #0, #0xa6958                            
+  a6814     ldr      x2, [sp, #0x88]                             
+  a6818     ldr      x8, [x19]                                   
+  a681c     mov      x0, x19                                     
+  a6820     mov      x1, x20                                     
+  a6824     ldr      x8, [x8, #0x2f8]                            
+  a6828     blr      x8                                          
+  a682c     ldr      x8, [x19]                                   
+  a6830     mov      x24, x0                                     
+  a6834     mov      x0, x19                                     
+  a6838     ldr      x8, [x8, #0x720]                            
+  a683c     blr      x8                                          
+  a6840     and      w8, w0, #0xff                               
+  a6844     cbnz     w8, #0xa6958                                
+  a6848     cbz      x21, #0xa6860                               
+  a684c     ldr      x8, [x19]                                   
+  a6850     mov      x0, x19                                     
+  a6854     mov      x1, x21                                     
+  a6858     ldr      x8, [x8, #0xb8]                             
+  a685c     blr      x8                                          
+  a6860     ldr      x2, [sp, #0x80]                             
+  a6864     cbnz     x2, #0xa689c                                
+  a6868     adrp     x4, #0x180000                               
+  a686c     adrp     x5, #0x180000                               
+  a6870     adrp     x6, #0x180000                               
+  a6874     add      x4, x4, #0xad0                              
+  a6878     add      x5, x5, #0xb28                              
+  a687c     add      x6, x6, #0xb30                              
+  a6880     sub      x1, x29, #0x78                              
+  a6884     add      x2, sp, #0x80                               
+  a6888     mov      x0, x19                                     
+  a688c     mov      w3, wzr                                     
+  a6890     bl       #0xd160                                     
+  a6894     tbnz     w0, #0, #0xa6958                            
+  a6898     ldr      x2, [sp, #0x80]                             
+  a689c     ldr      x8, [x19]                                   
+  a68a0     mov      x0, x19                                     
+  a68a4     mov      x1, x20                                     
+  a68a8     ldr      x8, [x8, #0x2f8]                            
+  a68ac     blr      x8                                          
+  a68b0     ldr      x8, [x19]                                   
+  a68b4     mov      x20, x0                                     
+  a68b8     mov      x0, x19                                     
+  a68bc     ldr      x8, [x8, #0x720]                            
+  a68c0     blr      x8                                          
+  a68c4     and      w8, w0, #0xff                               
+  a68c8     cbnz     w8, #0xa6958                                
+  a68cc     cbz      x22, #0xa68e4                               
+  a68d0     ldr      x8, [x19]                                   
+  a68d4     mov      x0, x19                                     
+  a68d8     mov      x1, x22                                     
+  a68dc     ldr      x8, [x8, #0xb8]                             
+  a68e0     blr      x8                                          
+  a68e4     ldr      x2, [sp, #0x10]                             
+  a68e8     cbnz     x2, #0xa6920                                
+  a68ec     adrp     x4, #0x180000                               
+  a68f0     adrp     x5, #0x180000                               
+  a68f4     adrp     x6, #0x180000                               
+  a68f8     add      x4, x4, #0xb60                              
+  a68fc     add      x5, x5, #0xee8                              
+  a6900     add      x6, x6, #0xef0                              
+  a6904     sub      x1, x29, #0x80                              
+  a6908     add      x2, sp, #0x10                               
+  a690c     mov      w3, #1                                      
+  a6910     mov      x0, x19                                     
+  a6914     bl       #0xd390                                     
+  a6918     tbnz     w0, #0, #0xa6958                            
+  a691c     ldr      x2, [sp, #0x10]                             
+  a6920     stp      x24, x20, [x29, #-0x70]                     
+  a6924     stur     x23, [x29, #-0x60]                          
+  a6928     ldr      x8, [x19]                                   
+  a692c     ldur     x1, [x29, #-0x80]                           
+  a6930     sub      x3, x29, #0x70                              
+  a6934     mov      x0, x19                                     
+  a6938     ldr      x8, [x8, #0x3b8]                            
+  a693c     blr      x8                                          
+  a6940     ldr      x8, [x19]                                   
+  a6944     mov      x0, x19                                     
+  a6948     ldr      x8, [x8, #0x720]                            
+  a694c     blr      x8                                          
+  a6950     and      w8, w0, #0xff                               
+  a6954     cbz      w8, #0xa69d8                                
+  a6958     ldr      x8, [x19]                                   
+  a695c     mov      x0, x19                                     
+  a6960     ldr      x8, [x8, #0x78]                             
+  a6964     blr      x8                                          
+  a6968     ldr      x8, [x19]                                   
+  a696c     mov      x20, x0                                     
+  a6970     mov      x0, x19                                     
+  a6974     ldr      x8, [x8, #0x88]                             
+  a6978     blr      x8                                          
+  a697c     adrp     x2, #0x180000                               
+  a6980     add      x2, x2, #0xf60                              
+  a6984     mov      x0, x19                                     
+  a6988     mov      x1, x20                                     
+  a698c     bl       #0xd680                                     
+  a6990     tbnz     w0, #0, #0xa69d8                            
+  a6994     ldr      x8, [x19]                                   
+  a6998     mov      x0, x19                                     
+  a699c     mov      x1, x20                                     
+  a69a0     ldr      x8, [x8, #0x68]                             
+  a69a4     blr      x8                                          
+  a69a8     ldr      x8, [x19]                                   
+  a69ac     mov      x0, x19                                     
+  a69b0     mov      x1, x20                                     
+  a69b4     ldr      x8, [x8, #0xb8]                             
+  a69b8     blr      x8                                          
+  a69bc     b        #0xa69d8                                    
+  a69c0     adrp     x1, #0x180000                               
+  a69c4     adrp     x2, #0x180000                               
+  a69c8     add      x1, x1, #0xa90                              
+  a69cc     add      x2, x2, #0xab0                              
+  a69d0     mov      x0, x19                                     
+  a69d4     bl       #0xd6f0                                     
+  a69d8     mrs      x8, tpidr_el0                               
+  a69dc     ldr      x8, [x8, #0x28]                             
+  a69e0     ldur     x9, [x29, #-0x58]                           
+  a69e4     cmp      x8, x9                                      
+  a69e8     b.ne     #0xa6a0c                                    
+  a69ec     ldp      x29, x30, [sp, #0x150]                      
+  a69f0     ldp      x20, x19, [sp, #0x140]                      
+  a69f4     ldp      x22, x21, [sp, #0x130]                      
+  a69f8     ldp      x24, x23, [sp, #0x120]                      
+  a69fc     ldp      x26, x25, [sp, #0x110]                      
+  a6a00     ldp      x28, x27, [sp, #0x100]                      
+  a6a04     add      sp, sp, #0x160                              
+  a6a08     ret                                                  
+  a6a0c     bl       #0xd420                                     

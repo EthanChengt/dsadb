@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="a">16.0dip</dimen>
+    <dimen name="b">72.0dip</dimen>
+    <dimen name="c">56.0dip</dimen>
+    <dimen name="d">0.0dip</dimen>
+    <dimen name="e">0.0dip</dimen>
+    <dimen name="f">4.0dip</dimen>
+    <dimen name="g">16.0dip</dimen>
+    <dimen name="h">10.0dip</dimen>
+    <dimen name="i">6.0dip</dimen>
+    <dimen name="j">48.0dip</dimen>
+    <dimen name="k">180.0dip</dimen>
+    <dimen name="l">5.0dip</dimen>
+    <dimen name="m">-3.0dip</dimen>
+    <dimen name="n">48.0dip</dimen>
+    <dimen name="o">48.0dip</dimen>
+    <dimen name="p">36.0dip</dimen>
+    <dimen name="q">48.0dip</dimen>
+    <dimen name="r">48.0dip</dimen>
+    <item type="dimen" name="s">@dimen/z</item>
+    <dimen name="t">6.0dip</dimen>
+    <dimen name="u">8.0dip</dimen>
+    <item type="dimen" name="v">@dimen/a0</item>
+    <dimen name="w">720.0dip</dimen>
+    <dimen name="x">320.0dip</dimen>
+    <dimen name="y">2.0dip</dimen>
+    <dimen name="z">4.0dip</dimen>
+    <dimen name="a0">4.0dip</dimen>
+    <dimen name="a1">2.0dip</dimen>
+    <item type="dimen" name="a2">79.99999%</item>
+    <item type="dimen" name="a3">100.0%</item>
+    <dimen name="a4">320.0dip</dimen>
+    <dimen name="a5">320.0dip</dimen>
+    <dimen name="a6">8.0dip</dimen>
+    <dimen name="a7">8.0dip</dimen>
+    <item type="dimen" name="a8">65.0%</item>
+    <item type="dimen" name="a9">95.00001%</item>
+    <dimen name="a_">24.0dip</dimen>
+    <dimen name="aa">18.0dip</dimen>
+    <dimen name="ab">8.0dip</dimen>
+    <item type="dimen" name="ac">0.3</item>
+    <item type="dimen" name="ad">0.26</item>
+    <dimen name="ae">32.0dip</dimen>
+    <dimen name="af">8.0dip</dimen>
+    <dimen name="ag">8.0dip</dimen>
+    <dimen name="ah">7.0dip</dimen>
+    <dimen name="ai">4.0dip</dimen>
+    <dimen name="aj">10.0dip</dimen>
+    <dimen name="ak">16.0dip</dimen>
+    <dimen name="al">80.0dip</dimen>
+    <dimen name="am">64.0dip</dimen>
+    <dimen name="an">48.0dip</dimen>
+    <item type="dimen" name="ao">@dimen/a</item>
+    <dimen name="ap">296.0dip</dimen>
+    <dimen name="aq">4.0dip</dimen>
+    <dimen name="ar">48.0dip</dimen>
+    <dimen name="as">320.0dip</dimen>
+    <dimen name="at">2.0dip</dimen>
+    <dimen name="au">2.0dip</dimen>
+    <dimen name="av">20.0dip</dimen>
+    <dimen name="aw">0.0px</dimen>
+    <dimen name="ax">14.0sp</dimen>
+    <dimen name="ay">14.0sp</dimen>
+    <dimen name="az">14.0sp</dimen>
+    <dimen name="b0">12.0sp</dimen>
+    <dimen name="b1">34.0sp</dimen>
+    <dimen name="b2">45.0sp</dimen>
+    <dimen name="b3">56.0sp</dimen>
+    <dimen name="b4">112.0sp</dimen>
+    <dimen name="b5">24.0sp</dimen>
+    <dimen name="b6">22.0sp</dimen>
+    <dimen name="b7">18.0sp</dimen>
+    <dimen name="b8">14.0sp</dimen>
+    <dimen name="b9">16.0sp</dimen>
+    <dimen name="b_">14.0sp</dimen>
+    <dimen name="ba">16.0sp</dimen>
+    <dimen name="bb">16.0dip</dimen>
+    <dimen name="bc">20.0sp</dimen>
+    <dimen name="bd">20.0dip</dimen>
+    <dimen name="be">16.0dip</dimen>
+    <dimen name="bf">16.0dip</dimen>
+    <dimen name="bg">16.0dip</dimen>
+    <dimen name="bh">16.0dip</dimen>
+    <dimen name="bi">1.0dip</dimen>
+    <dimen name="bj">2.0dip</dimen>
+    <dimen name="bk">2.0dip</dimen>
+    <dimen name="bl">4.0dip</dimen>
+    <dimen name="bm">6.0dip</dimen>
+    <dimen name="bn">8.0dip</dimen>
+    <dimen name="bo">4.0dip</dimen>
+    <dimen name="bp">2.0dip</dimen>
+    <dimen name="bq">320.0dip</dimen>
+    <dimen name="br">320.0dip</dimen>
+    <dimen name="bs">100.0dip</dimen>
+    <dimen name="bt">4.0dip</dimen>
+    <dimen name="bu">168.0dip</dimen>
+    <dimen name="bv">96.0dip</dimen>
+    <dimen name="bw">14.0sp</dimen>
+    <dimen name="bx">8.0dip</dimen>
+    <dimen name="by">56.0dip</dimen>
+    <dimen name="bz">24.0dip</dimen>
+    <dimen name="c0">96.0dip</dimen>
+    <dimen name="c1">56.0dip</dimen>
+    <dimen name="c2">8.0dip</dimen>
+    <dimen name="c3">1.0dip</dimen>
+    <dimen name="c4">12.0sp</dimen>
+    <dimen name="c5">8.0dip</dimen>
+    <dimen name="c6">16.0dip</dimen>
+    <dimen name="c7">64.0dip</dimen>
+    <dimen name="c8">0.5dip</dimen>
+    <dimen name="c9">6.0dip</dimen>
+    <dimen name="c_">24.0dip</dimen>
+    <dimen name="ca">40.0dip</dimen>
+    <dimen name="cb">56.0dip</dimen>
+    <dimen name="cc">6.0dip</dimen>
+    <dimen name="cd">6.0dip</dimen>
+    <dimen name="ce">16.0dip</dimen>
+    <dimen name="cf">32.0dip</dimen>
+    <dimen name="cg">24.0dip</dimen>
+    <dimen name="ch">16.0dip</dimen>
+    <dimen name="ci">32.0dip</dimen>
+    <dimen name="cj">280.0dip</dimen>
+    <dimen name="ck">8.0dip</dimen>
+    <dimen name="cl">8.0dip</dimen>
+    <dimen name="cm">128.0dip</dimen>
+    <item type="dimen" name="cn">1.0</item>
+    <dimen name="co">0.0dip</dimen>
+    <dimen name="cp">6.0dip</dimen>
+    <dimen name="cq">0.0dip</dimen>
+    <dimen name="cr">-1.0px</dimen>
+    <dimen name="cs">-1.0px</dimen>
+    <dimen name="ct">12.0dip</dimen>
+    <dimen name="cu">14.0dip</dimen>
+    <dimen name="cv">24.0dip</dimen>
+    <dimen name="cw">14.0sp</dimen>
+    <dimen name="cx">264.0dip</dimen>
+    <dimen name="cy">72.0dip</dimen>
+    <dimen name="cz">14.0sp</dimen>
+    <dimen name="d0">12.0sp</dimen>
+    <dimen name="d1">5.0dip</dimen>
+    <item type="dimen" name="d2">0.3</item>
+    <item type="dimen" name="d3">0.26</item>
+    <dimen name="d4">16.0dip</dimen>
+    <dimen name="d5">8.0dip</dimen>
+    <dimen name="d6">0.0dip</dimen>
+    <dimen name="d7">50.0dip</dimen>
+    <item type="dimen" name="d8">0.26</item>
+    <item type="dimen" name="d9">0.2</item>
+    <item type="dimen" name="d_">0.12</item>
+    <item type="dimen" name="da">0.5</item>
+    <item type="dimen" name="db">0.38</item>
+    <item type="dimen" name="dc">0.7</item>
+    <item type="dimen" name="dd">0.54</item>
+    <dimen name="de">20.0dip</dimen>
+    <dimen name="df">800.0dip</dimen>
+    <dimen name="dg">120.0dip</dimen>
+    <item type="dimen" name="dh">0.38</item>
+    <item type="dimen" name="di">0.87</item>
+    <item type="dimen" name="dj">0.6</item>
+    <dimen name="dk">200.0px</dimen>
+    <dimen name="dl">100.0px</dimen>
+    <dimen name="dm">80.0dip</dimen>
+    <dimen name="dn">24.0dip</dimen>
+    <dimen name="do">24.0dip</dimen>
+    <dimen name="dp">80.0dip</dimen>
+    <dimen name="dq">24.0dip</dimen>
+    <dimen name="dr">4.0dip</dimen>
+    <dimen name="ds">4.0dip</dimen>
+    <dimen name="dt">4.0dip</dimen>
+    <dimen name="du">6.0dip</dimen>
+    <dimen name="dv">10.0sp</dimen>
+    <dimen name="dw">8.0dip</dimen>
+    <dimen name="dx">60.0dip</dimen>
+    <dimen name="dy">16.0dip</dimen>
+    <dimen name="dz">5.0dip</dimen>
+    <dimen name="e0">8.0dip</dimen>
+    <dimen name="e1">0.0dip</dimen>
+    <dimen name="e2">56.0dip</dimen>
+    <dimen name="e3">4.0dip</dimen>
+    <dimen name="e4">64.0dip</dimen>
+    <dimen name="e5">0.0dip</dimen>
+    <dimen name="e6">0.0dip</dimen>
+    <dimen name="e7">2.0dip</dimen>
+    <dimen name="e8">2.0dip</dimen>
+    <dimen name="e9">2.0dip</dimen>
+    <dimen name="e_">12.0dip</dimen>
+    <dimen name="ea">8.0dip</dimen>
+    <dimen name="eb">6.0dip</dimen>
+    <item type="dimen" name="ec">0.07</item>
+    <dimen name="ed">4.0dip</dimen>
+    <dimen name="ee">16.0dip</dimen>
+    <dimen name="ef">16.0dip</dimen>
+    <dimen name="eg">4.0dip</dimen>
+    <dimen name="eh">6.0dip</dimen>
+    <dimen name="ei">1.0dip</dimen>
+    <dimen name="ej">4.0dip</dimen>
+    <dimen name="ek">8.0dip</dimen>
+    <dimen name="el">8.0dip</dimen>
+    <dimen name="em">14.0sp</dimen>
+    <dimen name="en">0.0dip</dimen>
+    <dimen name="eo">52.0dip</dimen>
+    <dimen name="ep">8.0dip</dimen>
+    <dimen name="eq">0.0dip</dimen>
+    <dimen name="er">12.0dip</dimen>
+    <dimen name="es">15.0dip</dimen>
+    <dimen name="et">32.0dip</dimen>
+    <dimen name="eu">3.0dip</dimen>
+    <dimen name="ev">1.0dip</dimen>
+    <dimen name="ew">1.0dip</dimen>
+    <dimen name="ex">36.0dip</dimen>
+    <dimen name="ey">24.0dip</dimen>
+    <dimen name="ez">16.0dip</dimen>
+    <dimen name="f0">12.0dip</dimen>
+    <dimen name="f1">4.0dip</dimen>
+    <dimen name="f2">1.0dip</dimen>
+    <dimen name="f3">120.0dip</dimen>
+    <dimen name="f4">128.0dip</dimen>
+    <dimen name="f5">32.0dip</dimen>
+    <dimen name="f6">12.0dip</dimen>
+    <dimen name="f7">8.0dip</dimen>
+    <dimen name="f8">24.0dip</dimen>
+    <dimen name="f9">0.0dip</dimen>
+    <dimen name="f_">480.0dip</dimen>
+    <dimen name="fa">2.0dip</dimen>
+    <dimen name="fb">0.0dip</dimen>
+    <dimen name="fc">4.0dip</dimen>
+    <dimen name="fd">48.0dip</dimen>
+    <dimen name="fe">4.0dip</dimen>
+    <dimen name="ff">8.0dip</dimen>
+    <dimen name="fg">104.0dip</dimen>
+    <dimen name="fh">20.0dip</dimen>
+    <dimen name="fi">24.0dip</dimen>
+    <dimen name="fj">100.0dip</dimen>
+    <dimen name="fk">16.0dip</dimen>
+    <dimen name="fl">28.0dip</dimen>
+    <dimen name="fm">68.0dip</dimen>
+    <dimen name="fn">18.0dip</dimen>
+    <dimen name="fo">52.0dip</dimen>
+    <dimen name="fp">8.0dip</dimen>
+    <dimen name="fq">8.0dip</dimen>
+    <dimen name="fr">88.0dip</dimen>
+    <dimen name="fs">8.0dip</dimen>
+    <dimen name="ft">24.0dip</dimen>
+    <dimen name="fu">4.0dip</dimen>
+    <dimen name="fv">5.0dip</dimen>
+    <dimen name="fw">1.0dip</dimen>
+    <dimen name="fx">8.0dip</dimen>
+    <dimen name="fy">3.0dip</dimen>
+    <dimen name="fz">14.0sp</dimen>
+    <dimen name="g0">8.0dip</dimen>
+    <dimen name="g1">-8.0dip</dimen>
+    <dimen name="g2">8.0dip</dimen>
+    <dimen name="g3">12.0dip</dimen>
+    <dimen name="g4">24.0dip</dimen>
+    <dimen name="g5">0.0dip</dimen>
+    <dimen name="g6">0.0dip</dimen>
+    <dimen name="g7">6.0dip</dimen>
+    <dimen name="g8">20.0dip</dimen>
+    <dimen name="g9">24.0dip</dimen>
+    <dimen name="g_">24.0dip</dimen>
+    <dimen name="ga">16.0dip</dimen>
+    <dimen name="gb">48.0dip</dimen>
+    <dimen name="gc">120.0dip</dimen>
+    <dimen name="gd">20.0dip</dimen>
+    <dimen name="ge">16.0dip</dimen>
+    <dimen name="gf">12.0dip</dimen>
+    <dimen name="gg">0.0dip</dimen>
+    <dimen name="gh">2.0dip</dimen>
+    <dimen name="gi">6.0dip</dimen>
+    <dimen name="gj">6.0dip</dimen>
+    <dimen name="gk">48.0dip</dimen>
+    <dimen name="gl">2.0dip</dimen>
+    <dimen name="gm">6.0dip</dimen>
+    <item type="dimen" name="gn">0.0</item>
+    <item type="dimen" name="go">0.24</item>
+    <item type="dimen" name="gp">0.08</item>
+    <item type="dimen" name="gq">0.24</item>
+    <dimen name="gr">100.0dip</dimen>
+    <item type="dimen" name="gs">0.0</item>
+    <item type="dimen" name="gt">0.12</item>
+    <item type="dimen" name="gu">0.04</item>
+    <item type="dimen" name="gv">0.12</item>
+    <dimen name="gw">48.0dip</dimen>
+    <dimen name="gx">0.0dip</dimen>
+    <dimen name="gy">22.0dip</dimen>
+    <dimen name="gz">14.0dip</dimen>
+    <dimen name="h0">24.0dip</dimen>
+    <dimen name="h1">8.0dip</dimen>
+    <dimen name="h2">4.0dip</dimen>
+    <dimen name="h3">0.0dip</dimen>
+    <dimen name="h4">4.0dip</dimen>
+    <dimen name="h5">4.0dip</dimen>
+    <item type="dimen" name="h6">0.5</item>
+    <dimen name="h7">4.0dip</dimen>
+    <item type="dimen" name="h8">0.8</item>
+    <dimen name="h9">8.0dip</dimen>
+    <dimen name="h_">4.0dip</dimen>
+    <dimen name="ha">4.0dip</dimen>
+    <dimen name="hb">0.0dip</dimen>
+    <dimen name="hc">4.0dip</dimen>
+    <dimen name="hd">1.0dip</dimen>
+    <dimen name="he">2.0dip</dimen>
+    <dimen name="hf">4.0dip</dimen>
+    <dimen name="hg">16.0dip</dimen>
+    <dimen name="hh">4.0dip</dimen>
+    <dimen name="hi">56.0dip</dimen>
+    <dimen name="hj">200.0dip</dimen>
+    <dimen name="hk">8.0dip</dimen>
+    <dimen name="hl">32.0dip</dimen>
+    <dimen name="hm">13.0sp</dimen>
+    <dimen name="hn">12.0dip</dimen>
+    <dimen name="ho">8.0dip</dimen>
+    <dimen name="hp">64.0dip</dimen>
+    <dimen name="hq">64.0dip</dimen>
+    <dimen name="hr">10.0dip</dimen>
+    <item type="dimen" name="hs">@dimen/ho</item>
+    <dimen name="ht">16.0dip</dimen>
+    <dimen name="hu">4.0dip</dimen>
+    <dimen name="hv">3.0dip</dimen>
+    <dimen name="hw">24.0dip</dimen>
+    <dimen name="hx">13.0sp</dimen>
+    <dimen name="hy">10.0dip</dimen>
+    <dimen name="hz">5.0dip</dimen>
+    <dimen name="i0">0.0dip</dimen>
+    <dimen name="i1">0.0dip</dimen>
+    <dimen name="i2">0.0dip</dimen>
+    <dimen name="i3">15.0dip</dimen>
+    <dimen name="i4">36.0dip</dimen>
+    <dimen name="i5">2.0dip</dimen>
+    <dimen name="i6">2.0dip</dimen>
+    <dimen name="i7">2.0dip</dimen>
+    <dimen name="i8">2.0dip</dimen>
+    <dimen name="i9">52.0dip</dimen>
+    <dimen name="i_">2.0dip</dimen>
+    <dimen name="ia">16.0dip</dimen>
+    <dimen name="ib">8.0dip</dimen>
+    <dimen name="ic">8.0dip</dimen>
+    <dimen name="id">96.0dip</dimen>
+    <dimen name="ie">6.5dip</dimen>
+    <dimen name="if">0.0dip</dimen>
+    <dimen name="ig">16.0dip</dimen>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="23" android:compileSdkVersionCodename="6.0-2438415" package="adb.tool" platformBuildVersionCode="30" platformBuildVersionName="11">
+    <uses-feature android:name="android.hardware.usb.host"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+    <application android:allowBackup="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="true" android:icon="@drawable/bu" android:label="@string/ab" android:name="com.didjdk.adbhelper.MyApplication" android:roundIcon="@drawable/bv" android:supportsRtl="true" android:theme="@style/h">
+        <activity android:label="选择已安装应用" android:name="com.didjdk.adbhelper.AppPickerActivity"/>
+        <activity android:label="解锁高级版" android:name="com.didjdk.adbhelper.UnlockActivity"/>
+        <activity android:label="Fastboot" android:name="com.didjdk.adbhelper.FastbootActivity" android:theme="@style/i" android:windowSoftInputMode="stateHidden"/>
+        <activity android:label="@string/cb" android:name="com.didjdk.adbhelper.FeedbackActivity"/>
+        <activity android:label="@string/a2" android:name="com.didjdk.adbhelper.AboutActivity"/>
+        <activity android:label="@string/gk" android:name="com.didjdk.adbhelper.SettingsActivity"/>
+        <activity android:name="com.didjdk.adbhelper.RemoteActivity" android:theme="@style/j"/>
+        <activity android:name="com.didjdk.adbhelper.FilePickerActivity" android:theme="@style/k"/>
+        <activity android:name="com.didjdk.adbhelper.ConnectActivity" android:theme="@style/k" android:windowSoftInputMode="stateHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation|screenSize" android:name="com.didjdk.adbhelper.MainActivity" android:theme="@style/k" android:windowSoftInputMode="stateHidden"/>
+        <provider android:authorities="adb.tool.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/a"/>
+        </provider>
+    </application>
+</manifest>

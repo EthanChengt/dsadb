@@ -1,0 +1,115 @@
+# function a34ec size=456 insns=114
+  a34ec     sub      sp, sp, #0x70                               
+  a34f0     stp      x22, x21, [sp, #0x40]                       
+  a34f4     stp      x20, x19, [sp, #0x50]                       
+  a34f8     stp      x29, x30, [sp, #0x60]                       
+  a34fc     add      x29, sp, #0x60                              
+  a3500     mrs      x8, tpidr_el0                               
+  a3504     ldr      x8, [x8, #0x28]                             
+  a3508     mov      x19, x0                                     
+  a350c     mov      x20, x2                                     
+  a3510     stur     x8, [x29, #-0x28]                           
+  a3514     stp      xzr, xzr, [sp, #0x18]                       
+  a3518     stp      xzr, xzr, [sp, #8]                          
+  a351c     ldr      x8, [x19]                                   
+  a3520     ldr      x8, [x8, #0xc8]                             
+  a3524     blr      x8                                          
+  a3528     ldr      x8, [x19]                                   
+  a352c     mov      x21, x0                                     
+  a3530     mov      x0, x19                                     
+  a3534     mov      x1, x20                                     
+  a3538     ldr      x8, [x8, #0xc8]                             
+  a353c     blr      x8                                          
+  a3540     mov      x22, x0                                     
+  a3544     cbz      x22, #0xa3590                               
+  a3548     adrp     x2, #0x180000                               
+  a354c     add      x2, x2, #0x790                              
+  a3550     add      x1, sp, #0x20                               
+  a3554     mov      x0, x19                                     
+  a3558     bl       #0xd190                                     
+  a355c     tbnz     w0, #0, #0xa3590                            
+  a3560     ldr      x8, [x19]                                   
+  a3564     ldr      x1, [sp, #0x20]                             
+  a3568     mov      x0, x19                                     
+  a356c     ldr      x8, [x8, #0xd8]                             
+  a3570     blr      x8                                          
+  a3574     ldr      x8, [x19]                                   
+  a3578     mov      x20, x0                                     
+  a357c     mov      x0, x19                                     
+  a3580     ldr      x8, [x8, #0x720]                            
+  a3584     blr      x8                                          
+  a3588     and      w8, w0, #0xff                               
+  a358c     cbz      w8, #0xa35b8                                
+  a3590     mrs      x8, tpidr_el0                               
+  a3594     ldr      x8, [x8, #0x28]                             
+  a3598     ldur     x9, [x29, #-0x28]                           
+  a359c     cmp      x8, x9                                      
+  a35a0     b.ne     #0xa36b0                                    
+  a35a4     ldp      x29, x30, [sp, #0x60]                       
+  a35a8     ldp      x20, x19, [sp, #0x50]                       
+  a35ac     ldp      x22, x21, [sp, #0x40]                       
+  a35b0     add      sp, sp, #0x70                               
+  a35b4     ret                                                  
+  a35b8     cbz      x20, #0xa3694                               
+  a35bc     ldr      x2, [sp, #0x10]                             
+  a35c0     cbnz     x2, #0xa35f8                                
+  a35c4     adrp     x4, #0x180000                               
+  a35c8     adrp     x5, #0x180000                               
+  a35cc     adrp     x6, #0x180000                               
+  a35d0     add      x4, x4, #0x790                              
+  a35d4     add      x5, x5, #0x7f8                              
+  a35d8     add      x6, x6, #0x800                              
+  a35dc     add      x1, sp, #0x20                               
+  a35e0     add      x2, sp, #0x10                               
+  a35e4     mov      x0, x19                                     
+  a35e8     mov      w3, wzr                                     
+  a35ec     bl       #0xd390                                     
+  a35f0     tbnz     w0, #0, #0xa3590                            
+  a35f4     ldr      x2, [sp, #0x10]                             
+  a35f8     stp      x21, x22, [sp, #0x28]                       
+  a35fc     ldr      x8, [x19]                                   
+  a3600     add      x3, sp, #0x28                               
+  a3604     mov      x0, x19                                     
+  a3608     mov      x1, x20                                     
+  a360c     ldr      x8, [x8, #0x1f8]                            
+  a3610     blr      x8                                          
+  a3614     ldr      x8, [x19]                                   
+  a3618     mov      x0, x19                                     
+  a361c     ldr      x8, [x8, #0x720]                            
+  a3620     blr      x8                                          
+  a3624     and      w8, w0, #0xff                               
+  a3628     cbnz     w8, #0xa3590                                
+  a362c     ldr      x2, [sp, #8]                                
+  a3630     cbnz     x2, #0xa3668                                
+  a3634     adrp     x4, #0x180000                               
+  a3638     adrp     x5, #0x180000                               
+  a363c     adrp     x6, #0x180000                               
+  a3640     add      x4, x4, #0x850                              
+  a3644     add      x5, x5, #0x864                              
+  a3648     add      x6, x6, #0x86c                              
+  a364c     add      x1, sp, #0x18                               
+  a3650     add      x2, sp, #8                                  
+  a3654     mov      x0, x19                                     
+  a3658     mov      w3, wzr                                     
+  a365c     bl       #0xd390                                     
+  a3660     tbnz     w0, #0, #0xa3590                            
+  a3664     ldr      x2, [sp, #8]                                
+  a3668     ldr      x8, [x19]                                   
+  a366c     add      x3, sp, #0x28                               
+  a3670     mov      x0, x19                                     
+  a3674     mov      x1, x20                                     
+  a3678     ldr      x8, [x8, #0x1f8]                            
+  a367c     blr      x8                                          
+  a3680     ldr      x8, [x19]                                   
+  a3684     mov      x0, x19                                     
+  a3688     ldr      x8, [x8, #0x720]                            
+  a368c     blr      x8                                          
+  a3690     b        #0xa3590                                    
+  a3694     adrp     x1, #0x180000                               
+  a3698     adrp     x2, #0x180000                               
+  a369c     add      x1, x1, #0x7c0                              
+  a36a0     add      x2, x2, #0x7e0                              
+  a36a4     mov      x0, x19                                     
+  a36a8     bl       #0xd6f0                                     
+  a36ac     b        #0xa3590                                    
+  a36b0     bl       #0xd420                                     

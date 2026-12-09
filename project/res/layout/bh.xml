@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:gravity="center" android:background="?android:selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/gg" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:layout_marginStart="16.0dip" app:k0="l0" app:ko="l0" app:kr="l0" />
+    <TextView android:textSize="18.0sp" android:textColor="@color/a8" android:id="@id/po" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:text="TextView" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:k0="l0" app:k7="@id/bt" app:kn="@id/gg" app:kr="l0" />
+    <Button android:textColor="@color/e5" android:id="@id/bt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/a3" android:layout_marginEnd="32.0dip" app:k0="l0" app:k6="l0" app:kr="l0" style="@style/q4" />
+</androidx.constraintlayout.widget.ConstraintLayout>

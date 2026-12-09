@@ -1,0 +1,146 @@
+# function d96d8 size=580 insns=145
+  d96d8     sub      sp, sp, #0x80                               
+  d96dc     str      x23, [sp, #0x40]                            
+  d96e0     stp      x22, x21, [sp, #0x50]                       
+  d96e4     stp      x20, x19, [sp, #0x60]                       
+  d96e8     stp      x29, x30, [sp, #0x70]                       
+  d96ec     add      x29, sp, #0x70                              
+  d96f0     mrs      x8, tpidr_el0                               
+  d96f4     ldr      x8, [x8, #0x28]                             
+  d96f8     mov      x19, x0                                     
+  d96fc     mov      x21, x4                                     
+  d9700     mov      x22, x3                                     
+  d9704     str      x8, [sp, #0x38]                             
+  d9708     stp      xzr, xzr, [sp, #0x18]                       
+  d970c     stp      xzr, xzr, [sp, #8]                          
+  d9710     ldr      x8, [x19]                                   
+  d9714     mov      w23, w2                                     
+  d9718     ldr      x8, [x8, #0xc8]                             
+  d971c     blr      x8                                          
+  d9720     ldr      x8, [x19]                                   
+  d9724     mov      x20, x0                                     
+  d9728     mov      x0, x19                                     
+  d972c     mov      x1, x22                                     
+  d9730     ldr      x8, [x8, #0xc8]                             
+  d9734     blr      x8                                          
+  d9738     ldr      x8, [x19]                                   
+  d973c     mov      x0, x19                                     
+  d9740     mov      x1, x21                                     
+  d9744     ldr      x8, [x8, #0xc8]                             
+  d9748     blr      x8                                          
+  d974c     cmp      w23, #1                                     
+  d9750     mov      x21, x0                                     
+  d9754     b.ne     #0xd98ec                                    
+  d9758     cbz      x21, #0xd98d4                               
+  d975c     ldr      x8, [x19]                                   
+  d9760     mov      x0, x19                                     
+  d9764     mov      x1, x21                                     
+  d9768     ldr      x8, [x8, #0x558]                            
+  d976c     blr      x8                                          
+  d9770     ldr      x8, [x19]                                   
+  d9774     mov      w22, w0                                     
+  d9778     mov      x0, x19                                     
+  d977c     ldr      x8, [x8, #0x720]                            
+  d9780     blr      x8                                          
+  d9784     and      w8, w0, #0xff                               
+  d9788     cbnz     w8, #0xd98ec                                
+  d978c     cmp      w22, #1                                     
+  d9790     b.lt     #0xd97e8                                    
+  d9794     ldr      x8, [x19]                                   
+  d9798     mov      w3, #1                                      
+  d979c     add      x4, sp, #0x28                               
+  d97a0     mov      x0, x19                                     
+  d97a4     ldr      x8, [x8, #0x658]                            
+  d97a8     mov      x1, x21                                     
+  d97ac     mov      w2, wzr                                     
+  d97b0     blr      x8                                          
+  d97b4     ldr      x8, [x19]                                   
+  d97b8     ldr      w21, [sp, #0x28]                            
+  d97bc     mov      x0, x19                                     
+  d97c0     ldr      x8, [x8, #0x720]                            
+  d97c4     blr      x8                                          
+  d97c8     tst      w0, #0xff                                   
+  d97cc     cset     w8, ne                                      
+  d97d0     cmp      w21, #0                                     
+  d97d4     cset     w9, eq                                      
+  d97d8     and      w10, w9, w8                                 
+  d97dc     tbnz     w10, #0, #0xd98ec                           
+  d97e0     eor      w8, w9, w8                                  
+  d97e4     tbnz     w8, #0, #0xd98ec                            
+  d97e8     cbz      x20, #0xd98d4                               
+  d97ec     ldr      x2, [sp, #0x10]                             
+  d97f0     cbnz     x2, #0xd9828                                
+  d97f4     adrp     x4, #0x184000                               
+  d97f8     adrp     x5, #0x184000                               
+  d97fc     adrp     x6, #0x184000                               
+  d9800     add      x4, x4, #0x2b0                              
+  d9804     add      x5, x5, #0x2c8                              
+  d9808     add      x6, x6, #0x2e0                              
+  d980c     add      x1, sp, #0x20                               
+  d9810     add      x2, sp, #0x10                               
+  d9814     mov      x0, x19                                     
+  d9818     mov      w3, wzr                                     
+  d981c     bl       #0xd390                                     
+  d9820     tbnz     w0, #0, #0xd98ec                            
+  d9824     ldr      x2, [sp, #0x10]                             
+  d9828     mov      w8, #0x7f110000                             
+  d982c     movk     w8, #0xba                                   
+  d9830     str      w8, [sp, #0x28]                             
+  d9834     ldr      x8, [x19]                                   
+  d9838     add      x3, sp, #0x28                               
+  d983c     mov      x0, x19                                     
+  d9840     mov      x1, x20                                     
+  d9844     ldr      x8, [x8, #0x120]                            
+  d9848     blr      x8                                          
+  d984c     ldr      x8, [x19]                                   
+  d9850     mov      x21, x0                                     
+  d9854     mov      x0, x19                                     
+  d9858     ldr      x8, [x8, #0x720]                            
+  d985c     blr      x8                                          
+  d9860     and      w8, w0, #0xff                               
+  d9864     cbnz     w8, #0xd98ec                                
+  d9868     ldr      x2, [sp, #8]                                
+  d986c     cbnz     x2, #0xd98a4                                
+  d9870     adrp     x4, #0x184000                               
+  d9874     adrp     x5, #0x184000                               
+  d9878     adrp     x6, #0x184000                               
+  d987c     add      x4, x4, #0x2f8                              
+  d9880     add      x5, x5, #0x300                              
+  d9884     add      x6, x6, #0x310                              
+  d9888     add      x1, sp, #0x18                               
+  d988c     add      x2, sp, #8                                  
+  d9890     mov      w3, #1                                      
+  d9894     mov      x0, x19                                     
+  d9898     bl       #0xd390                                     
+  d989c     tbnz     w0, #0, #0xd98ec                            
+  d98a0     ldr      x2, [sp, #8]                                
+  d98a4     stp      x20, x21, [sp, #0x28]                       
+  d98a8     ldr      x8, [x19]                                   
+  d98ac     ldr      x1, [sp, #0x18]                             
+  d98b0     add      x3, sp, #0x28                               
+  d98b4     mov      x0, x19                                     
+  d98b8     ldr      x8, [x8, #0x478]                            
+  d98bc     blr      x8                                          
+  d98c0     ldr      x8, [x19]                                   
+  d98c4     mov      x0, x19                                     
+  d98c8     ldr      x8, [x8, #0x720]                            
+  d98cc     blr      x8                                          
+  d98d0     b        #0xd98ec                                    
+  d98d4     adrp     x1, #0x184000                               
+  d98d8     adrp     x2, #0x184000                               
+  d98dc     add      x1, x1, #0x270                              
+  d98e0     add      x2, x2, #0x290                              
+  d98e4     mov      x0, x19                                     
+  d98e8     bl       #0xd6f0                                     
+  d98ec     mrs      x8, tpidr_el0                               
+  d98f0     ldr      x8, [x8, #0x28]                             
+  d98f4     ldr      x9, [sp, #0x38]                             
+  d98f8     cmp      x8, x9                                      
+  d98fc     b.ne     #0xd9918                                    
+  d9900     ldp      x29, x30, [sp, #0x70]                       
+  d9904     ldp      x20, x19, [sp, #0x60]                       
+  d9908     ldp      x22, x21, [sp, #0x50]                       
+  d990c     ldr      x23, [sp, #0x40]                            
+  d9910     add      sp, sp, #0x80                               
+  d9914     ret                                                  
+  d9918     bl       #0xd420                                     

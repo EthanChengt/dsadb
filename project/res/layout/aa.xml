@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/a5" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_vertical" android:id="@id/i8" android:background="@drawable/ab" android:paddingTop="12.0dip" android:paddingBottom="12.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:paddingStart="8.0dip" android:paddingEnd="8.0dip" android:layout_marginStart="14.0dip" android:layout_marginEnd="14.0dip" app:k6="l0" app:ko="l0" app:kr="l0">
+            <ImageView android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="@color/x" app:p4="@drawable/ay" />
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="18.0sp" android:textColor="@color/e2" android:paddingBottom="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="已解锁高级版" />
+                <TextView android:textSize="14.0sp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="感谢您的支持！" />
+            </LinearLayout>
+        </LinearLayout>
+        <androidx.cardview.widget.CardView android:id="@id/cd" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" app:cc="8.0dip" app:ch="true" app:k6="l0" app:ko="l0" app:kq="@id/i8">
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/i3" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <TextView android:id="@id/if" android:visibility="visible" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="24.0dip" android:text="重要提示：在为本机进行刷机/恢复出厂设置/双清/ROOT/解锁BL等操作之前，一定要先取消解锁状态，否则支付单号将无法使用！" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:k0="l0" app:k6="l0" app:ko="l0" app:kq="@id/c6" />
+                <Button android:id="@id/c6" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="取消解锁" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:k6="l0" app:ko="l0" app:kr="l0" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView android:id="@id/ca" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" app:cc="8.0dip" app:ch="true" app:k6="l0" app:ko="l0" app:kq="@id/cd">
+            <LinearLayout android:orientation="vertical" android:paddingTop="4.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingStart="8.0dip">
+                <TextView android:textSize="14.0sp" android:textColor="@color/e4" android:id="@id/oq" android:paddingTop="12.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="解锁高级版后您可以使用以下功能：" android:lineSpacingExtra="4.0sp" android:paddingStart="12.0dip" android:paddingEnd="8.0dip" />
+                <LinearLayout android:gravity="center_vertical" android:background="?android:selectableItemBackground" android:paddingTop="12.0dip" android:paddingBottom="4.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="#ff009688" app:p4="@drawable/aq" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="18.0sp" android:textColor="@color/e2" android:paddingBottom="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="免root运行fastboot命令（实验性）" />
+                        <TextView android:textSize="14.0sp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="不需要root即可为其他手机OTG刷机" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:background="?android:selectableItemBackground" android:paddingTop="12.0dip" android:paddingBottom="4.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="#ff303f9f" app:p4="@drawable/e_" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="18.0sp" android:textColor="@color/e2" android:paddingBottom="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="应用搜索" />
+                        <TextView android:textSize="14.0sp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="在应用管理界面搜索应用" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:background="?android:selectableItemBackground" android:paddingTop="12.0dip" android:paddingBottom="4.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="@color/x" app:p4="@drawable/e8" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="18.0sp" android:textColor="@color/e2" android:paddingBottom="4.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="不限制同时连接设备数量" />
+                        <TextView android:textSize="14.0sp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="普通版最多只能同时连接2台设备" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:background="?android:selectableItemBackground" android:paddingTop="12.0dip" android:paddingBottom="4.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="#ffff9800" app:p4="@drawable/dx" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="18.0sp" android:textColor="@color/e2" android:paddingBottom="4.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="不限制文件多选数量" />
+                        <TextView android:textSize="14.0sp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="普通版一次最多可选5项文件" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:background="?android:selectableItemBackground" android:paddingTop="12.0dip" android:paddingBottom="4.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="#ff2196f3" app:p4="@drawable/cm" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="18.0sp" android:textColor="@color/e2" android:paddingBottom="4.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="从本机已安装应用选择apk安装" />
+                        <TextView android:textSize="14.0sp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="可直接向目标设备安装本机应用" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:background="?android:selectableItemBackground" android:paddingTop="12.0dip" android:paddingBottom="4.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="#ff689f38" app:p4="@drawable/am" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="18.0sp" android:textColor="@color/e2" android:paddingBottom="4.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="保存快捷命令" />
+                        <TextView android:textSize="14.0sp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="可保存多条命令，方便快速运行" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:background="?android:selectableItemBackground" android:paddingTop="12.0dip" android:paddingBottom="4.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="@color/x" app:p4="@drawable/ed" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="18.0sp" android:textColor="@color/e2" android:paddingBottom="4.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="未来更新的其他高级功能" />
+                        <TextView android:textSize="14.0sp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="敬请期待后续版本" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView android:id="@id/ce" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" app:cc="8.0dip" app:ch="true" app:k6="l0" app:ko="l0" app:kq="@id/ca">
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/i5" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <TextView android:textColor="@color/e4" android:id="@id/or" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="如需解锁，请点击支付，支付完成后24小时内将为支付单号开通激活权限。如24小时后仍无法解锁，请发邮件至didjdk@163.com。一个订单号只能同时激活指定数量设备。支付单号是激活唯一凭证，请妥善保管。" android:lineSpacingExtra="6.0sp" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:k6="l0" app:ko="l0" app:kr="l0" />
+                <ImageView android:id="@id/g8" android:layout_width="20.0dip" android:layout_height="20.0dip" android:tint="@color/e8" android:layout_marginEnd="4.0dip" app:k0="@id/qw" app:k7="@id/qw" app:kr="@id/qw" app:p4="@drawable/dy" />
+                <TextView android:textColor="@color/e8" android:id="@id/qw" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="解锁说明" android:layout_marginEnd="24.0dip" app:k0="@id/qs" app:k6="l0" app:kr="@id/qs" />
+                <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="@color/x" android:id="@id/qs" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="¥ ---" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" android:layout_marginStart="24.0dip" android:layout_marginEnd="16.0dip" app:k7="@id/g8" app:ko="l0" app:kq="@id/or" />
+                <Button android:id="@id/c7" android:layout_width="0.0dip" android:layout_height="52.0dip" android:layout_marginTop="24.0dip" android:text="支付" android:layout_marginStart="24.0dip" android:layout_marginEnd="24.0dip" app:k6="l0" app:ko="l0" app:kq="@id/qs" />
+                <Button android:id="@id/c8" android:layout_width="0.0dip" android:layout_height="52.0dip" android:layout_marginTop="16.0dip" android:layout_marginBottom="24.0dip" android:text=" 使用支付单号解锁" android:layout_marginStart="24.0dip" android:layout_marginEnd="24.0dip" app:k0="l0" app:k6="l0" app:ko="l0" app:kq="@id/c7" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

@@ -1,0 +1,7 @@
+## Java_com_didjdk_adbhelper_ConnectActivity_A__Landroid_hardware_usb_UsbDevice_2  (7935c, 892 bytes)
+  793f0                            x4=android/hardware/usb/UsbDevice  x5=getInterfaceCount  x6=()I
+  794b0                            x4=android/hardware/usb/UsbDevice  x5=getInterface
+  79538                            x5=getInterfaceClass
+  795a8                            x5=getInterfaceSubclass
+  79618                            x5=getInterfaceProtocol
+

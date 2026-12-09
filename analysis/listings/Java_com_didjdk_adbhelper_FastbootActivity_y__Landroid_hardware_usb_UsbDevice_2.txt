@@ -1,0 +1,146 @@
+# function dcef0 size=580 insns=145
+  dcef0     sub      sp, sp, #0x80                               
+  dcef4     stp      x22, x21, [sp, #0x50]                       
+  dcef8     stp      x20, x19, [sp, #0x60]                       
+  dcefc     stp      x29, x30, [sp, #0x70]                       
+  dcf00     add      x29, sp, #0x70                              
+  dcf04     mrs      x8, tpidr_el0                               
+  dcf08     ldr      x8, [x8, #0x28]                             
+  dcf0c     mov      x19, x0                                     
+  dcf10     mov      x21, x2                                     
+  dcf14     stur     x8, [x29, #-0x28]                           
+  dcf18     stp      xzr, xzr, [sp, #0x28]                       
+  dcf1c     stp      xzr, xzr, [sp, #0x18]                       
+  dcf20     stp      xzr, xzr, [sp, #8]                          
+  dcf24     ldr      x8, [x19]                                   
+  dcf28     ldr      x8, [x8, #0xc8]                             
+  dcf2c     blr      x8                                          
+  dcf30     ldr      x8, [x19]                                   
+  dcf34     mov      x20, x0                                     
+  dcf38     mov      x0, x19                                     
+  dcf3c     mov      x1, x21                                     
+  dcf40     ldr      x8, [x8, #0xc8]                             
+  dcf44     blr      x8                                          
+  dcf48     mov      x21, x0                                     
+  dcf4c     cbz      x21, #0xdd108                               
+  dcf50     cbz      x20, #0xdd0f0                               
+  dcf54     adrp     x4, #0x184000                               
+  dcf58     adrp     x5, #0x184000                               
+  dcf5c     adrp     x6, #0x184000                               
+  dcf60     add      x4, x4, #0x720                              
+  dcf64     add      x5, x5, #0x748                              
+  dcf68     add      x6, x6, #0x74c                              
+  dcf6c     add      x1, sp, #0x30                               
+  dcf70     add      x2, sp, #0x18                               
+  dcf74     mov      x0, x19                                     
+  dcf78     mov      w3, wzr                                     
+  dcf7c     bl       #0xd160                                     
+  dcf80     tbnz     w0, #0, #0xdd108                            
+  dcf84     ldr      x8, [x19]                                   
+  dcf88     ldr      x2, [sp, #0x18]                             
+  dcf8c     mov      x0, x19                                     
+  dcf90     mov      x1, x20                                     
+  dcf94     ldr      x8, [x8, #0x300]                            
+  dcf98     blr      x8                                          
+  dcf9c     ldr      x8, [x19]                                   
+  dcfa0     mov      w22, w0                                     
+  dcfa4     mov      x0, x19                                     
+  dcfa8     ldr      x8, [x8, #0x720]                            
+  dcfac     blr      x8                                          
+  dcfb0     eor      w8, w0, w22                                 
+  dcfb4     and      w9, w0, w22                                 
+  dcfb8     orr      w8, w9, w8                                  
+  dcfbc     and      w8, w8, #0xff                               
+  dcfc0     cbnz     w8, #0xdd108                                
+  dcfc4     ldr      x1, [sp, #0x28]                             
+  dcfc8     cbnz     x1, #0xdcfe8                                
+  dcfcc     adrp     x2, #0x184000                               
+  dcfd0     add      x2, x2, #0x750                              
+  dcfd4     add      x1, sp, #0x28                               
+  dcfd8     mov      x0, x19                                     
+  dcfdc     bl       #0xd190                                     
+  dcfe0     tbnz     w0, #0, #0xdd108                            
+  dcfe4     ldr      x1, [sp, #0x28]                             
+  dcfe8     ldr      x8, [x19]                                   
+  dcfec     mov      x0, x19                                     
+  dcff0     ldr      x8, [x8, #0xd8]                             
+  dcff4     blr      x8                                          
+  dcff8     ldr      x8, [x19]                                   
+  dcffc     mov      x22, x0                                     
+  dd000     mov      x0, x19                                     
+  dd004     ldr      x8, [x8, #0x720]                            
+  dd008     blr      x8                                          
+  dd00c     and      w8, w0, #0xff                               
+  dd010     cbnz     w8, #0xdd108                                
+  dd014     cbz      x22, #0xdd0f0                               
+  dd018     ldr      x2, [sp, #0x10]                             
+  dd01c     cbnz     x2, #0xdd054                                
+  dd020     adrp     x4, #0x184000                               
+  dd024     adrp     x5, #0x184000                               
+  dd028     adrp     x6, #0x184000                               
+  dd02c     add      x4, x4, #0x750                              
+  dd030     add      x5, x5, #0x778                              
+  dd034     add      x6, x6, #0x780                              
+  dd038     add      x1, sp, #0x28                               
+  dd03c     add      x2, sp, #0x10                               
+  dd040     mov      x0, x19                                     
+  dd044     mov      w3, wzr                                     
+  dd048     bl       #0xd390                                     
+  dd04c     tbnz     w0, #0, #0xdd108                            
+  dd050     ldr      x2, [sp, #0x10]                             
+  dd054     stp      x20, x21, [sp, #0x38]                       
+  dd058     ldr      x8, [x19]                                   
+  dd05c     add      x3, sp, #0x38                               
+  dd060     mov      x0, x19                                     
+  dd064     mov      x1, x22                                     
+  dd068     ldr      x8, [x8, #0x1f8]                            
+  dd06c     blr      x8                                          
+  dd070     ldr      x8, [x19]                                   
+  dd074     mov      x0, x19                                     
+  dd078     ldr      x8, [x8, #0x720]                            
+  dd07c     blr      x8                                          
+  dd080     and      w8, w0, #0xff                               
+  dd084     cbnz     w8, #0xdd108                                
+  dd088     ldr      x2, [sp, #8]                                
+  dd08c     cbnz     x2, #0xdd0c4                                
+  dd090     adrp     x4, #0x184000                               
+  dd094     adrp     x5, #0x184000                               
+  dd098     adrp     x6, #0x184000                               
+  dd09c     add      x4, x4, #0x7d0                              
+  dd0a0     add      x5, x5, #0x7e4                              
+  dd0a4     add      x6, x6, #0x7ec                              
+  dd0a8     add      x1, sp, #0x20                               
+  dd0ac     add      x2, sp, #8                                  
+  dd0b0     mov      x0, x19                                     
+  dd0b4     mov      w3, wzr                                     
+  dd0b8     bl       #0xd390                                     
+  dd0bc     tbnz     w0, #0, #0xdd108                            
+  dd0c0     ldr      x2, [sp, #8]                                
+  dd0c4     ldr      x8, [x19]                                   
+  dd0c8     add      x3, sp, #0x38                               
+  dd0cc     mov      x0, x19                                     
+  dd0d0     mov      x1, x22                                     
+  dd0d4     ldr      x8, [x8, #0x1f8]                            
+  dd0d8     blr      x8                                          
+  dd0dc     ldr      x8, [x19]                                   
+  dd0e0     mov      x0, x19                                     
+  dd0e4     ldr      x8, [x8, #0x720]                            
+  dd0e8     blr      x8                                          
+  dd0ec     b        #0xdd108                                    
+  dd0f0     adrp     x1, #0x184000                               
+  dd0f4     adrp     x2, #0x184000                               
+  dd0f8     add      x1, x1, #0x6e0                              
+  dd0fc     add      x2, x2, #0x700                              
+  dd100     mov      x0, x19                                     
+  dd104     bl       #0xd6f0                                     
+  dd108     mrs      x8, tpidr_el0                               
+  dd10c     ldr      x8, [x8, #0x28]                             
+  dd110     ldur     x9, [x29, #-0x28]                           
+  dd114     cmp      x8, x9                                      
+  dd118     b.ne     #0xdd130                                    
+  dd11c     ldp      x29, x30, [sp, #0x70]                       
+  dd120     ldp      x20, x19, [sp, #0x60]                       
+  dd124     ldp      x22, x21, [sp, #0x50]                       
+  dd128     add      sp, sp, #0x80                               
+  dd12c     ret                                                  
+  dd130     bl       #0xd420                                     

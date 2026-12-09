@@ -1,0 +1,424 @@
+# function bf03c size=1692 insns=423
+  bf03c     sub      sp, sp, #0xe0                               
+  bf040     stp      x24, x23, [sp, #0xa0]                       
+  bf044     stp      x22, x21, [sp, #0xb0]                       
+  bf048     stp      x20, x19, [sp, #0xc0]                       
+  bf04c     stp      x29, x30, [sp, #0xd0]                       
+  bf050     add      x29, sp, #0xd0                              
+  bf054     mrs      x8, tpidr_el0                               
+  bf058     ldr      x8, [x8, #0x28]                             
+  bf05c     mov      x19, x0                                     
+  bf060     mov      w22, w3                                     
+  bf064     mov      x21, x2                                     
+  bf068     stur     x8, [x29, #-0x38]                           
+  bf06c     stp      xzr, xzr, [x29, #-0x60]                     
+  bf070     stp      xzr, xzr, [sp, #0x60]                       
+  bf074     stp      xzr, xzr, [sp, #0x50]                       
+  bf078     stp      xzr, xzr, [sp, #0x40]                       
+  bf07c     stp      xzr, xzr, [sp, #0x30]                       
+  bf080     stp      xzr, xzr, [sp, #0x20]                       
+  bf084     stp      xzr, xzr, [sp, #0x10]                       
+  bf088     str      xzr, [sp, #8]                               
+  bf08c     ldr      x8, [x19]                                   
+  bf090     ldr      x8, [x8, #0xc8]                             
+  bf094     blr      x8                                          
+  bf098     ldr      x8, [x19]                                   
+  bf09c     mov      x20, x0                                     
+  bf0a0     mov      x0, x19                                     
+  bf0a4     mov      x1, x21                                     
+  bf0a8     ldr      x8, [x8, #0xc8]                             
+  bf0ac     blr      x8                                          
+  bf0b0     adrp     x2, #0x182000                               
+  bf0b4     mov      x21, x0                                     
+  bf0b8     add      x2, x2, #0x650                              
+  bf0bc     sub      x1, x29, #0x58                              
+  bf0c0     mov      x0, x19                                     
+  bf0c4     bl       #0xd190                                     
+  bf0c8     tbnz     w0, #0, #0xbf0fc                            
+  bf0cc     ldr      x8, [x19]                                   
+  bf0d0     ldur     x1, [x29, #-0x58]                           
+  bf0d4     mov      x0, x19                                     
+  bf0d8     ldr      x8, [x8, #0xd8]                             
+  bf0dc     blr      x8                                          
+  bf0e0     ldr      x8, [x19]                                   
+  bf0e4     mov      x23, x0                                     
+  bf0e8     mov      x0, x19                                     
+  bf0ec     ldr      x8, [x8, #0x720]                            
+  bf0f0     blr      x8                                          
+  bf0f4     and      w8, w0, #0xff                               
+  bf0f8     cbz      w8, #0xbf128                                
+  bf0fc     mrs      x8, tpidr_el0                               
+  bf100     ldr      x8, [x8, #0x28]                             
+  bf104     ldur     x9, [x29, #-0x38]                           
+  bf108     cmp      x8, x9                                      
+  bf10c     b.ne     #0xbf6d4                                    
+  bf110     ldp      x29, x30, [sp, #0xd0]                       
+  bf114     ldp      x20, x19, [sp, #0xc0]                       
+  bf118     ldp      x22, x21, [sp, #0xb0]                       
+  bf11c     ldp      x24, x23, [sp, #0xa0]                       
+  bf120     add      sp, sp, #0xe0                               
+  bf124     ret                                                  
+  bf128     cbz      x23, #0xbf6b8                               
+  bf12c     ldr      x2, [sp, #0x40]                             
+  bf130     cbnz     x2, #0xbf168                                
+  bf134     adrp     x4, #0x182000                               
+  bf138     adrp     x5, #0x182000                               
+  bf13c     adrp     x6, #0x182000                               
+  bf140     add      x4, x4, #0x650                              
+  bf144     add      x5, x5, #0x6a8                              
+  bf148     add      x6, x6, #0x6b0                              
+  bf14c     sub      x1, x29, #0x58                              
+  bf150     add      x2, sp, #0x40                               
+  bf154     mov      x0, x19                                     
+  bf158     mov      w3, wzr                                     
+  bf15c     bl       #0xd390                                     
+  bf160     tbnz     w0, #0, #0xbf0fc                            
+  bf164     ldr      x2, [sp, #0x40]                             
+  bf168     stur     x21, [x29, #-0x50]                          
+  bf16c     stur     wzr, [x29, #-0x48]                          
+  bf170     stur     w22, [x29, #-0x40]                          
+  bf174     ldr      x8, [x19]                                   
+  bf178     sub      x3, x29, #0x50                              
+  bf17c     mov      x0, x19                                     
+  bf180     mov      x1, x23                                     
+  bf184     ldr      x8, [x8, #0x1f8]                            
+  bf188     blr      x8                                          
+  bf18c     ldr      x8, [x19]                                   
+  bf190     mov      x0, x19                                     
+  bf194     ldr      x8, [x8, #0x720]                            
+  bf198     blr      x8                                          
+  bf19c     and      w8, w0, #0xff                               
+  bf1a0     cbnz     w8, #0xbf0fc                                
+  bf1a4     ldr      x2, [sp, #0x38]                             
+  bf1a8     cbnz     x2, #0xbf1e0                                
+  bf1ac     adrp     x4, #0x182000                               
+  bf1b0     adrp     x5, #0x182000                               
+  bf1b4     adrp     x6, #0x182000                               
+  bf1b8     add      x4, x4, #0x6c0                              
+  bf1bc     add      x5, x5, #0x6d4                              
+  bf1c0     add      x6, x6, #0x6e0                              
+  bf1c4     sub      x1, x29, #0x60                              
+  bf1c8     add      x2, sp, #0x38                               
+  bf1cc     mov      w3, #1                                      
+  bf1d0     mov      x0, x19                                     
+  bf1d4     bl       #0xd390                                     
+  bf1d8     tbnz     w0, #0, #0xbf0fc                            
+  bf1dc     ldr      x2, [sp, #0x38]                             
+  bf1e0     mov      w8, #0x1d290000                             
+  bf1e4     movk     w8, #0x7930                                 
+  bf1e8     sub      w9, w22, w8                                 
+  bf1ec     add      w9, w9, #8                                  
+  bf1f0     add      w8, w9, w8                                  
+  bf1f4     stur     w8, [x29, #-0x50]                           
+  bf1f8     ldr      x8, [x19]                                   
+  bf1fc     ldur     x1, [x29, #-0x60]                           
+  bf200     sub      x3, x29, #0x50                              
+  bf204     mov      x0, x19                                     
+  bf208     ldr      x8, [x8, #0x3a0]                            
+  bf20c     blr      x8                                          
+  bf210     ldr      x8, [x19]                                   
+  bf214     mov      x24, x0                                     
+  bf218     mov      x0, x19                                     
+  bf21c     ldr      x8, [x8, #0x720]                            
+  bf220     blr      x8                                          
+  bf224     and      w8, w0, #0xff                               
+  bf228     cbnz     w8, #0xbf0fc                                
+  bf22c     ldr      x8, [x19]                                   
+  bf230     mov      x0, x19                                     
+  bf234     mov      x1, x23                                     
+  bf238     ldr      x8, [x8, #0xb8]                             
+  bf23c     blr      x8                                          
+  bf240     ldr      x2, [sp, #0x50]                             
+  bf244     cbnz     x2, #0xbf27c                                
+  bf248     adrp     x4, #0x182000                               
+  bf24c     adrp     x5, #0x182000                               
+  bf250     adrp     x6, #0x182000                               
+  bf254     add      x4, x4, #0x700                              
+  bf258     add      x5, x5, #0x714                              
+  bf25c     add      x6, x6, #0x720                              
+  bf260     add      x1, sp, #0x68                               
+  bf264     add      x2, sp, #0x50                               
+  bf268     mov      w3, #1                                      
+  bf26c     mov      x0, x19                                     
+  bf270     bl       #0xd160                                     
+  bf274     tbnz     w0, #0, #0xbf0fc                            
+  bf278     ldr      x2, [sp, #0x50]                             
+  bf27c     ldr      x8, [x19]                                   
+  bf280     ldr      x1, [sp, #0x68]                             
+  bf284     mov      x0, x19                                     
+  bf288     ldr      x8, [x8, #0x488]                            
+  bf28c     blr      x8                                          
+  bf290     ldr      x8, [x19]                                   
+  bf294     mov      x23, x0                                     
+  bf298     mov      x0, x19                                     
+  bf29c     ldr      x8, [x8, #0x720]                            
+  bf2a0     blr      x8                                          
+  bf2a4     and      w8, w0, #0xff                               
+  bf2a8     cbnz     w8, #0xbf0fc                                
+  bf2ac     cbz      x24, #0xbf6b8                               
+  bf2b0     ldr      x2, [sp, #0x30]                             
+  bf2b4     cbnz     x2, #0xbf2ec                                
+  bf2b8     adrp     x4, #0x182000                               
+  bf2bc     adrp     x5, #0x182000                               
+  bf2c0     adrp     x6, #0x182000                               
+  bf2c4     add      x4, x4, #0x6c0                              
+  bf2c8     add      x5, x5, #0x738                              
+  bf2cc     add      x6, x6, #0x740                              
+  bf2d0     sub      x1, x29, #0x60                              
+  bf2d4     add      x2, sp, #0x30                               
+  bf2d8     mov      x0, x19                                     
+  bf2dc     mov      w3, wzr                                     
+  bf2e0     bl       #0xd390                                     
+  bf2e4     tbnz     w0, #0, #0xbf0fc                            
+  bf2e8     ldr      x2, [sp, #0x30]                             
+  bf2ec     stur     x23, [x29, #-0x50]                          
+  bf2f0     ldr      x8, [x19]                                   
+  bf2f4     sub      x3, x29, #0x50                              
+  bf2f8     mov      x0, x19                                     
+  bf2fc     mov      x1, x24                                     
+  bf300     ldr      x8, [x8, #0x120]                            
+  bf304     blr      x8                                          
+  bf308     ldr      x8, [x19]                                   
+  bf30c     mov      x23, x0                                     
+  bf310     mov      x0, x19                                     
+  bf314     ldr      x8, [x8, #0x720]                            
+  bf318     blr      x8                                          
+  bf31c     and      w8, w0, #0xff                               
+  bf320     cbnz     w8, #0xbf0fc                                
+  bf324     ldr      x8, [x19]                                   
+  bf328     mov      x0, x19                                     
+  bf32c     mov      x1, x24                                     
+  bf330     ldr      x8, [x8, #0xb8]                             
+  bf334     blr      x8                                          
+  bf338     cbz      x23, #0xbf6b8                               
+  bf33c     ldr      x2, [sp, #0x28]                             
+  bf340     cbnz     x2, #0xbf378                                
+  bf344     adrp     x4, #0x182000                               
+  bf348     adrp     x5, #0x182000                               
+  bf34c     adrp     x6, #0x182000                               
+  bf350     add      x4, x4, #0x6c0                              
+  bf354     add      x5, x5, #0x76c                              
+  bf358     add      x6, x6, #0x780                              
+  bf35c     sub      x1, x29, #0x60                              
+  bf360     add      x2, sp, #0x28                               
+  bf364     mov      x0, x19                                     
+  bf368     mov      w3, wzr                                     
+  bf36c     bl       #0xd390                                     
+  bf370     tbnz     w0, #0, #0xbf0fc                            
+  bf374     ldr      x2, [sp, #0x28]                             
+  bf378     sxtw     x8, w22                                     
+  bf37c     stur     x8, [x29, #-0x50]                           
+  bf380     ldr      x8, [x19]                                   
+  bf384     sub      x3, x29, #0x50                              
+  bf388     mov      x0, x19                                     
+  bf38c     mov      x1, x23                                     
+  bf390     ldr      x8, [x8, #0x120]                            
+  bf394     blr      x8                                          
+  bf398     ldr      x8, [x19]                                   
+  bf39c     mov      x24, x0                                     
+  bf3a0     mov      x0, x19                                     
+  bf3a4     ldr      x8, [x8, #0x720]                            
+  bf3a8     blr      x8                                          
+  bf3ac     and      w8, w0, #0xff                               
+  bf3b0     cbnz     w8, #0xbf0fc                                
+  bf3b4     cbz      x24, #0xbf3cc                               
+  bf3b8     ldr      x8, [x19]                                   
+  bf3bc     mov      x0, x19                                     
+  bf3c0     mov      x1, x24                                     
+  bf3c4     ldr      x8, [x8, #0xb8]                             
+  bf3c8     blr      x8                                          
+  bf3cc     ldr      x2, [sp, #0x20]                             
+  bf3d0     cbnz     x2, #0xbf408                                
+  bf3d4     adrp     x4, #0x182000                               
+  bf3d8     adrp     x5, #0x182000                               
+  bf3dc     adrp     x6, #0x182000                               
+  bf3e0     add      x4, x4, #0x6c0                              
+  bf3e4     add      x5, x5, #0x79c                              
+  bf3e8     add      x6, x6, #0x7a0                              
+  bf3ec     sub      x1, x29, #0x60                              
+  bf3f0     add      x2, sp, #0x20                               
+  bf3f4     mov      x0, x19                                     
+  bf3f8     mov      w3, wzr                                     
+  bf3fc     bl       #0xd390                                     
+  bf400     tbnz     w0, #0, #0xbf0fc                            
+  bf404     ldr      x2, [sp, #0x20]                             
+  bf408     stur     x21, [x29, #-0x50]                          
+  bf40c     stur     wzr, [x29, #-0x48]                          
+  bf410     stur     w22, [x29, #-0x40]                          
+  bf414     ldr      x8, [x19]                                   
+  bf418     sub      x3, x29, #0x50                              
+  bf41c     mov      x0, x19                                     
+  bf420     mov      x1, x23                                     
+  bf424     ldr      x8, [x8, #0x120]                            
+  bf428     blr      x8                                          
+  bf42c     ldr      x8, [x19]                                   
+  bf430     mov      x22, x0                                     
+  bf434     mov      x0, x19                                     
+  bf438     ldr      x8, [x8, #0x720]                            
+  bf43c     blr      x8                                          
+  bf440     and      w8, w0, #0xff                               
+  bf444     cbnz     w8, #0xbf0fc                                
+  bf448     cbz      x22, #0xbf460                               
+  bf44c     ldr      x8, [x19]                                   
+  bf450     mov      x0, x19                                     
+  bf454     mov      x1, x22                                     
+  bf458     ldr      x8, [x8, #0xb8]                             
+  bf45c     blr      x8                                          
+  bf460     cbz      x20, #0xbf6b8                               
+  bf464     ldr      x2, [sp, #0x48]                             
+  bf468     cbnz     x2, #0xbf4a0                                
+  bf46c     adrp     x4, #0x182000                               
+  bf470     adrp     x5, #0x182000                               
+  bf474     adrp     x6, #0x182000                               
+  bf478     add      x4, x4, #0x7c0                              
+  bf47c     add      x5, x5, #0x7e8                              
+  bf480     add      x6, x6, #0x7f0                              
+  bf484     add      x1, sp, #0x60                               
+  bf488     add      x2, sp, #0x48                               
+  bf48c     mov      x0, x19                                     
+  bf490     mov      w3, wzr                                     
+  bf494     bl       #0xd160                                     
+  bf498     tbnz     w0, #0, #0xbf0fc                            
+  bf49c     ldr      x2, [sp, #0x48]                             
+  bf4a0     ldr      x8, [x19]                                   
+  bf4a4     mov      x0, x19                                     
+  bf4a8     mov      x1, x20                                     
+  bf4ac     ldr      x8, [x8, #0x2f8]                            
+  bf4b0     blr      x8                                          
+  bf4b4     ldr      x8, [x19]                                   
+  bf4b8     mov      x22, x0                                     
+  bf4bc     mov      x0, x19                                     
+  bf4c0     ldr      x8, [x8, #0x720]                            
+  bf4c4     blr      x8                                          
+  bf4c8     and      w8, w0, #0xff                               
+  bf4cc     cbnz     w8, #0xbf0fc                                
+  bf4d0     cbz      x21, #0xbf4e8                               
+  bf4d4     ldr      x8, [x19]                                   
+  bf4d8     mov      x0, x19                                     
+  bf4dc     mov      x1, x21                                     
+  bf4e0     ldr      x8, [x8, #0xb8]                             
+  bf4e4     blr      x8                                          
+  bf4e8     ldr      x2, [sp, #0x18]                             
+  bf4ec     cbnz     x2, #0xbf524                                
+  bf4f0     adrp     x4, #0x182000                               
+  bf4f4     adrp     x5, #0x182000                               
+  bf4f8     adrp     x6, #0x182000                               
+  bf4fc     add      x4, x4, #0x6c0                              
+  bf500     add      x5, x5, #0x808                              
+  bf504     add      x6, x6, #0x810                              
+  bf508     sub      x1, x29, #0x60                              
+  bf50c     add      x2, sp, #0x18                               
+  bf510     mov      x0, x19                                     
+  bf514     mov      w3, wzr                                     
+  bf518     bl       #0xd390                                     
+  bf51c     tbnz     w0, #0, #0xbf0fc                            
+  bf520     ldr      x2, [sp, #0x18]                             
+  bf524     ldr      x8, [x19]                                   
+  bf528     sub      x3, x29, #0x50                              
+  bf52c     mov      x0, x19                                     
+  bf530     mov      x1, x23                                     
+  bf534     ldr      x8, [x8, #0x120]                            
+  bf538     blr      x8                                          
+  bf53c     ldr      x8, [x19]                                   
+  bf540     mov      x21, x0                                     
+  bf544     mov      x0, x19                                     
+  bf548     ldr      x8, [x8, #0x720]                            
+  bf54c     blr      x8                                          
+  bf550     and      w8, w0, #0xff                               
+  bf554     cbnz     w8, #0xbf0fc                                
+  bf558     cbz      x22, #0xbf6b8                               
+  bf55c     ldr      x2, [sp, #0x10]                             
+  bf560     cbnz     x2, #0xbf598                                
+  bf564     adrp     x4, #0x182000                               
+  bf568     adrp     x5, #0x182000                               
+  bf56c     adrp     x6, #0x182000                               
+  bf570     add      x4, x4, #0x820                              
+  bf574     add      x5, x5, #0x838                              
+  bf578     add      x6, x6, #0x840                              
+  bf57c     add      x1, sp, #0x58                               
+  bf580     add      x2, sp, #0x10                               
+  bf584     mov      x0, x19                                     
+  bf588     mov      w3, wzr                                     
+  bf58c     bl       #0xd390                                     
+  bf590     tbnz     w0, #0, #0xbf0fc                            
+  bf594     ldr      x2, [sp, #0x10]                             
+  bf598     stur     x21, [x29, #-0x50]                          
+  bf59c     ldr      x8, [x19]                                   
+  bf5a0     sub      x3, x29, #0x50                              
+  bf5a4     mov      x0, x19                                     
+  bf5a8     mov      x1, x22                                     
+  bf5ac     ldr      x8, [x8, #0x1f8]                            
+  bf5b0     blr      x8                                          
+  bf5b4     ldr      x8, [x19]                                   
+  bf5b8     mov      x0, x19                                     
+  bf5bc     ldr      x8, [x8, #0x720]                            
+  bf5c0     blr      x8                                          
+  bf5c4     and      w8, w0, #0xff                               
+  bf5c8     cbnz     w8, #0xbf0fc                                
+  bf5cc     ldr      x2, [sp, #0x48]                             
+  bf5d0     cbnz     x2, #0xbf608                                
+  bf5d4     adrp     x4, #0x182000                               
+  bf5d8     adrp     x5, #0x182000                               
+  bf5dc     adrp     x6, #0x182000                               
+  bf5e0     add      x4, x4, #0x7c0                              
+  bf5e4     add      x5, x5, #0x7e8                              
+  bf5e8     add      x6, x6, #0x7f0                              
+  bf5ec     add      x1, sp, #0x60                               
+  bf5f0     add      x2, sp, #0x48                               
+  bf5f4     mov      x0, x19                                     
+  bf5f8     mov      w3, wzr                                     
+  bf5fc     bl       #0xd160                                     
+  bf600     tbnz     w0, #0, #0xbf0fc                            
+  bf604     ldr      x2, [sp, #0x48]                             
+  bf608     ldr      x8, [x19]                                   
+  bf60c     mov      x0, x19                                     
+  bf610     mov      x1, x20                                     
+  bf614     ldr      x8, [x8, #0x2f8]                            
+  bf618     blr      x8                                          
+  bf61c     ldr      x8, [x19]                                   
+  bf620     mov      x20, x0                                     
+  bf624     mov      x0, x19                                     
+  bf628     ldr      x8, [x8, #0x720]                            
+  bf62c     blr      x8                                          
+  bf630     and      w8, w0, #0xff                               
+  bf634     cbnz     w8, #0xbf0fc                                
+  bf638     ldr      x8, [x19]                                   
+  bf63c     mov      x0, x19                                     
+  bf640     mov      x1, x22                                     
+  bf644     ldr      x8, [x8, #0xb8]                             
+  bf648     blr      x8                                          
+  bf64c     cbz      x20, #0xbf6b8                               
+  bf650     ldr      x2, [sp, #8]                                
+  bf654     cbnz     x2, #0xbf68c                                
+  bf658     adrp     x4, #0x182000                               
+  bf65c     adrp     x5, #0x182000                               
+  bf660     adrp     x6, #0x182000                               
+  bf664     add      x4, x4, #0x820                              
+  bf668     add      x5, x5, #0x848                              
+  bf66c     add      x6, x6, #0x850                              
+  bf670     add      x1, sp, #0x58                               
+  bf674     add      x2, sp, #8                                  
+  bf678     mov      x0, x19                                     
+  bf67c     mov      w3, wzr                                     
+  bf680     bl       #0xd390                                     
+  bf684     tbnz     w0, #0, #0xbf0fc                            
+  bf688     ldr      x2, [sp, #8]                                
+  bf68c     ldr      x8, [x19]                                   
+  bf690     sub      x3, x29, #0x50                              
+  bf694     mov      x0, x19                                     
+  bf698     mov      x1, x20                                     
+  bf69c     ldr      x8, [x8, #0x1f8]                            
+  bf6a0     blr      x8                                          
+  bf6a4     ldr      x8, [x19]                                   
+  bf6a8     mov      x0, x19                                     
+  bf6ac     ldr      x8, [x8, #0x720]                            
+  bf6b0     blr      x8                                          
+  bf6b4     b        #0xbf0fc                                    
+  bf6b8     adrp     x1, #0x182000                               
+  bf6bc     adrp     x2, #0x182000                               
+  bf6c0     add      x1, x1, #0x670                              
+  bf6c4     add      x2, x2, #0x690                              
+  bf6c8     mov      x0, x19                                     
+  bf6cc     bl       #0xd6f0                                     
+  bf6d0     b        #0xbf0fc                                    
+  bf6d4     bl       #0xd420                                     

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:kg="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.cardview.widget.CardView android:id="@id/cc" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" app:cc="12.0dip" app:cd="4.0dip" app:ch="true" app:k6="l0" app:ko="l0" app:kr="l0">
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/ge" android:layout_width="32.0dip" android:layout_height="32.0dip" android:tint="?e2" android:layout_marginStart="16.0dip" app:k0="l0" app:ko="l0" app:kr="l0" app:p4="@drawable/et" />
+                <TextView android:textSize="18.0sp" android:textColor="@color/e2" android:id="@id/oz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/ek" android:layout_marginStart="16.0dip" app:kn="@id/ge" app:kr="l0" />
+                <TextView android:id="@id/r4" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="16.0dip" android:text="@string/ed" app:k0="l0" app:ko="@id/oz" app:kq="@id/oz" />
+                <Switch android:textSize="18.0sp" android:id="@id/np" android:paddingLeft="16.0dip" android:paddingTop="24.0dip" android:paddingRight="16.0dip" android:paddingBottom="24.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="10.0dip" app:k0="l0" app:k6="l0" app:kr="l0" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView android:id="@id/ch" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="8.0dip" app:cc="8.0dip" app:ch="true" app:k7="@id/ci" app:kg="1.0" app:ko="l0" app:kq="@id/cc">
+            <androidx.constraintlayout.widget.ConstraintLayout android:background="?android:selectableItemBackground" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/g3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:tint="#ff00bcd4" android:layout_marginStart="16.0dip" app:k0="l0" app:ko="l0" app:kr="l0" app:p4="@drawable/cz" />
+                <TextView android:textSize="18.0sp" android:textColor="@color/e2" android:id="@id/od" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginBottom="24.0dip" android:text="修改DPI" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:k0="l0" app:k6="l0" app:kn="@id/g3" app:kr="l0" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView android:id="@id/ci" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginEnd="16.0dip" app:cc="8.0dip" app:ch="true" app:k0="@id/ch" app:k6="l0" app:kg="1.0" app:kn="@id/ch" app:kr="@id/ch">
+            <androidx.constraintlayout.widget.ConstraintLayout android:background="?android:selectableItemBackground" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/g4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:tint="#ffff5722" android:layout_marginStart="16.0dip" app:k0="l0" app:ko="l0" app:kr="l0" app:p4="@drawable/aw" />
+                <TextView android:textSize="18.0sp" android:textColor="@color/e2" android:id="@id/oe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginBottom="24.0dip" android:text="高级重启" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:k0="l0" app:k6="l0" app:kn="@id/g4" app:kr="l0" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView android:id="@id/cj" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="8.0dip" app:cc="8.0dip" app:ch="true" app:k7="@id/cf" app:kg="1.0" app:ko="l0" app:kq="@id/ch">
+            <androidx.constraintlayout.widget.ConstraintLayout android:background="?android:selectableItemBackground" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/g5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:tint="#ff8bc34a" android:layout_marginStart="16.0dip" app:k0="l0" app:ko="l0" app:kr="l0" app:p4="@drawable/c3" />
+                <TextView android:textSize="18.0sp" android:textColor="@color/e2" android:id="@id/of" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginBottom="24.0dip" android:text="屏幕截图" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:k0="l0" app:k6="l0" app:kn="@id/g5" app:kr="l0" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView android:id="@id/cf" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginEnd="16.0dip" app:cc="8.0dip" app:ch="true" app:k0="@id/cj" app:k6="l0" app:kg="1.0" app:kn="@id/cj" app:kr="@id/cj">
+            <androidx.constraintlayout.widget.ConstraintLayout android:background="?android:selectableItemBackground" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/g6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:tint="#ff673ab7" android:layout_marginStart="16.0dip" app:k0="l0" app:ko="l0" app:kr="l0" app:p4="@drawable/al" />
+                <TextView android:textSize="18.0sp" android:textColor="@color/e2" android:id="@id/og" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginBottom="24.0dip" android:text="激活应用" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:k0="l0" app:k6="l0" app:kn="@id/g6" app:kr="l0" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView android:id="@id/cg" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="8.0dip" app:cc="8.0dip" app:ch="true" app:k7="@id/cf" app:kg="1.0" app:ko="l0" app:kq="@id/cf">
+            <androidx.constraintlayout.widget.ConstraintLayout android:background="?android:selectableItemBackground" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/g7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:tint="#ffe91e63" android:layout_marginStart="16.0dip" app:k0="l0" app:ko="l0" app:kr="l0" app:p4="@drawable/ak" />
+                <TextView android:textSize="18.0sp" android:textColor="@color/e2" android:id="@id/oj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginBottom="24.0dip" android:text="动画调整" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:k0="l0" app:k6="l0" app:kn="@id/g7" app:kr="l0" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

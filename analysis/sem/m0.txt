@@ -1,0 +1,866 @@
+# Java_c_c_a_m0_handleMessage__Landroid_os_Message_2  (4790 insns)
+  2ce60    cbnz     x2 -> L_2ce98
+  2ce70    str "c/c/a/m0"
+  2ce74    str "a"
+  2ce78    str "Lcom/didjdk/adbhelper/FastbootActivity;"
+  2cea4    get a : Lcom/didjdk/adbhelper/FastbootActivity;   [c/c/a/m0]
+  2ced0    cbnz     x2 -> L_2cf08
+  2cee0    str "com/didjdk/adbhelper/FastbootActivity"
+  2cee4    str "S"
+  2cee8    str "Ljava/lang/StringBuilder;"
+  2cf14    get S : Ljava/lang/StringBuilder;   [com/didjdk/adbhelper/FastbootActivity]
+  2cf40    cbnz     x2 -> L_2cf78
+  2cf50    str "android/os/Message"
+  2cf54    str "obj"
+  2cf58    str "Ljava/lang/Object;"
+  2cf84    get obj : Ljava/lang/Object;   [android/os/Message]
+  2cfc0    cbnz     x2 -> L_2cfe0
+  2cfc8    str "java/lang/String"
+  2cfe4    str "java/lang/String"
+  2cff0    cast java/lang/String
+  2d018    cbnz     x2 -> L_2d050
+  2d028    str "java/lang/StringBuilder"
+  2d02c    str "append"
+  2d030    str "(Ljava/lang/String;)Ljava/lang/StringBuilder;"
+  2d064    StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  2d088    cbz      x22 -> L_2d0a0
+  2d0a4    cbnz     x2 -> L_2d0dc
+  2d0b4    str "com/didjdk/adbhelper/FastbootActivity"
+  2d0b8    str "s"
+  2d0bc    str "Z"
+  2d0e8    get s : Z   [com/didjdk/adbhelper/FastbootActivity]
+  2d128    str "# "
+  2d130    newstr
+  2d144    str "$ "
+  2d160    str "root"
+  2d17c    str "0|"
+  2d1b4    cbz      w8 -> L_2dc88
+  2d1b8    cbnz     x2 -> L_2d1f0
+  2d1c8    str "com/didjdk/adbhelper/FastbootActivity"
+  2d1cc    str "S"
+  2d1d0    str "Ljava/lang/StringBuilder;"
+  2d1fc    get S : Ljava/lang/StringBuilder;   [com/didjdk/adbhelper/FastbootActivity]
+  2d220    cbz      x26 -> L_2d238
+  2d238    cbz      x28 -> L_314f0
+  2d240    cbnz     x2 -> L_2d278
+  2d250    str "java/lang/StringBuilder"
+  2d254    str "toString"
+  2d258    str "()Ljava/lang/String;"
+  2d288    StringBuilder.toString()Ljava/lang/String;
+  2d2c4    cbnz     x2 -> L_2d2fc
+  2d2d4    str "com/didjdk/adbhelper/FastbootActivity"
+  2d2d8    str "q"
+  2d2dc    str "Ljava/lang/String;"
+  2d308    get q : Ljava/lang/String;   [com/didjdk/adbhelper/FastbootActivity]
+  2d32c    cbz      x27 -> L_314f0
+  2d334    cbnz     x2 -> L_2d36c
+  2d344    str "java/lang/String"
+  2d348    str "contains"
+  2d34c    str "(Ljava/lang/CharSequence;)Z"
+  2d380    String.contains(Ljava/lang/CharSequence;)Z
+  2d3a8    cbz      w8 -> L_2f7f0
+  2d3b0    cbnz     x2 -> L_2d3e8
+  2d3c0    str "com/didjdk/adbhelper/FastbootActivity"
+  2d3c4    str "L"
+  2d3c8    str "Landroid/widget/TextView;"
+  2d3f4    get L : Landroid/widget/TextView;   [com/didjdk/adbhelper/FastbootActivity]
+  2d42c    cbz      x28 -> L_2d4d4
+  2d430    cbz      x26 -> L_2d448
+  2d450    str "刷入完成 (100%)"
+  2d458    newstr
+  2d468    cbnz     x2 -> L_2d4a0
+  2d478    str "android/widget/TextView"
+  2d47c    str "setText"
+  2d480    str "(Ljava/lang/CharSequence;)V"
+  2d4b4    TextView.setText(Ljava/lang/CharSequence;)V
+  2d4d8    cbnz     x2 -> L_2d510
+  2d4e8    str "com/didjdk/adbhelper/FastbootActivity"
+  2d4ec    str "w"
+  2d4f0    str "Z"
+  2d520    put w : Z   [com/didjdk/adbhelper/FastbootActivity]
+  2d544    cbnz     x2 -> L_2d57c
+  2d554    str "com/didjdk/adbhelper/FastbootActivity"
+  2d558    str "S"
+  2d55c    str "Ljava/lang/StringBuilder;"
+  2d588    get S : Ljava/lang/StringBuilder;   [com/didjdk/adbhelper/FastbootActivity]
+  2d5ac    cbz      x28 -> L_2d5c4
+  2d5c4    cbz      x27 -> L_314f0
+  2d5cc    cbnz     x2 -> L_2d604
+  2d5dc    str "java/lang/StringBuilder"
+  2d5e0    str "toString"
+  2d5e4    str "()Ljava/lang/String;"
+  2d614    StringBuilder.toString()Ljava/lang/String;
+  2d650    cbnz     x2 -> L_2d688
+  2d660    str "com/didjdk/adbhelper/FastbootActivity"
+  2d664    str "q"
+  2d668    str "Ljava/lang/String;"
+  2d694    get q : Ljava/lang/String;   [com/didjdk/adbhelper/FastbootActivity]
+  2d6b8    cbz      x26 -> L_2d6d0
+  2d6d0    cbz      x28 -> L_314f0
+  2d6d8    cbnz     x2 -> L_2d710
+  2d6e8    str "java/lang/String"
+  2d6ec    str "split"
+  2d6f0    str "(Ljava/lang/String;)[Ljava/lang/String;"
+  2d724    String.split(Ljava/lang/String;)[Ljava/lang/String;
+  2d760    cbnz     x2 -> L_2d798
+  2d770    str "com/didjdk/adbhelper/FastbootActivity"
+  2d774    str "N"
+  2d778    str "Landroid/widget/TextView;"
+  2d7a4    get N : Landroid/widget/TextView;   [com/didjdk/adbhelper/FastbootActivity]
+  2d7c8    cbz      x27 -> L_2d7e0
+  2d7e0    cbz      x26 -> L_314f0
+  2d7f4    arr GetObjectArrayElement
+  2d818    cbz      x28 -> L_314f0
+  2d820    cbnz     x2 -> L_2d858
+  2d830    str "android/widget/TextView"
+  2d834    str "append"
+  2d838    str "(Ljava/lang/CharSequence;)V"
+  2d86c    TextView.append(Ljava/lang/CharSequence;)V
+  2d890    const 1
+  2d89c    arr GetObjectArrayElement
+  2d8d8    const 1
+  2d8e4    arr GetObjectArrayElement
+  2d91c    cbz      x28 -> L_314f0
+  2d924    cbnz     x2 -> L_2d95c
+  2d934    str "java/lang/String"
+  2d938    str "length"
+  2d93c    str "()I"
+  2d96c    String.length()I
+  2d990    cbz      x27 -> L_314f0
+  2d998    cbnz     x2 -> L_2d9d0
+  2d9a8    str "java/lang/String"
+  2d9ac    str "substring"
+  2d9b0    str "(II)Ljava/lang/String;"
+  2d9d0    const 0x7f750000
+  2d9fc    String.substring(II)Ljava/lang/String;
+  2da34    cbz      x26 -> L_314f0
+  2da3c    cbnz     x2 -> L_2da74
+  2da4c    str "java/lang/String"
+  2da50    str "replace"
+  2da54    str "(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;"
+  2da88    String.replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+  2dac0    cbz      x25 -> L_314f0
+  2dac8    cbnz     x2 -> L_2db00
+  2dad8    str "java/lang/String"
+  2dadc    str "contains"
+  2dae0    str "(Ljava/lang/CharSequence;)Z"
+  2db14    String.contains(Ljava/lang/CharSequence;)Z
+  2db3c    cbnz     w8 -> L_2db70
+  2db40    cbz      x21 -> L_2db58
+  2db74    cbnz     x2 -> L_2dbac
+  2db84    str "com/didjdk/adbhelper/FastbootActivity"
+  2db88    str "N"
+  2db8c    str "Landroid/widget/TextView;"
+  2dbb8    get N : Landroid/widget/TextView;   [com/didjdk/adbhelper/FastbootActivity]
+  2dbf4    cbnz     x2 -> L_2dc2c
+  2dc04    str "com/didjdk/adbhelper/FastbootActivity"
+  2dc08    str "z"
+  2dc0c    str "(Ljava/lang/String;I)Landroid/text/SpannableString;"
+  2dc44    FastbootActivity.z(Ljava/lang/String;I)Landroid/text/SpannableString;
+  2dc68    cbz      x21 -> L_303cc
+  2dc80    cbnz     x24 -> L_303d0
+  2dc84    b        #0x314f0 -> L_314f0
+  2dc88    cbnz     x2 -> L_2dcc0
+  2dc98    str "com/didjdk/adbhelper/FastbootActivity"
+  2dc9c    str "S"
+  2dca0    str "Ljava/lang/StringBuilder;"
+  2dccc    get S : Ljava/lang/StringBuilder;   [com/didjdk/adbhelper/FastbootActivity]
+  2dcf0    cbz      x26 -> L_2dd08
+  2dd10    cbnz     x2 -> L_2dd48
+  2dd20    str "java/lang/StringBuilder"
+  2dd24    str "toString"
+  2dd28    str "()Ljava/lang/String;"
+  2dd58    StringBuilder.toString()Ljava/lang/String;
+  2dd94    cbnz     x2 -> L_2ddcc
+  2dda4    str "com/didjdk/adbhelper/FastbootActivity"
+  2dda8    str "r"
+  2ddac    str "Ljava/lang/String;"
+  2ddd8    get r : Ljava/lang/String;   [com/didjdk/adbhelper/FastbootActivity]
+  2de04    cbnz     x2 -> L_2de3c
+  2de14    str "java/lang/String"
+  2de18    str "contains"
+  2de1c    str "(Ljava/lang/CharSequence;)Z"
+  2de50    String.contains(Ljava/lang/CharSequence;)Z
+  2de78    cbz      w8 -> L_2eeac
+  2de80    cbnz     x2 -> L_2deb8
+  2de90    str "com/didjdk/adbhelper/FastbootActivity"
+  2de94    str "S"
+  2de98    str "Ljava/lang/StringBuilder;"
+  2dec4    get S : Ljava/lang/StringBuilder;   [com/didjdk/adbhelper/FastbootActivity]
+  2defc    cbz      x27 -> L_314f0
+  2df04    cbnz     x2 -> L_2df3c
+  2df14    str "java/lang/StringBuilder"
+  2df18    str "toString"
+  2df1c    str "()Ljava/lang/String;"
+  2df4c    StringBuilder.toString()Ljava/lang/String;
+  2df70    cbz      x28 -> L_2df88
+  2df8c    cbnz     x2 -> L_2dfc4
+  2df9c    str "com/didjdk/adbhelper/FastbootActivity"
+  2dfa0    str "A"
+  2dfa4    str "Landroid/widget/TextView;"
+  2dfd0    get A : Landroid/widget/TextView;   [com/didjdk/adbhelper/FastbootActivity]
+  2e008    cbz      x26 -> L_2e020
+  2e028    str "已连接"
+  2e030    newstr
+  2e03c    cbz      x28 -> L_314f0
+  2e044    cbnz     x2 -> L_2e07c
+  2e054    str "android/widget/TextView"
+  2e058    str "setText"
+  2e05c    str "(Ljava/lang/CharSequence;)V"
+  2e090    TextView.setText(Ljava/lang/CharSequence;)V
+  2e0b4    cbnz     x2 -> L_2e0ec
+  2e0c4    str "com/didjdk/adbhelper/FastbootActivity"
+  2e0c8    str "S"
+  2e0cc    str "Ljava/lang/StringBuilder;"
+  2e0f8    get S : Ljava/lang/StringBuilder;   [com/didjdk/adbhelper/FastbootActivity]
+  2e130    cbz      x27 -> L_314f0
+  2e138    cbnz     x2 -> L_2e170
+  2e148    str "java/lang/StringBuilder"
+  2e14c    str "toString"
+  2e150    str "()Ljava/lang/String;"
+  2e180    StringBuilder.toString()Ljava/lang/String;
+  2e1b8    cbz      x26 -> L_2e1d0
+  2e1d8    str "\n"
+  2e1e0    newstr
+  2e1ec    cbz      x28 -> L_314f0
+  2e1f4    cbnz     x2 -> L_2e22c
+  2e204    str "java/lang/String"
+  2e208    str "split"
+  2e20c    str "(Ljava/lang/String;)[Ljava/lang/String;"
+  2e240    String.split(Ljava/lang/String;)[Ljava/lang/String;
+  2e27c    cbz      x8 -> L_314f0
+  2e28c    GetArrayLength
+  2e2b8    b.lt     #0x2ed28 -> L_2ed28
+  2e2dc    arr GetObjectArrayElement
+  2e300    cbz      x28 -> L_2e318
+  2e31c    cbnz     x2 -> L_2e354
+  2e33c    str "com/didjdk/adbhelper/FastbootActivity"
+  2e340    str "u"
+  2e344    str "Z"
+  2e360    get u : Z   [com/didjdk/adbhelper/FastbootActivity]
+  2e388    cbz      w8 -> L_2e740
+  2e390    cbnz     x2 -> L_2e3c8
+  2e3b0    str "com/didjdk/adbhelper/FastbootActivity"
+  2e3b4    str "v"
+  2e3b8    str "Z"
+  2e3d4    get v : Z   [com/didjdk/adbhelper/FastbootActivity]
+  2e3fc    cbz      w8 -> L_2e740
+  2e404    cbz      x8 -> L_2e41c
+  2e428    str "fastboot"
+  2e42c    newstr
+  2e43c    cbz      x8 -> L_314f0
+  2e444    cbnz     x2 -> L_2e47c
+  2e464    str "java/lang/String"
+  2e468    str "contains"
+  2e46c    str "(Ljava/lang/CharSequence;)Z"
+  2e494    String.contains(Ljava/lang/CharSequence;)Z
+  2e4bc    cbz      w8 -> L_2ea8c
+  2e4c4    cbnz     x2 -> L_2e4fc
+  2e4e4    str "com/didjdk/adbhelper/FastbootActivity"
+  2e4e8    str "s"
+  2e4ec    str "Z"
+  2e500    const 1
+  2e50c    put s : Z   [com/didjdk/adbhelper/FastbootActivity]
+  2e530    cbnz     x2 -> L_2e568
+  2e550    str "com/didjdk/adbhelper/FastbootActivity"
+  2e554    str "c0"
+  2e558    str "Landroid/os/Handler;"
+  2e574    get c0 : Landroid/os/Handler;   [com/didjdk/adbhelper/FastbootActivity]
+  2e59c    cbz      x8 -> L_2e5b4
+  2e5b4    cbz      x28 -> L_314f0
+  2e5bc    cbnz     x2 -> L_2e5f4
+  2e5dc    str "android/os/Handler"
+  2e5e0    str "sendEmptyMessage"
+  2e5e4    str "(I)Z"
+  2e5f4    const 2
+  2e60c    Handler.sendEmptyMessage(I)Z
+  2e630    cbnz     x2 -> L_2e668
+  2e650    str "com/didjdk/adbhelper/FastbootActivity"
+  2e654    str "z"
+  2e658    str "Landroid/widget/TextView;"
+  2e674    get z : Landroid/widget/TextView;   [com/didjdk/adbhelper/FastbootActivity]
+  2e6b0    cbnz     x2 -> L_2e6e8
+  2e6d0    str "java/lang/String"
+  2e6d4    str "replace"
+  2e6d8    str "(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;"
+  2e700    String.replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+  2e738    cbnz     x27 -> L_2ebfc
+  2e73c    b        #0x314f0 -> L_314f0
+  2e744    cbz      x8 -> L_2e75c
+  2e768    str "serialno:"
+  2e76c    newstr
+  2e77c    cbz      x8 -> L_314f0
+  2e784    cbnz     x2 -> L_2e7bc
+  2e7a4    str "java/lang/String"
+  2e7a8    str "contains"
+  2e7ac    str "(Ljava/lang/CharSequence;)Z"
+  2e7d4    String.contains(Ljava/lang/CharSequence;)Z
+  2e7fc    cbz      w8 -> L_2ea8c
+  2e804    cbnz     x2 -> L_2e83c
+  2e824    str "com/didjdk/adbhelper/FastbootActivity"
+  2e828    str "s"
+  2e82c    str "Z"
+  2e840    const 1
+  2e84c    put s : Z   [com/didjdk/adbhelper/FastbootActivity]
+  2e870    cbz      x8 -> L_2e888
+  2e894    str ":"
+  2e898    newstr
+  2e8a8    cbnz     x2 -> L_2e8e0
+  2e8c8    str "java/lang/String"
+  2e8cc    str "split"
+  2e8d0    str "(Ljava/lang/String;)[Ljava/lang/String;"
+  2e8f8    String.split(Ljava/lang/String;)[Ljava/lang/String;
+  2e920    cbz      x8 -> L_2e938
+  2e93c    cbz      x8 -> L_314f0
+  2e94c    GetArrayLength
+  2e978    b.ge     #0x2ea9c -> L_2ea9c
+  2e97c    cbnz     x2 -> L_2e9b4
+  2e99c    str "com/didjdk/adbhelper/FastbootActivity"
+  2e9a0    str "z"
+  2e9a4    str "Landroid/widget/TextView;"
+  2e9c0    get z : Landroid/widget/TextView;   [com/didjdk/adbhelper/FastbootActivity]
+  2e9fc    cbz      x8 -> L_2ea14
+  2ea20    str "无法获取序列号"
+  2ea24    newstr
+  2ea30    cbz      x28 -> L_314f0
+  2ea38    cbnz     x2 -> L_2ea70
+  2ea58    str "android/widget/TextView"
+  2ea5c    str "setText"
+  2ea60    str "(Ljava/lang/CharSequence;)V"
+  2ea88    b        #0x2ecd8 -> L_2ecd8
+  2ea98    b        #0x2ecf8 -> L_2ecf8
+  2ea9c    cbnz     x2 -> L_2ead4
+  2eabc    str "com/didjdk/adbhelper/FastbootActivity"
+  2eac0    str "z"
+  2eac4    str "Landroid/widget/TextView;"
+  2eae0    get z : Landroid/widget/TextView;   [com/didjdk/adbhelper/FastbootActivity]
+  2eb1c    cbnz     x2 -> L_2eb54
+  2eb3c    str "java/lang/String"
+  2eb40    str "split"
+  2eb44    str "(Ljava/lang/String;)[Ljava/lang/String;"
+  2eb6c    String.split(Ljava/lang/String;)[Ljava/lang/String;
+  2eba4    cbz      x28 -> L_314f0
+  2ebac    const 1
+  2ebb8    arr GetObjectArrayElement
+  2ebf8    cbz      x27 -> L_314f0
+  2ec00    cbnz     x2 -> L_2ec38
+  2ec20    str "java/lang/String"
+  2ec24    str "trim"
+  2ec28    str "()Ljava/lang/String;"
+  2ec48    String.trim()Ljava/lang/String;
+  2ec84    cbz      x8 -> L_314f0
+  2ec8c    cbnz     x2 -> L_2ecc4
+  2ecac    str "android/widget/TextView"
+  2ecb0    str "setText"
+  2ecb4    str "(Ljava/lang/CharSequence;)V"
+  2ecd8    TextView.setText(Ljava/lang/CharSequence;)V
+  2ecfc    const 0x5e70000
+  2ed24    b.lt     #0x2e2cc -> L_2e2cc
+  2ed2c    cbnz     x2 -> L_2ed64
+  2ed3c    str "com/didjdk/adbhelper/FastbootActivity"
+  2ed40    str "S"
+  2ed44    str "Ljava/lang/StringBuilder;"
+  2ed70    get S : Ljava/lang/StringBuilder;   [com/didjdk/adbhelper/FastbootActivity]
+  2eda8    cbz      x28 -> L_314f0
+  2edb0    cbnz     x2 -> L_2ede8
+  2edc0    str "java/lang/StringBuilder"
+  2edc4    str "length"
+  2edc8    str "()I"
+  2edf8    StringBuilder.length()I
+  2ee20    cbnz     x2 -> L_2ee58
+  2ee30    str "java/lang/StringBuilder"
+  2ee34    str "delete"
+  2ee38    str "(II)Ljava/lang/StringBuilder;"
+  2ee70    StringBuilder.delete(II)Ljava/lang/StringBuilder;
+  2ee94    cbz      x27 -> L_2eeac
+  2eeb0    cbnz     x2 -> L_2eee8
+  2eec0    str "com/didjdk/adbhelper/FastbootActivity"
+  2eec4    str "S"
+  2eec8    str "Ljava/lang/StringBuilder;"
+  2eef4    get S : Ljava/lang/StringBuilder;   [com/didjdk/adbhelper/FastbootActivity]
+  2ef34    cbnz     x2 -> L_2ef6c
+  2ef44    str "java/lang/StringBuilder"
+  2ef48    str "toString"
+  2ef4c    str "()Ljava/lang/String;"
+  2ef7c    StringBuilder.toString()Ljava/lang/String;
+  2efb8    cbnz     x2 -> L_2eff0
+  2efc8    str "com/didjdk/adbhelper/FastbootActivity"
+  2efcc    str "q"
+  2efd0    str "Ljava/lang/String;"
+  2effc    get q : Ljava/lang/String;   [com/didjdk/adbhelper/FastbootActivity]
+  2f020    cbz      x26 -> L_2f038
+  2f040    cbnz     x2 -> L_2f078
+  2f050    str "java/lang/String"
+  2f054    str "contains"
+  2f058    str "(Ljava/lang/CharSequence;)Z"
+  2f08c    String.contains(Ljava/lang/CharSequence;)Z
+  2f0d0    cbnz     x2 -> L_2f108
+  2f0e0    str "com/didjdk/adbhelper/FastbootActivity"
+  2f0e4    str "S"
+  2f0e8    str "Ljava/lang/StringBuilder;"
+  2f114    get S : Ljava/lang/StringBuilder;   [com/didjdk/adbhelper/FastbootActivity]
+  2f154    cbnz     x2 -> L_2f18c
+  2f164    str "java/lang/StringBuilder"
+  2f168    str "toString"
+  2f16c    str "()Ljava/lang/String;"
+  2f19c    StringBuilder.toString()Ljava/lang/String;
+  2f1d8    cbnz     x2 -> L_2f210
+  2f1e8    str "com/didjdk/adbhelper/FastbootActivity"
+  2f1ec    str "q"
+  2f1f0    str "Ljava/lang/String;"
+  2f21c    get q : Ljava/lang/String;   [com/didjdk/adbhelper/FastbootActivity]
+  2f240    cbz      x27 -> L_2f258
+  2f260    cbnz     x2 -> L_2f298
+  2f270    str "java/lang/String"
+  2f274    str "split"
+  2f278    str "(Ljava/lang/String;)[Ljava/lang/String;"
+  2f2ac    String.split(Ljava/lang/String;)[Ljava/lang/String;
+  2f2ec    const 1
+  2f2f8    arr GetObjectArrayElement
+  2f31c    cbz      x26 -> L_2f334
+  2f338    const 1
+  2f344    arr GetObjectArrayElement
+  2f384    cbnz     x2 -> L_2f3bc
+  2f394    str "java/lang/String"
+  2f398    str "length"
+  2f39c    str "()I"
+  2f3cc    String.length()I
+  2f3f8    cbnz     x2 -> L_2f430
+  2f408    str "java/lang/String"
+  2f40c    str "substring"
+  2f410    str "(II)Ljava/lang/String;"
+  2f430    const 0x35e30000
+  2f45c    String.substring(II)Ljava/lang/String;
+  2f49c    cbnz     x2 -> L_2f4d4
+  2f4ac    str "java/lang/String"
+  2f4b0    str "replace"
+  2f4b4    str "(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;"
+  2f4e8    String.replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+  2f528    cbnz     x2 -> L_2f560
+  2f538    str "java/lang/String"
+  2f53c    str "contains"
+  2f540    str "(Ljava/lang/CharSequence;)Z"
+  2f574    String.contains(Ljava/lang/CharSequence;)Z
+  2f59c    cbnz     w8 -> L_2f5d0
+  2f5a0    cbz      x21 -> L_2f5b8
+  2f5d4    cbnz     x2 -> L_2f60c
+  2f5e4    str "com/didjdk/adbhelper/FastbootActivity"
+  2f5e8    str "t"
+  2f5ec    str "Z"
+  2f618    get t : Z   [com/didjdk/adbhelper/FastbootActivity]
+  2f640    cbz      w8 -> L_307cc
+  2f648    cbnz     x2 -> L_2f680
+  2f658    str "com/didjdk/adbhelper/FastbootActivity"
+  2f65c    str "S"
+  2f660    str "Ljava/lang/StringBuilder;"
+  2f68c    get S : Ljava/lang/StringBuilder;   [com/didjdk/adbhelper/FastbootActivity]
+  2f6b0    cbz      x26 -> L_2f6c8
+  2f6d0    cbnz     x2 -> L_2f708
+  2f6e0    str "java/lang/StringBuilder"
+  2f6e4    str "length"
+  2f6e8    str "()I"
+  2f718    StringBuilder.length()I
+  2f740    cbnz     x2 -> L_2f778
+  2f750    str "java/lang/StringBuilder"
+  2f754    str "delete"
+  2f758    str "(II)Ljava/lang/StringBuilder;"
+  2f790    StringBuilder.delete(II)Ljava/lang/StringBuilder;
+  2f7f4    cbnz     x2 -> L_2f82c
+  2f804    str "com/didjdk/adbhelper/FastbootActivity"
+  2f808    str "S"
+  2f80c    str "Ljava/lang/StringBuilder;"
+  2f838    get S : Ljava/lang/StringBuilder;   [com/didjdk/adbhelper/FastbootActivity]
+  2f870    cbz      x24 -> L_314f0
+  2f878    cbnz     x2 -> L_2f8b0
+  2f888    str "java/lang/StringBuilder"
+  2f88c    str "toString"
+  2f890    str "()Ljava/lang/String;"
+  2f8c0    StringBuilder.toString()Ljava/lang/String;
+  2f8f8    cbz      x21 -> L_2f910
+  2f918    str "waiting for tcp:localhost"
+  2f920    newstr
+  2f92c    cbz      x25 -> L_314f0
+  2f934    cbnz     x2 -> L_2f96c
+  2f944    str "java/lang/String"
+  2f948    str "contains"
+  2f94c    str "(Ljava/lang/CharSequence;)Z"
+  2f980    String.contains(Ljava/lang/CharSequence;)Z
+  2f9a8    cbz      w8 -> L_2fe0c
+  2f9c4    cbnz     x1 -> L_2f9e4
+  2f9cc    str "android/widget/Toast"
+  2f9ec    AllocObject
+  2fa10    cbz      x24 -> L_314f0
+  2fa18    cbnz     x2 -> L_2fa50
+  2fa28    str "android/widget/Toast"
+  2fa2c    str "<init>"
+  2fa30    str "(Landroid/content/Context;)V"
+  2fa64    Toast.<init>(Landroid/content/Context;)V
+  2fa84    cbz      x23 -> L_2fa9c
+  2faa0    cbnz     x2 -> L_2fad8
+  2fab0    str "android/view/View"
+  2fab4    str "inflate"
+  2fab8    str "(Landroid/content/Context;ILandroid/view/ViewGroup;)Landroid/view/View;"
+  2fac4    const 1
+  2fad8    const 0x7f0c0000
+  2fafc    View.inflate(Landroid/content/Context;ILandroid/view/ViewGroup;)Landroid/view/View;
+  2fb20    cbz      x21 -> L_2fb38
+  2fb38    cbz      x23 -> L_314f0
+  2fb40    cbnz     x2 -> L_2fb78
+  2fb50    str "android/view/View"
+  2fb54    str "findViewById"
+  2fb58    str "(I)Landroid/view/View;"
+  2fb78    const 0x7f090000
+  2fb98    View.findViewById(I)Landroid/view/View;
+  2fbc0    cbnz     x2 -> L_2fbe0
+  2fbc8    str "android/widget/TextView"
+  2fbe4    str "android/widget/TextView"
+  2fbf0    cast android/widget/TextView
+  2fc10    cbz      x22 -> L_2fc28
+  2fc30    str "设备连接异常，请退出软件再试"
+  2fc38    newstr
+  2fc44    cbz      x21 -> L_314f0
+  2fc4c    cbnz     x2 -> L_2fc84
+  2fc5c    str "android/widget/TextView"
+  2fc60    str "setText"
+  2fc64    str "(Ljava/lang/CharSequence;)V"
+  2fc98    TextView.setText(Ljava/lang/CharSequence;)V
+  2fcbc    cbnz     x2 -> L_2fcf4
+  2fccc    str "android/widget/Toast"
+  2fcd0    str "setView"
+  2fcd4    str "(Landroid/view/View;)V"
+  2fd08    Toast.setView(Landroid/view/View;)V
+  2fd2c    cbnz     x2 -> L_2fd64
+  2fd3c    str "android/widget/Toast"
+  2fd40    str "setDuration"
+  2fd44    str "(I)V"
+  2fd64    const 1
+  2fd7c    Toast.setDuration(I)V
+  2fda0    cbnz     x2 -> L_2fdd8
+  2fdb0    str "android/widget/Toast"
+  2fdb4    str "show"
+  2fdb8    str "()V"
+  2fde8    Toast.show()V
+  2fe08    b        #0x30414 -> L_30414
+  2fe10    cbnz     x2 -> L_2fe48
+  2fe20    str "com/didjdk/adbhelper/FastbootActivity"
+  2fe24    str "S"
+  2fe28    str "Ljava/lang/StringBuilder;"
+  2fe54    get S : Ljava/lang/StringBuilder;   [com/didjdk/adbhelper/FastbootActivity]
+  2fe8c    cbz      x24 -> L_314f0
+  2fe94    cbnz     x2 -> L_2fecc
+  2fea4    str "java/lang/StringBuilder"
+  2fea8    str "toString"
+  2feac    str "()Ljava/lang/String;"
+  2fedc    StringBuilder.toString()Ljava/lang/String;
+  2ff14    cbz      x21 -> L_2ff2c
+  2ff34    str "not support TCP fastboot"
+  2ff3c    newstr
+  2ff48    cbz      x25 -> L_314f0
+  2ff50    cbnz     x2 -> L_2ff88
+  2ff60    str "java/lang/String"
+  2ff64    str "contains"
+  2ff68    str "(Ljava/lang/CharSequence;)Z"
+  2ff9c    String.contains(Ljava/lang/CharSequence;)Z
+  2ffc4    cbnz     w8 -> L_2f9ac
+  2ffcc    cbnz     x2 -> L_30004
+  2ffdc    str "com/didjdk/adbhelper/FastbootActivity"
+  2ffe0    str "N"
+  2ffe4    str "Landroid/widget/TextView;"
+  30010    get N : Landroid/widget/TextView;   [com/didjdk/adbhelper/FastbootActivity]
+  3004c    cbnz     x2 -> L_30084
+  3005c    str "com/didjdk/adbhelper/FastbootActivity"
+  30060    str "S"
+  30064    str "Ljava/lang/StringBuilder;"
+  30090    get S : Ljava/lang/StringBuilder;   [com/didjdk/adbhelper/FastbootActivity]
+  300b4    cbz      x21 -> L_300cc
+  300cc    cbz      x22 -> L_314f0
+  300d4    cbnz     x2 -> L_3010c
+  300e4    str "java/lang/StringBuilder"
+  300e8    str "toString"
+  300ec    str "()Ljava/lang/String;"
+  3011c    StringBuilder.toString()Ljava/lang/String;
+  30154    cbz      x24 -> L_314f0
+  3015c    cbnz     x2 -> L_30194
+  3016c    str "android/widget/TextView"
+  30170    str "append"
+  30174    str "(Ljava/lang/CharSequence;)V"
+  301a8    TextView.append(Ljava/lang/CharSequence;)V
+  301cc    cbnz     x2 -> L_30204
+  301dc    str "com/didjdk/adbhelper/FastbootActivity"
+  301e0    str "w"
+  301e4    str "Z"
+  30210    get w : Z   [com/didjdk/adbhelper/FastbootActivity]
+  30238    cbz      w8 -> L_30414
+  30240    cbnz     x2 -> L_30278
+  30250    str "com/didjdk/adbhelper/FastbootActivity"
+  30254    str "J"
+  30258    str "Landroid/widget/TextView;"
+  30284    get J : Landroid/widget/TextView;   [com/didjdk/adbhelper/FastbootActivity]
+  302c0    cbnz     x2 -> L_302f8
+  302d0    str "com/didjdk/adbhelper/FastbootActivity"
+  302d4    str "S"
+  302d8    str "Ljava/lang/StringBuilder;"
+  30304    get S : Ljava/lang/StringBuilder;   [com/didjdk/adbhelper/FastbootActivity]
+  30328    cbz      x23 -> L_30340
+  30340    cbz      x22 -> L_314f0
+  30348    cbnz     x2 -> L_30380
+  30358    str "java/lang/StringBuilder"
+  3035c    str "toString"
+  30360    str "()Ljava/lang/String;"
+  30390    StringBuilder.toString()Ljava/lang/String;
+  303cc    cbz      x24 -> L_314f0
+  303d4    cbnz     x2 -> L_3040c
+  303e4    str "android/widget/TextView"
+  303e8    str "append"
+  303ec    str "(Ljava/lang/CharSequence;)V"
+  30410    b        #0x2fdd8 -> L_2fdd8
+  30418    cbnz     x2 -> L_30450
+  30428    str "com/didjdk/adbhelper/FastbootActivity"
+  3042c    str "S"
+  30430    str "Ljava/lang/StringBuilder;"
+  3045c    get S : Ljava/lang/StringBuilder;   [com/didjdk/adbhelper/FastbootActivity]
+  30480    cbz      x24 -> L_30498
+  30498    cbz      x22 -> L_314f0
+  304a0    cbnz     x2 -> L_304d8
+  304b0    str "java/lang/StringBuilder"
+  304b4    str "length"
+  304b8    str "()I"
+  304e8    StringBuilder.length()I
+  30510    cbnz     x2 -> L_30548
+  30520    str "java/lang/StringBuilder"
+  30524    str "delete"
+  30528    str "(II)Ljava/lang/StringBuilder;"
+  30560    StringBuilder.delete(II)Ljava/lang/StringBuilder;
+  30584    cbz      x21 -> L_3059c
+  305a0    cbnz     x2 -> L_305d8
+  305b0    str "b/b/c/j"
+  305b4    str "findViewById"
+  305b8    str "(I)Landroid/view/View;"
+  305d8    const 0x7f090000
+  305f4    j.findViewById(I)Landroid/view/View;
+  30630    cbnz     x2 -> L_30650
+  30638    str "androidx/core/widget/NestedScrollView"
+  30654    str "androidx/core/widget/NestedScrollView"
+  30660    cast androidx/core/widget/NestedScrollView
+  30680    cbz      x23 -> L_30698
+  3069c    cbnz     x1 -> L_306bc
+  306a4    str "c/c/a/k3"
+  306c4    AllocObject
+  306e8    cbz      x22 -> L_314f0
+  306f0    cbnz     x2 -> L_30728
+  30700    str "c/c/a/k3"
+  30704    str "<init>"
+  3073c    k3.c/c/a/k3<init>
+  3075c    cbz      x21 -> L_314f0
+  30764    cbnz     x2 -> L_3079c
+  30774    str "android/widget/FrameLayout"
+  30778    str "post"
+  3077c    str "(Ljava/lang/Runnable;)Z"
+  307b0    FrameLayout.post(Ljava/lang/Runnable;)Z
+  307d0    cbnz     x2 -> L_30808
+  307e0    str "com/didjdk/adbhelper/FastbootActivity"
+  307e4    str "t"
+  307e8    str "Z"
+  3080c    const 1
+  30818    put t : Z   [com/didjdk/adbhelper/FastbootActivity]
+  30854    str "#"
+  3085c    newstr
+  30870    cbnz     x2 -> L_308a8
+  30880    str "java/lang/String"
+  30884    str "contains"
+  30888    str "(Ljava/lang/CharSequence;)Z"
+  308bc    String.contains(Ljava/lang/CharSequence;)Z
+  308e4    cbz      w8 -> L_30e68
+  308ec    cbnz     x2 -> L_30924
+  308fc    str "com/didjdk/adbhelper/FastbootActivity"
+  30900    str "v"
+  30904    str "Z"
+  30928    const 1
+  30934    put v : Z   [com/didjdk/adbhelper/FastbootActivity]
+  30954    cbz      x26 -> L_3096c
+  30974    str "已获取root权限"
+  3097c    newstr
+  3098c    cbnz     x2 -> L_309c4
+  3099c    str "b/s/m"
+  309a0    str "H"
+  309a4    str "(Landroid/content/Context;Ljava/lang/CharSequence;)V"
+  309b0    const 1
+  309d8    m.H(Landroid/content/Context;Ljava/lang/CharSequence;)V
+  309fc    cbnz     x2 -> L_30a34
+  30a0c    str "com/didjdk/adbhelper/FastbootActivity"
+  30a10    str "R"
+  30a14    str "Lc/c/a/r3;"
+  30a40    get R : Lc/c/a/r3;   [com/didjdk/adbhelper/FastbootActivity]
+  30a64    cbz      x24 -> L_30a7c
+  30a7c    cbz      x23 -> L_30a94
+  30a9c    str "alias fastboot="
+  30aa4    newstr
+  30ab4    cbnz     x2 -> L_30aec
+  30ac4    str "c/a/a/a/a"
+  30ac8    str "e"
+  30acc    str "(Ljava/lang/String;)Ljava/lang/StringBuilder;"
+  30ad8    const 1
+  30b00    a.e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  30b24    cbz      x24 -> L_30b3c
+  30b40    cbnz     x2 -> L_30b78
+  30b50    str "android/app/Activity"
+  30b54    str "getFilesDir"
+  30b58    str "()Ljava/io/File;"
+  30b88    Activity.getFilesDir()Ljava/io/File;
+  30bac    cbz      x22 -> L_30bc4
+  30bc4    cbz      x24 -> L_314f0
+  30bcc    cbnz     x2 -> L_30c04
+  30bdc    str "java/io/File"
+  30be0    str "getPath"
+  30be4    str "()Ljava/lang/String;"
+  30c14    File.getPath()Ljava/lang/String;
+  30c4c    cbz      x23 -> L_314f0
+  30c54    cbnz     x2 -> L_30c8c
+  30c64    str "java/lang/StringBuilder"
+  30c68    str "append"
+  30c6c    str "(Ljava/lang/String;)Ljava/lang/StringBuilder;"
+  30ca0    StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  30cc4    cbz      x24 -> L_30cdc
+  30cdc    cbz      x22 -> L_30cf4
+  30cfc    str "/fastboot"
+  30d04    newstr
+  30d14    cbnz     x2 -> L_30d4c
+  30d24    str "java/lang/StringBuilder"
+  30d28    str "append"
+  30d2c    str "(Ljava/lang/String;)Ljava/lang/StringBuilder;"
+  30d60    StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  30d84    cbz      x22 -> L_30d9c
+  30da0    cbnz     x2 -> L_30dd8
+  30db0    str "java/lang/StringBuilder"
+  30db4    str "toString"
+  30db8    str "()Ljava/lang/String;"
+  30de8    StringBuilder.toString()Ljava/lang/String;
+  30e20    cbz      x25 -> L_314f0
+  30e28    cbnz     x2 -> L_30e60
+  30e38    str "c/c/a/r3"
+  30e3c    str "c"
+  30e40    str "(Ljava/lang/String;)V"
+  30e64    b        #0x31644 -> L_31644
+  30e6c    cbnz     x2 -> L_30ea4
+  30e7c    str "b/s/m"
+  30e80    str "J"
+  30e84    str "(Landroid/content/Context;)Z"
+  30e90    const 1
+  30eb8    m.J(Landroid/content/Context;)Z
+  30edc    cbz      x23 -> L_30ef4
+  30efc    str "未获取root权限"
+  30f04    newstr
+  30f14    cbz      w8 -> L_3150c
+  30f1c    cbnz     x2 -> L_30f54
+  30f2c    str "com/didjdk/adbhelper/FastbootActivity"
+  30f30    str "R"
+  30f34    str "Lc/c/a/r3;"
+  30f60    get R : Lc/c/a/r3;   [com/didjdk/adbhelper/FastbootActivity]
+  30f84    cbz      x26 -> L_30f9c
+  30f9c    cbz      x22 -> L_30fb4
+  30fbc    str "alias fastboot='"
+  30fc4    newstr
+  30fd4    cbnz     x2 -> L_3100c
+  30fe4    str "c/a/a/a/a"
+  30fe8    str "e"
+  30fec    str "(Ljava/lang/String;)Ljava/lang/StringBuilder;"
+  30ff8    const 1
+  31020    a.e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  31044    cbz      x26 -> L_3105c
+  31060    cbnz     x2 -> L_31098
+  31070    str "android/app/Activity"
+  31074    str "getFilesDir"
+  31078    str "()Ljava/io/File;"
+  310a8    Activity.getFilesDir()Ljava/io/File;
+  310cc    cbz      x24 -> L_310e4
+  310ec    cbnz     x2 -> L_31124
+  310fc    str "java/io/File"
+  31100    str "getPath"
+  31104    str "()Ljava/lang/String;"
+  31134    File.getPath()Ljava/lang/String;
+  31174    cbnz     x2 -> L_311ac
+  31184    str "java/lang/StringBuilder"
+  31188    str "append"
+  3118c    str "(Ljava/lang/String;)Ljava/lang/StringBuilder;"
+  311c0    StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  311e4    cbz      x26 -> L_311fc
+  311fc    cbz      x24 -> L_31214
+  3121c    str "/fastboot -s tcp:localhost:5007'"
+  31224    newstr
+  31234    cbnz     x2 -> L_3126c
+  31244    str "java/lang/StringBuilder"
+  31248    str "append"
+  3124c    str "(Ljava/lang/String;)Ljava/lang/StringBuilder;"
+  31280    StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  312a4    cbz      x24 -> L_312bc
+  312c0    cbnz     x2 -> L_312f8
+  312d0    str "java/lang/StringBuilder"
+  312d4    str "toString"
+  312d8    str "()Ljava/lang/String;"
+  31308    StringBuilder.toString()Ljava/lang/String;
+  31340    cbz      x25 -> L_314f0
+  31348    cbnz     x2 -> L_31380
+  31358    str "c/c/a/r3"
+  3135c    str "c"
+  31360    str "(Ljava/lang/String;)V"
+  31394    r3.c(Ljava/lang/String;)V
+  313b8    cbnz     x2 -> L_313f0
+  313c8    str "com/didjdk/adbhelper/FastbootActivity"
+  313cc    str "u"
+  313d0    str "Z"
+  313fc    get u : Z   [com/didjdk/adbhelper/FastbootActivity]
+  31424    cbz      w8 -> L_31674
+  3142c    cbnz     x2 -> L_31464
+  3143c    str "b/s/m"
+  31440    str "H"
+  31444    str "(Landroid/content/Context;Ljava/lang/CharSequence;)V"
+  31450    const 1
+  31478    m.H(Landroid/content/Context;Ljava/lang/CharSequence;)V
+  3149c    cbnz     x2 -> L_314d4
+  314ac    str "com/didjdk/adbhelper/FastbootActivity"
+  314b0    str "u"
+  314b4    str "Z"
+  314e4    put u : Z   [com/didjdk/adbhelper/FastbootActivity]
+  314ec    b        #0x3165c -> L_3165c
+  314f8    str "java/lang/NullPointerException"
+  314fc    str "NullPointerException"
+  31504    call _Z19d2c_throw_exception NullPointerException androidx/core/widget/NestedScrollView com/didjdk/adbhelper/FastbootActivity u Z
+  31510    cbnz     x2 -> L_31548
+  31520    str "b/s/m"
+  31524    str "H"
+  31528    str "(Landroid/content/Context;Ljava/lang/CharSequence;)V"
+  31534    const 1
+  3155c    m.H(Landroid/content/Context;Ljava/lang/CharSequence;)V
+  31580    cbnz     x2 -> L_315b8
+  31590    str "com/didjdk/adbhelper/FastbootActivity"
+  31594    str "B"
+  31598    str "Landroid/widget/TextView;"
+  315c4    get B : Landroid/widget/TextView;   [com/didjdk/adbhelper/FastbootActivity]
+  315e8    cbz      x26 -> L_31600
+  31608    cbnz     x2 -> L_31640
+  31618    str "android/widget/TextView"
+  3161c    str "setText"
+  31620    str "(Ljava/lang/CharSequence;)V"
+  31654    TextView.setText(Ljava/lang/CharSequence;)V
+  31678    cbnz     x2 -> L_316b0
+  31688    str "com/didjdk/adbhelper/FastbootActivity"
+  3168c    str "N"
+  31690    str "Landroid/widget/TextView;"
+  316bc    get N : Landroid/widget/TextView;   [com/didjdk/adbhelper/FastbootActivity]
+  316e0    cbz      x25 -> L_316f8
+  316fc    cbnz     x2 -> L_31734
+  3170c    str "com/didjdk/adbhelper/FastbootActivity"
+  31710    str "z"
+  31714    str "(Ljava/lang/String;I)Landroid/text/SpannableString;"
+  3174c    FastbootActivity.z(Ljava/lang/String;I)Landroid/text/SpannableString;
+  3178c    cbnz     x2 -> L_317c4
+  3179c    str "android/widget/TextView"
+  317a0    str "append"
+  317a4    str "(Ljava/lang/CharSequence;)V"
+  317d8    TextView.append(Ljava/lang/CharSequence;)V
+  317f8    b        #0x2f644 -> L_2f644
+  31804    str "java/lang/NullPointerException"
+  31808    str "NullPointerException"
+  31810    call _Z19d2c_throw_exception NullPointerException androidx/core/widget/NestedScrollView android/widget/TextView append (Ljava/lang/CharSequence;)V
+  31824    b.ne     #0x3184c -> L_3184c
+  3184c    call __stack_chk_fail NullPointerException androidx/core/widget/NestedScrollView android/widget/TextView append (Ljava/lang/CharSequence;)V

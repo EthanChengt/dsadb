@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="eq">4.0dip</dimen>
+    <dimen name="es">18.0dip</dimen>
+    <dimen name="et">40.0dip</dimen>
+    <dimen name="eu">2.0dip</dimen>
+    <dimen name="ew">2.0dip</dimen>
+    <dimen name="ex">40.0dip</dimen>
+    <dimen name="ey">20.0dip</dimen>
+    <dimen name="f9">128.0dip</dimen>
+    <dimen name="fa">4.0dip</dimen>
+</resources>

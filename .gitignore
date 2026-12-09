@@ -1,0 +1,21 @@
+# 构建产物
+build/
+
+# 工具与密钥（CI 自动下载 / action 里还原）
+tools/apktool.jar
+ci/tools/
+*.keystore
+*.jks
+
+# 运行时杂物
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+dump/
+
+# 无 so 变体产物
+build-noso/
+
+# 对照包产物
+build-control/

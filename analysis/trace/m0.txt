@@ -1,0 +1,1147 @@
+
+===== case @2ce98 =====
+-- 2ce98..2cec4  preds=2
+-- 31814..31824  preds=281
+-- 2cec8..2cec8  preds=1
+     2cec8  if (this.a == 0) goto L_317fc
+-- 3184c..3184c  preds=2
+-- 31828..31848  preds=1
+     31848  return 0
+-- 317fc..31810  preds=21
+     31810  throw new NullPointerException()
+-- 2cecc..2ced0  preds=1
+-- 2cf08..2cf34  preds=2
+-- 2ced4..2cefc  preds=1
+-- 2cf38..2cf38  preds=1
+     2cf38  if (? == 0) goto L_317fc
+-- 2cf00..2cf00  preds=1
+-- 2cf3c..2cf40  preds=1
+-- 2cf04..2cf04  preds=1
+-- 2cf78..2cfa4  preds=2
+-- 2cf44..2cf6c  preds=1
+-- 2cfa8..2cfc0  preds=1
+-- 2cf70..2cf70  preds=1
+-- 2cfe0..2cff0  preds=2
+     2cff0  ?.obj = (java.lang.String) ?.obj
+-- 2cfc4..2cfd4  preds=1
+-- 2cf74..2cf74  preds=1
+-- 2cff4..2cff4  preds=1
+-- 2cfd8..2cfd8  preds=1
+-- 2cff8..2d00c  preds=1
+-- 2cfdc..2cfdc  preds=1
+-- 2d010..2d010  preds=1
+     2d010  if (this.a.S == 0) goto L_317fc
+-- 2d014..2d018  preds=1
+-- 2d050..2d084  preds=2
+     2d068  Object v2f0 = this.a.S.append(?.obj)
+-- 2d01c..2d044  preds=1
+-- 2d088..2d088  preds=1
+     2d088  if (v2f0 == 0) goto L_2d0a0
+-- 2d048..2d048  preds=1
+-- 2d0a0..2d0a4  preds=2
+-- 2d08c..2d09c  preds=1
+-- 2d04c..2d04c  preds=1
+-- 2d0dc..2d108  preds=2
+-- 2d0a8..2d0d0  preds=1
+-- 2d10c..2d1b4  preds=1
+     2d134  String v3bc = "# "
+     2d150  String v3d8 = "$ "
+     2d16c  String v3f4 = "root"
+     2d188  String v410 = "0|"
+     2d1a4  String v42c = <jstring>
+-- 2d0d4..2d0d4  preds=1
+-- 2dc88..2dc88  preds=1
+-- 2d1b8..2d1b8  preds=1
+-- 2d0d8..2d0d8  preds=1
+-- 2dcc0..2dcec  preds=2
+-- 2dc8c..2dcb4  preds=1
+-- 2d1f0..2d21c  preds=2
+-- 2d1bc..2d1e4  preds=1
+-- 2dcf0..2dcf0  preds=1
+     2dcf0  if (?.obj == 0) goto L_2dd08
+-- 2dcb8..2dcb8  preds=1
+-- 2d220..2d220  preds=1
+     2d220  if (?.obj == 0) goto L_2d238
+-- 2d1e8..2d1e8  preds=1
+-- 2dd08..2dd08  preds=2
+     2dd08  if (this.a.S == 0) goto L_317fc
+-- 2dcf4..2dd04  preds=1
+-- 2dcbc..2dcbc  preds=1
+-- 2d238..2d238  preds=2
+     2d238  if (this.a.S == 0) goto L_314f0
+-- 2d224..2d234  preds=1
+-- 2d1ec..2d1ec  preds=1
+-- 2dd0c..2dd10  preds=1
+-- 314f0..31504  preds=44
+     31504  throw new NullPointerException()
+-- 2d23c..2d240  preds=1
+-- 2dd48..2dd78  preds=2
+     2dd5c  Object vfe4 = this.a.S.toString()
+-- 2dd14..2dd3c  preds=1
+-- 31508..31508  preds=1
+     31508  goto L_31814
+-- 2d278..2d2a8  preds=2
+     2d28c  Object v514 = this.a.S.toString()
+-- 2d244..2d26c  preds=1
+-- 2dd7c..2dd94  preds=1
+-- 2dd40..2dd40  preds=1
+-- 2d2ac..2d2c4  preds=1
+-- 2d270..2d270  preds=1
+-- 2ddcc..2ddf8  preds=2
+-- 2dd98..2ddc0  preds=1
+-- 2dd44..2dd44  preds=1
+-- 2d2fc..2d328  preds=2
+-- 2d2c8..2d2f0  preds=1
+-- 2d274..2d274  preds=1
+-- 2ddfc..2ddfc  preds=1
+     2ddfc  if (vfe4 == 0) goto L_317fc
+-- 2ddc4..2ddc4  preds=1
+-- 2d32c..2d32c  preds=1
+     2d32c  if (v514 == 0) goto L_314f0
+-- 2d2f4..2d2f4  preds=1
+-- 2de00..2de04  preds=1
+-- 2ddc8..2ddc8  preds=1
+-- 2d330..2d334  preds=1
+-- 2d2f8..2d2f8  preds=1
+-- 2de3c..2de70  preds=2
+     2de54  boolean v10dc = vfe4.contains(this.a.r)
+-- 2de08..2de30  preds=1
+-- 2d36c..2d3a0  preds=2
+     2d384  boolean v60c = v514.contains(this.a.q)
+-- 2d338..2d360  preds=1
+-- 2de74..2de78  preds=1
+-- 2de34..2de34  preds=1
+-- 2d3a4..2d3a8  preds=1
+-- 2d364..2d364  preds=1
+-- 2eeac..2eeb0  preds=3
+-- 2de7c..2de80  preds=1
+-- 2de38..2de38  preds=1
+-- 2f7f0..2f7f4  preds=1
+-- 2d3ac..2d3b0  preds=1
+-- 2d368..2d368  preds=1
+-- 2eee8..2ef14  preds=2
+-- 2eeb4..2eedc  preds=1
+-- 2deb8..2dee4  preds=2
+-- 2de84..2deac  preds=1
+-- 2f82c..2f858  preds=2
+-- 2f7f8..2f820  preds=1
+-- 2d3e8..2d414  preds=2
+-- 2d3b4..2d3dc  preds=1
+-- 2ef18..2ef2c  preds=1
+     2ef2c  if (this.a.S == 0) goto L_317fc
+-- 2eee0..2eee0  preds=1
+-- 2dee8..2defc  preds=1
+     2defc  if (this.a.S == 0) goto L_314f0
+-- 2deb0..2deb0  preds=1
+-- 2f85c..2f870  preds=1
+     2f870  if (this.a.S == 0) goto L_314f0
+-- 2f824..2f824  preds=1
+-- 2d418..2d42c  preds=1
+     2d42c  if (this.a.L == 0) goto L_2d4d4
+-- 2d3e0..2d3e0  preds=1
+-- 2ef30..2ef34  preds=1
+-- 2eee4..2eee4  preds=1
+-- 2df00..2df04  preds=1
+-- 2deb4..2deb4  preds=1
+-- 2f874..2f878  preds=1
+-- 2f828..2f828  preds=1
+-- 2d4d4..2d4d8  preds=2
+-- 2d430..2d430  preds=1
+     2d430  if (this.a.q == 0) goto L_2d448
+-- 2d3e4..2d3e4  preds=1
+-- 2ef6c..2ef9c  preds=2
+     2ef80  Object v2208 = this.a.S.toString()
+-- 2ef38..2ef60  preds=1
+-- 2df3c..2df6c  preds=2
+     2df50  Object v11d8 = this.a.S.toString()
+-- 2df08..2df30  preds=1
+-- 2f8b0..2f8e0  preds=2
+     2f8c4  Object v2b4c = this.a.S.toString()
+-- 2f87c..2f8a4  preds=1
+-- 2d510..2d53c  preds=2
+     2d524  this.a.w = 0
+-- 2d4dc..2d504  preds=1
+-- 2d448..2d468  preds=2
+     2d45c  String v6e4 = "刷入完成 (100%)"
+-- 2d434..2d444  preds=1
+-- 2efa0..2efb8  preds=1
+-- 2ef64..2ef64  preds=1
+-- 2df70..2df70  preds=1
+     2df70  if (v11d8 == 0) goto L_2df88
+-- 2df34..2df34  preds=1
+-- 2f8e4..2f8f8  preds=1
+     2f8f8  if (v3bc == 0) goto L_2f910
+-- 2f8a8..2f8a8  preds=1
+-- 2d540..2d544  preds=1
+-- 2d508..2d508  preds=1
+-- 2d4a0..2d4d0  preds=2
+     2d4b8  this.a.L.setText(v6e4)
+-- 2d46c..2d494  preds=1
+-- 2eff0..2f01c  preds=2
+-- 2efbc..2efe4  preds=1
+-- 2ef68..2ef68  preds=1
+-- 2df88..2df8c  preds=2
+-- 2df74..2df84  preds=1
+-- 2df38..2df38  preds=1
+-- 2f910..2f92c  preds=2
+     2f924  String v2bac = "waiting for tcp:localhost"
+     2f92c  if (v2b4c == 0) goto L_314f0
+-- 2f8fc..2f90c  preds=1
+-- 2f8ac..2f8ac  preds=1
+-- 2d57c..2d5a8  preds=2
+-- 2d548..2d570  preds=1
+-- 2d50c..2d50c  preds=1
+-- 2d498..2d498  preds=1
+-- 2f020..2f020  preds=1
+     2f020  if (x26 == 0) goto L_2f038
+-- 2efe8..2efe8  preds=1
+-- 2dfc4..2dff0  preds=2
+-- 2df90..2dfb8  preds=1
+-- 2f930..2f934  preds=1
+-- 2d5ac..2d5ac  preds=1
+     2d5ac  if (this.a.L == 0) goto L_2d5c4
+-- 2d574..2d574  preds=1
+-- 2d49c..2d49c  preds=1
+-- 2f038..2f038  preds=2
+     2f038  if (v2208 == 0) goto L_317fc
+-- 2f024..2f034  preds=1
+-- 2efec..2efec  preds=1
+-- 2dff4..2e008  preds=1
+     2e008  if (this.a.r == 0) goto L_2e020
+-- 2dfbc..2dfbc  preds=1
+-- 2f96c..2f9a0  preds=2
+     2f984  boolean v2c0c = v2b4c.contains(v2bac)
+-- 2f938..2f960  preds=1
+-- 2d5c4..2d5c4  preds=2
+     2d5c4  if (this.a.S == 0) goto L_314f0
+-- 2d5b0..2d5c0  preds=1
+-- 2d578..2d578  preds=1
+-- 2f03c..2f040  preds=1
+-- 2e020..2e03c  preds=2
+     2e034  String v12bc = "已连接"
+     2e03c  if (this.a.A == 0) goto L_314f0
+-- 2e00c..2e01c  preds=1
+-- 2dfc0..2dfc0  preds=1
+-- 2f9a4..2f9a8  preds=1
+-- 2f964..2f964  preds=1
+-- 2d5c8..2d5cc  preds=1
+-- 2f078..2f0bc  preds=2
+     2f090  boolean v2318 = v2208.contains(this.a.q)
+     2f0bc  if (bit#0(x10)) goto L_31814
+-- 2f044..2f06c  preds=1
+-- 2e040..2e044  preds=1
+-- 2fe0c..2fe10  preds=1
+-- 2f9ac..2f9c4  preds=2
+-- 2f968..2f968  preds=1
+-- 2d604..2d634  preds=2
+     2d618  Object v8a0 = this.a.S.toString()
+-- 2d5d0..2d5f8  preds=1
+-- 2f0c0..2f0c8  preds=1
+     2f0c8  if (bit#0(x8)) goto L_31814
+-- 2f070..2f070  preds=1
+-- 2e07c..2e0ac  preds=2
+     2e094  this.a.A.setText(v12bc)
+-- 2e048..2e070  preds=1
+-- 2fe48..2fe74  preds=2
+-- 2fe14..2fe3c  preds=1
+-- 2f9e4..2fa0c  preds=2
+     2f9f0  Object v2c78 = new android.widget.Toast
+-- 2f9c8..2f9d8  preds=1
+-- 2d638..2d650  preds=1
+-- 2d5fc..2d5fc  preds=1
+-- 2f0cc..2f0d0  preds=1
+-- 2f074..2f074  preds=1
+-- 2e0b0..2e0b4  preds=1
+-- 2e074..2e074  preds=1
+-- 2fe78..2fe8c  preds=1
+     2fe8c  if (this.a.S == 0) goto L_314f0
+-- 2fe40..2fe40  preds=1
+-- 2fa10..2fa10  preds=1
+     2fa10  if (v2c78 == 0) goto L_314f0
+-- 2f9dc..2f9dc  preds=1
+-- 2d688..2d6b4  preds=2
+-- 2d654..2d67c  preds=1
+-- 2d600..2d600  preds=1
+-- 2f108..2f134  preds=2
+-- 2f0d4..2f0fc  preds=1
+-- 2e0ec..2e118  preds=2
+-- 2e0b8..2e0e0  preds=1
+-- 2e078..2e078  preds=1
+-- 2fe90..2fe94  preds=1
+-- 2fe44..2fe44  preds=1
+-- 2fa14..2fa18  preds=1
+-- 2f9e0..2f9e0  preds=1
+-- 2d6b8..2d6b8  preds=1
+     2d6b8  if (x26 == 0) goto L_2d6d0
+-- 2d680..2d680  preds=1
+-- 2f138..2f14c  preds=1
+     2f14c  if (this.a.S == 0) goto L_317fc
+-- 2f100..2f100  preds=1
+-- 2e11c..2e130  preds=1
+     2e130  if (this.a.S == 0) goto L_314f0
+-- 2e0e4..2e0e4  preds=1
+-- 2fecc..2fefc  preds=2
+     2fee0  Object v3168 = this.a.S.toString()
+-- 2fe98..2fec0  preds=1
+-- 2fa50..2fa80  preds=2
+     2fa68  v2c78.<init>(this.a)
+-- 2fa1c..2fa44  preds=1
+-- 2d6d0..2d6d0  preds=2
+     2d6d0  if (v8a0 == 0) goto L_314f0
+-- 2d6bc..2d6cc  preds=1
+-- 2d684..2d684  preds=1
+-- 2f150..2f154  preds=1
+-- 2f104..2f104  preds=1
+-- 2e134..2e138  preds=1
+-- 2e0e8..2e0e8  preds=1
+-- 2ff00..2ff14  preds=1
+     2ff14  if (v2bac == 0) goto L_2ff2c
+-- 2fec4..2fec4  preds=1
+-- 2fa84..2fa84  preds=1
+     2fa84  if (v3d8 == 0) goto L_2fa9c
+-- 2fa48..2fa48  preds=1
+-- 2d6d4..2d6d8  preds=1
+-- 2f18c..2f1bc  preds=2
+     2f1a0  Object v2428 = this.a.S.toString()
+-- 2f158..2f180  preds=1
+-- 2e170..2e1a0  preds=2
+     2e184  Object v140c = this.a.S.toString()
+-- 2e13c..2e164  preds=1
+-- 2ff2c..2ff48  preds=2
+     2ff40  String v31c8 = "not support TCP fastboot"
+     2ff48  if (v3168 == 0) goto L_314f0
+-- 2ff18..2ff28  preds=1
+-- 2fec8..2fec8  preds=1
+-- 2fa9c..2faa0  preds=2
+-- 2fa88..2fa98  preds=1
+-- 2fa4c..2fa4c  preds=1
+-- 2d710..2d744  preds=2
+     2d728  Object v9b0 = v8a0.split(this.a.q)
+-- 2d6dc..2d704  preds=1
+-- 2f1c0..2f1d8  preds=1
+-- 2f184..2f184  preds=1
+-- 2e1a4..2e1b8  preds=1
+     2e1b8  if (v12bc == 0) goto L_2e1d0
+-- 2e168..2e168  preds=1
+-- 2ff4c..2ff50  preds=1
+-- 2fad8..2fb1c  preds=2
+     2fb00  Object v2d88 = le0.inflate(this.a, 2131492864)
+-- 2faa4..2facc  preds=1
+-- 2d748..2d760  preds=1
+-- 2d708..2d708  preds=1
+-- 2f210..2f23c  preds=2
+-- 2f1dc..2f204  preds=1
+-- 2f188..2f188  preds=1
+-- 2e1d0..2e1ec  preds=2
+     2e1e4  String v146c = "
+"
+     2e1ec  if (v140c == 0) goto L_314f0
+-- 2e1bc..2e1cc  preds=1
+-- 2e16c..2e16c  preds=1
+-- 2ff88..2ffbc  preds=2
+     2ffa0  boolean v3228 = v3168.contains(v31c8)
+-- 2ff54..2ff7c  preds=1
+-- 2fb20..2fb20  preds=1
+     2fb20  if (x21 == 0) goto L_2fb38
+-- 2fad0..2fad0  preds=1
+-- 2d798..2d7c4  preds=2
+-- 2d764..2d78c  preds=1
+-- 2d70c..2d70c  preds=1
+-- 2f240..2f240  preds=1
+     2f240  if (this.a.q == 0) goto L_2f258
+-- 2f208..2f208  preds=1
+-- 2e1f0..2e1f4  preds=1
+-- 2ffc0..2ffc4  preds=1
+-- 2ff80..2ff80  preds=1
+-- 2fb38..2fb38  preds=2
+     2fb38  if (v2d88 == 0) goto L_314f0
+-- 2fb24..2fb34  preds=1
+-- 2fad4..2fad4  preds=1
+-- 2d7c8..2d7c8  preds=1
+     2d7c8  if (this.a.q == 0) goto L_2d7e0
+-- 2d790..2d790  preds=1
+-- 2f258..2f258  preds=2
+     2f258  if (v2428 == 0) goto L_317fc
+-- 2f244..2f254  preds=1
+-- 2f20c..2f20c  preds=1
+-- 2e22c..2e260  preds=2
+     2e244  Object v14cc = v140c.split(v146c)
+-- 2e1f8..2e220  preds=1
+-- 2ffc8..2ffcc  preds=1
+-- 2ff84..2ff84  preds=1
+-- 2fb3c..2fb40  preds=1
+-- 2d7e0..2d7e0  preds=2
+     2d7e0  if (v9b0 == 0) goto L_314f0
+-- 2d7cc..2d7dc  preds=1
+-- 2d794..2d794  preds=1
+-- 2f25c..2f260  preds=1
+-- 2e264..2e27c  preds=1
+     2e27c  if (v14cc == 0) goto L_314f0
+-- 2e224..2e224  preds=1
+-- 30004..30030  preds=2
+-- 2ffd0..2fff8  preds=1
+-- 2fb78..2fbb8  preds=2
+     2fb9c  Object v2e24 = v2d88.findViewById(2131296423)
+-- 2fb44..2fb6c  preds=1
+-- 2d7e4..2d814  preds=1
+     2d7f8  GetObjectArrayElement(v9b0, 0)
+-- 2f298..2f2cc  preds=2
+     2f2b0  Object v2538 = v2428.split(this.a.q)
+-- 2f264..2f28c  preds=1
+-- 2e280..2e2ac  preds=1
+     2e290  int v1518 = v14cc.length
+-- 2e228..2e228  preds=1
+-- 30034..3004c  preds=1
+-- 2fffc..2fffc  preds=1
+-- 2fbbc..2fbc0  preds=1
+-- 2fb70..2fb70  preds=1
+-- 2d818..2d818  preds=1
+     2d818  if (this.a.N == 0) goto L_314f0
+-- 2f2d0..2f2e4  preds=1
+     2f2e4  if (v2538 == 0) goto L_317fc
+-- 2f290..2f290  preds=1
+-- 2e2b0..2e2b8  preds=1
+     2e2b8  if (v1518 < 1) goto L_2ed28
+-- 30084..300b0  preds=2
+-- 30050..30078  preds=1
+-- 30000..30000  preds=1
+-- 2fbe0..2fbf0  preds=2
+     2fbf0  v2e24 = (android.widget.TextView) v2e24
+-- 2fbc4..2fbd4  preds=1
+-- 2fb74..2fb74  preds=1
+-- 2d81c..2d820  preds=1
+-- 2f2e8..2f318  preds=1
+     2f2fc  GetObjectArrayElement(v2538, 1)
+-- 2f294..2f294  preds=1
+-- 2ed28..2ed2c  preds=2
+-- 2e2bc..2e2c8  preds=1
+-- 300b4..300b4  preds=1
+     300b4  if (v31c8 == 0) goto L_300cc
+-- 3007c..3007c  preds=1
+-- 2fbf4..2fbf4  preds=1
+-- 2fbd8..2fbd8  preds=1
+-- 2d858..2d888  preds=2
+     2d870  this.a.N.append(env)
+-- 2d824..2d84c  preds=1
+-- 2f31c..2f31c  preds=1
+     2f31c  if (this.a.q == 0) goto L_2f334
+-- 2ed64..2ed90  preds=2
+-- 2ed30..2ed58  preds=1
+-- 2e2cc..2e2fc  preds=2
+     2e2e0  GetObjectArrayElement(v14cc)
+-- 300cc..300cc  preds=2
+     300cc  if (this.a.S == 0) goto L_314f0
+-- 300b8..300c8  preds=1
+-- 30080..30080  preds=1
+-- 2fbf8..2fc0c  preds=1
+-- 2fbdc..2fbdc  preds=1
+-- 2d88c..2d8bc  preds=1
+     2d8a0  GetObjectArrayElement(v9b0, 1)
+-- 2d850..2d850  preds=1
+-- 2f334..2f364  preds=2
+     2f348  GetObjectArrayElement(v2538, 1)
+-- 2f320..2f330  preds=1
+-- 2ed94..2eda8  preds=1
+     2eda8  if (this.a.S == 0) goto L_314f0
+-- 2ed5c..2ed5c  preds=1
+-- 2e300..2e300  preds=1
+     2e300  if (x28 == 0) goto L_2e318
+-- 300d0..300d4  preds=1
+-- 2fc10..2fc10  preds=1
+     2fc10  if (v3f4 == 0) goto L_2fc28
+-- 2d8c0..2d904  preds=1
+     2d8e8  GetObjectArrayElement(v9b0, 1)
+-- 2d854..2d854  preds=1
+-- 2f368..2f37c  preds=1
+-- 2edac..2edb0  preds=1
+-- 2ed60..2ed60  preds=1
+-- 2e318..2e31c  preds=2
+-- 2e304..2e314  preds=1
+-- 3010c..3013c  preds=2
+     30120  Object v33a8 = this.a.S.toString()
+-- 300d8..30100  preds=1
+-- 2fc28..2fc44  preds=2
+     2fc3c  String v2ec4 = "设备连接异常，请退出软件再试"
+     2fc44  if (v2e24 == 0) goto L_314f0
+-- 2fc14..2fc24  preds=1
+-- 2d908..2d91c  preds=1
+-- 2f380..2f384  preds=1
+-- 2ede8..2ee18  preds=2
+     2edfc  int v2084 = this.a.S.length()
+-- 2edb4..2eddc  preds=1
+-- 2e354..2e380  preds=2
+-- 2e320..2e348  preds=1
+-- 30140..30154  preds=1
+     30154  if (this.a.N == 0) goto L_314f0
+-- 30104..30104  preds=1
+-- 2fc48..2fc4c  preds=1
+-- 2d920..2d924  preds=1
+-- 2f3bc..2f3ec  preds=2
+     2f3d0  int v2658 = env.length()
+-- 2f388..2f3b0  preds=1
+-- 2ee1c..2ee20  preds=1
+-- 2ede0..2ede0  preds=1
+-- 2e384..2e388  preds=1
+-- 2e34c..2e34c  preds=1
+-- 30158..3015c  preds=1
+-- 30108..30108  preds=1
+-- 2fc84..2fcb4  preds=2
+     2fc9c  v2e24.setText(v2ec4)
+-- 2fc50..2fc78  preds=1
+-- 2d95c..2d98c  preds=2
+     2d970  int vbf8 = env.length()
+-- 2d928..2d950  preds=1
+-- 2f3f0..2f3f0  preds=1
+-- 2f3b4..2f3b4  preds=1
+-- 2ee58..2ee90  preds=2
+     2ee74  Object v20fc = this.a.S.delete()
+-- 2ee24..2ee4c  preds=1
+-- 2ede4..2ede4  preds=1
+-- 2e740..2e744  preds=2
+     2e744  if (? == 0) goto L_2e75c
+-- 2e38c..2e390  preds=1
+-- 2e350..2e350  preds=1
+-- 30194..301c4  preds=2
+     301ac  this.a.N.append(v33a8)
+-- 30160..30188  preds=1
+-- 2fcb8..2fcbc  preds=1
+-- 2fc7c..2fc7c  preds=1
+-- 2d990..2d990  preds=1
+-- 2d954..2d954  preds=1
+-- 2f3f4..2f3f8  preds=1
+-- 2f3b8..2f3b8  preds=1
+-- 2ee94..2ee94  preds=1
+     2ee94  if (v20fc == 0) goto L_2eeac
+-- 2ee50..2ee50  preds=1
+-- 2e75c..2e77c  preds=2
+     2e770  String v19f8 = "serialno:"
+-- 2e748..2e758  preds=1
+-- 2e3c8..2e3f4  preds=2
+-- 2e394..2e3bc  preds=1
+-- 301c8..301cc  preds=1
+-- 3018c..3018c  preds=1
+-- 2fcf4..2fd24  preds=2
+     2fd0c  v2c78.setView(v2d88)
+-- 2fcc0..2fce8  preds=1
+-- 2fc80..2fc80  preds=1
+-- 2d994..2d998  preds=1
+-- 2d958..2d958  preds=1
+-- 2f430..2f47c  preds=2
+     2f460  Object v26e8 = env.substring()
+-- 2f3fc..2f424  preds=1
+-- 2ee98..2eea8  preds=1
+-- 2ee54..2ee54  preds=1
+-- 2e780..2e784  preds=1
+-- 2e3f8..2e3fc  preds=1
+-- 2e3c0..2e3c0  preds=1
+-- 30204..30230  preds=2
+-- 301d0..301f8  preds=1
+-- 30190..30190  preds=1
+-- 2fd28..2fd2c  preds=1
+-- 2fcec..2fcec  preds=1
+-- 2d9d0..2da1c  preds=2
+     2da00  Object vc88 = env.substring()
+-- 2d99c..2d9c4  preds=1
+-- 2f480..2f494  preds=1
+     2f494  if (v26e8 == 0) goto L_317fc
+-- 2f428..2f428  preds=1
+-- 2e7bc..2e7f4  preds=2
+     2e7d8  boolean v1a60 = env.contains(v19f8)
+-- 2e788..2e7b0  preds=1
+-- 2e400..2e404  preds=1
+     2e404  if (? == 0) goto L_2e41c
+-- 2e3c4..2e3c4  preds=1
+-- 30234..30238  preds=1
+-- 301fc..301fc  preds=1
+-- 2fd64..2fd98  preds=2
+     2fd80  v2c78.setDuration(1)
+-- 2fd30..2fd58  preds=1
+-- 2fcf0..2fcf0  preds=1
+-- 2da20..2da34  preds=1
+     2da34  if (vc88 == 0) goto L_314f0
+-- 2d9c8..2d9c8  preds=1
+-- 2f498..2f49c  preds=1
+-- 2f42c..2f42c  preds=1
+-- 2e7f8..2e7fc  preds=1
+-- 2e7b4..2e7b4  preds=1
+-- 2e41c..2e43c  preds=2
+     2e430  String v16b8 = "fastboot"
+-- 2e408..2e418  preds=1
+-- 30414..30418  preds=2
+-- 3023c..30240  preds=1
+-- 30200..30200  preds=1
+-- 2fd9c..2fda0  preds=1
+-- 2fd5c..2fd5c  preds=1
+-- 2da38..2da3c  preds=1
+-- 2d9cc..2d9cc  preds=1
+-- 2f4d4..2f508  preds=2
+     2f4ec  Object v2774 = v26e8.replace(v410, v42c)
+-- 2f4a0..2f4c8  preds=1
+-- 2ea8c..2ea98  preds=2
+     2ea98  goto L_2ecf8
+-- 2e800..2e804  preds=1
+-- 2e7b8..2e7b8  preds=1
+-- 2e440..2e444  preds=1
+-- 30450..3047c  preds=2
+-- 3041c..30444  preds=1
+-- 30278..302a4  preds=2
+-- 30244..3026c  preds=1
+-- 2fdd8..2fe04  preds=3
+     2fdec  x24.x2()
+-- 2fda4..2fdcc  preds=1
+-- 2fd60..2fd60  preds=1
+-- 2da74..2daa8  preds=2
+     2da8c  Object vd14 = vc88.replace(v410, v42c)
+-- 2da40..2da68  preds=1
+-- 2f50c..2f520  preds=1
+     2f520  if (v2774 == 0) goto L_317fc
+-- 2f4cc..2f4cc  preds=1
+-- 2ecf8..2ed24  preds=2
+     2ed24  if (99024896 < v1518) goto L_2e2cc
+-- 2e83c..2e868  preds=2
+     2e850  this.a.s = 1
+-- 2e808..2e830  preds=1
+-- 2e47c..2e4b4  preds=2
+     2e498  boolean v1720 = env.contains(v16b8)
+-- 2e448..2e470  preds=1
+-- 30480..30480  preds=1
+     30480  if (x24 == 0) goto L_30498
+-- 30448..30448  preds=1
+-- 302a8..302c0  preds=1
+-- 30270..30270  preds=1
+-- 2fe08..2fe08  preds=1
+     2fe08  goto L_30414
+-- 2fdd0..2fdd0  preds=1
+-- 2daac..2dac0  preds=1
+     2dac0  if (vd14 == 0) goto L_314f0
+-- 2da6c..2da6c  preds=1
+-- 2f524..2f528  preds=1
+-- 2f4d0..2f4d0  preds=1
+-- 2e86c..2e870  preds=1
+     2e870  if (v19f8 == 0) goto L_2e888
+-- 2e834..2e834  preds=1
+-- 2e4b8..2e4bc  preds=1
+-- 2e474..2e474  preds=1
+-- 30498..30498  preds=2
+     30498  if (this.a.S == 0) goto L_314f0
+-- 30484..30494  preds=1
+-- 3044c..3044c  preds=1
+-- 302f8..30324  preds=2
+-- 302c4..302ec  preds=1
+-- 30274..30274  preds=1
+-- 2fdd4..2fdd4  preds=1
+-- 2dac4..2dac8  preds=1
+-- 2da70..2da70  preds=1
+-- 2f560..2f594  preds=2
+     2f578  boolean v2800 = v2774.contains(v3f4)
+-- 2f52c..2f554  preds=1
+-- 2e888..2e8a8  preds=2
+     2e89c  String v1b24 = ":"
+-- 2e874..2e884  preds=1
+-- 2e838..2e838  preds=1
+-- 2e4c0..2e4c4  preds=1
+-- 2e478..2e478  preds=1
+-- 3049c..304a0  preds=1
+-- 30328..30328  preds=1
+     30328  if (v33a8 == 0) goto L_30340
+-- 302f0..302f0  preds=1
+-- 2db00..2db34  preds=2
+     2db18  boolean vda0 = vd14.contains(v3f4)
+-- 2dacc..2daf4  preds=1
+-- 2f598..2f59c  preds=1
+-- 2f558..2f558  preds=1
+-- 2e8e0..2e918  preds=2
+     2e8fc  Object v1b84 = env.split(v1b24)
+-- 2e8ac..2e8d4  preds=1
+-- 2e4fc..2e528  preds=2
+     2e510  this.a.s = 1
+-- 2e4c8..2e4f0  preds=1
+-- 304d8..30508  preds=2
+     304ec  int v3774 = this.a.S.length()
+-- 304a4..304cc  preds=1
+-- 30340..30340  preds=2
+     30340  if (this.a.S == 0) goto L_314f0
+-- 3032c..3033c  preds=1
+-- 302f4..302f4  preds=1
+-- 2db38..2db3c  preds=1
+-- 2daf8..2daf8  preds=1
+-- 2f5d0..2f5d4  preds=2
+-- 2f5a0..2f5a0  preds=1
+     2f5a0  if (v3bc == 0) goto L_2f5b8
+-- 2f55c..2f55c  preds=1
+-- 2e91c..2e920  preds=1
+     2e920  if (? == 0) goto L_2e938
+-- 2e8d8..2e8d8  preds=1
+-- 2e52c..2e530  preds=1
+-- 2e4f4..2e4f4  preds=1
+-- 3050c..30510  preds=1
+-- 304d0..304d0  preds=1
+-- 30344..30348  preds=1
+-- 2db70..2db74  preds=2
+-- 2db40..2db40  preds=1
+     2db40  if (v3bc == 0) goto L_2db58
+-- 2dafc..2dafc  preds=1
+-- 2f60c..2f638  preds=2
+-- 2f5d8..2f600  preds=1
+-- 2f5b8..2f5cc  preds=2
+-- 2f5a4..2f5b4  preds=1
+-- 2e938..2e93c  preds=2
+     2e93c  if (v1b84 == 0) goto L_314f0
+-- 2e924..2e934  preds=1
+-- 2e8dc..2e8dc  preds=1
+-- 2e568..2e594  preds=2
+-- 2e534..2e55c  preds=1
+-- 2e4f8..2e4f8  preds=1
+-- 30548..30580  preds=2
+     30564  Object v37ec = this.a.S.delete()
+-- 30514..3053c  preds=1
+-- 304d4..304d4  preds=1
+-- 30380..303b0  preds=2
+     30394  Object v361c = this.a.S.toString()
+-- 3034c..30374  preds=1
+-- 2dbac..2dbd8  preds=2
+-- 2db78..2dba0  preds=1
+-- 2db58..2db6c  preds=2
+-- 2db44..2db54  preds=1
+-- 2f63c..2f640  preds=1
+-- 2f604..2f604  preds=1
+-- 2e940..2e96c  preds=1
+     2e950  int v1bd8 = v1b84.length
+-- 2e598..2e59c  preds=1
+     2e59c  if (? == 0) goto L_2e5b4
+-- 2e560..2e560  preds=1
+-- 30584..30584  preds=1
+     30584  if (v37ec == 0) goto L_3059c
+-- 30540..30540  preds=1
+-- 303b4..303c8  preds=1
+-- 30378..30378  preds=1
+-- 2dbdc..2dbf4  preds=1
+-- 2dba4..2dba4  preds=1
+-- 307cc..307d0  preds=1
+-- 2f644..2f648  preds=2
+-- 2f608..2f608  preds=1
+-- 2e970..2e978  preds=1
+     2e978  if (v1bd8 >= 2) goto L_2ea9c
+-- 2e5b4..2e5b4  preds=2
+     2e5b4  if (this.a.c0 == 0) goto L_314f0
+-- 2e5a0..2e5b0  preds=1
+-- 2e564..2e564  preds=1
+-- 3059c..305a0  preds=2
+-- 30588..30598  preds=1
+-- 30544..30544  preds=1
+-- 303cc..303cc  preds=2
+     303cc  if (x24 == 0) goto L_314f0
+-- 3037c..3037c  preds=1
+-- 2dc2c..2dc64  preds=2
+     2dc48  Object ved0 = this.a.z(x21)
+-- 2dbf8..2dc20  preds=1
+-- 2dba8..2dba8  preds=1
+-- 30808..30834  preds=2
+     3081c  this.a.t = 1
+-- 307d4..307fc  preds=1
+-- 2f680..2f6ac  preds=2
+-- 2f64c..2f674  preds=1
+-- 2ea9c..2ea9c  preds=1
+-- 2e97c..2e97c  preds=1
+-- 2e5b8..2e5bc  preds=1
+-- 305d8..30614  preds=2
+     305f8  Object v3880 = this.a.findViewById(2131296256)
+-- 305a4..305cc  preds=1
+-- 303d0..303d4  preds=2
+-- 2dc68..2dc68  preds=1
+     2dc68  if (x21 == 0) goto L_303cc
+-- 2dc24..2dc24  preds=1
+-- 30838..30868  preds=1
+     30860  String v3ae8 = "#"
+     30868  if (x21 == 0) goto L_317fc
+-- 30800..30800  preds=1
+-- 2f6b0..2f6b0  preds=1
+     2f6b0  if (x26 == 0) goto L_2f6c8
+-- 2f678..2f678  preds=1
+-- 2ead4..2eb00  preds=2
+-- 2eaa0..2eac8  preds=1
+-- 2e9b4..2e9e0  preds=2
+-- 2e980..2e9a8  preds=1
+-- 2e5f4..2e628  preds=2
+     2e610  boolean v1898 = this.a.c0.sendEmptyMessage(2)
+-- 2e5c0..2e5e8  preds=1
+-- 30618..30630  preds=1
+-- 305d0..305d0  preds=1
+-- 3040c..30410  preds=2
+     30410  goto L_2fdd8
+-- 303d8..30400  preds=1
+-- 2dc6c..2dc80  preds=1
+     2dc80  if (this.a.N != 0) goto L_303d0
+-- 2dc28..2dc28  preds=1
+-- 3086c..30870  preds=1
+-- 30804..30804  preds=1
+-- 2f6c8..2f6c8  preds=2
+     2f6c8  if (this.a.S == 0) goto L_317fc
+-- 2f6b4..2f6c4  preds=1
+-- 2f67c..2f67c  preds=1
+-- 2eb04..2eb1c  preds=1
+-- 2eacc..2eacc  preds=1
+-- 2e9e4..2e9fc  preds=1
+     2e9fc  if (v1b24 == 0) goto L_2ea14
+-- 2e9ac..2e9ac  preds=1
+-- 2e62c..2e630  preds=1
+-- 2e5ec..2e5ec  preds=1
+-- 30650..30660  preds=2
+     30660  v3880 = (androidx.core.widget.NestedScrollView) v3880
+-- 30634..30644  preds=1
+-- 305d4..305d4  preds=1
+-- 30404..30404  preds=1
+-- 2dc84..2dc84  preds=1
+     2dc84  goto L_314f0
+-- 308a8..308dc  preds=2
+     308c0  boolean v3b48 = x21.contains(v3ae8)
+-- 30874..3089c  preds=1
+-- 2f6cc..2f6d0  preds=1
+-- 2eb54..2eb8c  preds=2
+     2eb70  Object v1df8 = env.split(v1b24)
+-- 2eb20..2eb48  preds=1
+-- 2ead0..2ead0  preds=1
+-- 2ea14..2ea30  preds=2
+     2ea28  String v1cb0 = "无法获取序列号"
+     2ea30  if (this.a.z == 0) goto L_314f0
+-- 2ea00..2ea10  preds=1
+-- 2e9b0..2e9b0  preds=1
+-- 2e668..2e694  preds=2
+-- 2e634..2e65c  preds=1
+-- 2e5f0..2e5f0  preds=1
+-- 30664..30664  preds=1
+-- 30648..30648  preds=1
+-- 30408..30408  preds=1
+-- 308e0..308e4  preds=1
+-- 308a0..308a0  preds=1
+-- 2f708..2f738  preds=2
+     2f71c  int v29a4 = this.a.S.length()
+-- 2f6d4..2f6fc  preds=1
+-- 2eb90..2eba4  preds=1
+     2eba4  if (v1df8 == 0) goto L_314f0
+-- 2eb4c..2eb4c  preds=1
+-- 2ea34..2ea38  preds=1
+-- 2e698..2e6b0  preds=1
+-- 2e660..2e660  preds=1
+-- 30668..3067c  preds=1
+-- 3064c..3064c  preds=1
+-- 30e68..30e6c  preds=1
+-- 308e8..308ec  preds=1
+-- 308a4..308a4  preds=1
+-- 2f73c..2f740  preds=1
+-- 2f700..2f700  preds=1
+-- 2eba8..2ebd8  preds=1
+     2ebbc  GetObjectArrayElement(v1df8, 1)
+-- 2eb50..2eb50  preds=1
+-- 2ea70..2ea88  preds=2
+     2ea88  goto L_2ecd8
+-- 2ea3c..2ea64  preds=1
+-- 2e6e8..2e720  preds=2
+     2e704  Object v198c = env.replace(v16b8, v42c)
+-- 2e6b4..2e6dc  preds=1
+-- 2e664..2e664  preds=1
+-- 30680..30680  preds=1
+     30680  if (x23 == 0) goto L_30698
+-- 30ea4..30ed8  preds=2
+     30ebc  boolean v4144 = lb0.J(this.a)
+-- 30e70..30e98  preds=1
+-- 30924..30950  preds=2
+     30938  this.a.v = 1
+-- 308f0..30918  preds=1
+-- 2f778..2f7c8  preds=2
+     2f794  Object v2a1c = this.a.S.delete()
+     2f7c8  if (bit#0(x10)) goto L_31814
+-- 2f744..2f76c  preds=1
+-- 2f704..2f704  preds=1
+-- 2ebdc..2ebf8  preds=1
+-- 2ecd8..2ecf4  preds=2
+     2ecdc  this.a.z.setText()
+-- 2ea68..2ea68  preds=1
+-- 2e724..2e738  preds=1
+     2e738  if (v198c != 0) goto L_2ebfc
+-- 2e6e0..2e6e0  preds=1
+-- 30698..3069c  preds=2
+-- 30684..30694  preds=1
+-- 30edc..30edc  preds=1
+     30edc  if (v3d8 == 0) goto L_30ef4
+-- 30e9c..30e9c  preds=1
+-- 30954..30954  preds=1
+     30954  if (v3ae8 == 0) goto L_3096c
+-- 3091c..3091c  preds=1
+-- 2f7cc..2f7d4  preds=1
+     2f7d4  if (bit#0(x8)) goto L_31814
+-- 2f770..2f770  preds=1
+-- 2ebfc..2ec00  preds=2
+-- 2ea6c..2ea6c  preds=1
+-- 2e73c..2e73c  preds=1
+     2e73c  goto L_314f0
+-- 2e6e4..2e6e4  preds=1
+-- 306bc..306e4  preds=2
+     306c8  Object v3950 = new c.c.a.k3
+-- 306a0..306b0  preds=1
+-- 30ef4..30f14  preds=2
+     30f08  String v4190 = "未获取root权限"
+-- 30ee0..30ef0  preds=1
+-- 30ea0..30ea0  preds=1
+-- 3096c..3098c  preds=2
+     30980  String v3c08 = "已获取root权限"
+-- 30958..30968  preds=1
+-- 30920..30920  preds=1
+-- 2f7d8..2f7ec  preds=1
+     2f7ec  goto L_31814
+-- 2f774..2f774  preds=1
+-- 2ec38..2ec68  preds=2
+     2ec4c  Object v1ed4 = x27.trim()
+-- 2ec04..2ec2c  preds=1
+-- 306e8..306e8  preds=1
+     306e8  if (v3950 == 0) goto L_314f0
+-- 306b4..306b4  preds=1
+-- 3150c..31510  preds=1
+-- 30f18..30f1c  preds=1
+-- 309c4..309f4  preds=2
+     309dc  lb0.H(this.a, v3c08)
+-- 30990..309b8  preds=1
+-- 2ec6c..2ec84  preds=1
+     2ec84  if (this.a.z == 0) goto L_314f0
+-- 2ec30..2ec30  preds=1
+-- 306ec..306f0  preds=1
+-- 306b8..306b8  preds=1
+-- 31548..31578  preds=2
+     31560  lb0.H(this.a, v4190)
+-- 31514..3153c  preds=1
+-- 30f54..30f80  preds=2
+-- 30f20..30f48  preds=1
+-- 309f8..309fc  preds=1
+-- 309bc..309bc  preds=1
+-- 2ec88..2ec8c  preds=1
+-- 2ec34..2ec34  preds=1
+-- 30728..30758  preds=2
+     30740  v3950.<init>(this.a, v3880)
+-- 306f4..3071c  preds=1
+-- 3157c..31580  preds=1
+-- 31540..31540  preds=1
+-- 30f84..30f84  preds=1
+     30f84  if (v3ae8 == 0) goto L_30f9c
+-- 30f4c..30f4c  preds=1
+-- 30a34..30a60  preds=2
+-- 30a00..30a28  preds=1
+-- 309c0..309c0  preds=1
+-- 2ecc4..2ecd4  preds=2
+-- 2ec90..2ecb8  preds=1
+-- 3075c..3075c  preds=1
+     3075c  if (v3880 == 0) goto L_314f0
+-- 30720..30720  preds=1
+-- 315b8..315e4  preds=2
+-- 31584..315ac  preds=1
+-- 31544..31544  preds=1
+-- 30f9c..30f9c  preds=2
+     30f9c  if (v3f4 == 0) goto L_30fb4
+-- 30f88..30f98  preds=1
+-- 30f50..30f50  preds=1
+-- 30a64..30a64  preds=1
+     30a64  if (v3c08 == 0) goto L_30a7c
+-- 30a2c..30a2c  preds=1
+-- 2ecbc..2ecbc  preds=1
+-- 30760..30764  preds=1
+-- 30724..30724  preds=1
+-- 315e8..315e8  preds=1
+     315e8  if (v3ae8 == 0) goto L_31600
+-- 315b0..315b0  preds=1
+-- 30fb4..30fd4  preds=2
+     30fc8  String v4250 = "alias fastboot='"
+-- 30fa0..30fb0  preds=1
+-- 30a7c..30a7c  preds=2
+     30a7c  if (v3d8 == 0) goto L_30a94
+-- 30a68..30a78  preds=1
+-- 30a30..30a30  preds=1
+-- 2ecc0..2ecc0  preds=1
+-- 3079c..307c8  preds=2
+     307b4  boolean v3a3c = v3880.post(v3950)
+     307c8  goto L_31814
+-- 30768..30790  preds=1
+-- 31600..31600  preds=2
+     31600  if (this.a.B == 0) goto L_317fc
+-- 315ec..315fc  preds=1
+-- 315b4..315b4  preds=1
+-- 3100c..31040  preds=2
+     31024  Object v42ac = lb8.e(v4250)
+-- 30fd8..31000  preds=1
+-- 30a94..30ab4  preds=2
+     30aa8  String v3d30 = "alias fastboot="
+-- 30a80..30a90  preds=1
+-- 30794..30794  preds=1
+-- 31604..31608  preds=1
+-- 31044..31044  preds=1
+     31044  if (v4250 == 0) goto L_3105c
+-- 31004..31004  preds=1
+-- 30aec..30b20  preds=2
+     30b04  Object v3d8c = lb8.e(v3d30)
+-- 30ab8..30ae0  preds=1
+-- 30798..30798  preds=1
+-- 31640..31640  preds=2
+-- 3160c..31634  preds=1
+-- 3105c..31060  preds=2
+-- 31048..31058  preds=1
+-- 31008..31008  preds=1
+-- 30b24..30b24  preds=1
+     30b24  if (v3d30 == 0) goto L_30b3c
+-- 30ae4..30ae4  preds=1
+-- 31644..31658  preds=2
+     31658  x25.x2()
+-- 31638..31638  preds=1
+-- 31098..310c8  preds=2
+     310ac  Object v4334 = this.a.getFilesDir()
+-- 31064..3108c  preds=1
+-- 30b3c..30b40  preds=2
+-- 30b28..30b38  preds=1
+-- 30ae8..30ae8  preds=1
+-- 3165c..31670  preds=2
+-- 3163c..3163c  preds=1
+-- 310cc..310cc  preds=1
+     310cc  if (v410 == 0) goto L_310e4
+-- 31090..31090  preds=1
+-- 30b78..30ba8  preds=2
+     30b8c  Object v3e14 = this.a.getFilesDir()
+-- 30b44..30b6c  preds=1
+-- 31674..31678  preds=2
+-- 310e4..310e4  preds=2
+     310e4  if (v4334 == 0) goto L_317fc
+-- 310d0..310e0  preds=1
+-- 31094..31094  preds=1
+-- 30bac..30bac  preds=1
+     30bac  if (v3f4 == 0) goto L_30bc4
+-- 30b70..30b70  preds=1
+-- 316b0..316dc  preds=2
+-- 3167c..316a4  preds=1
+-- 310e8..310ec  preds=1
+-- 30bc4..30bc4  preds=2
+     30bc4  if (v3e14 == 0) goto L_314f0
+-- 30bb0..30bc0  preds=1
+-- 30b74..30b74  preds=1
+-- 316e0..316e0  preds=1
+     316e0  if (x25 == 0) goto L_316f8
+-- 316a8..316a8  preds=1
+-- 31124..31154  preds=2
+     31138  Object v43c0 = v4334.getPath()
+-- 310f0..31118  preds=1
+-- 30bc8..30bcc  preds=1
+-- 316f8..316fc  preds=2
+-- 316e4..316f4  preds=1
+-- 316ac..316ac  preds=1
+-- 31158..3116c  preds=1
+     3116c  if (v42ac == 0) goto L_317fc
+-- 3111c..3111c  preds=1
+-- 30c04..30c34  preds=2
+     30c18  Object v3ea0 = v3e14.getPath()
+-- 30bd0..30bf8  preds=1
+-- 31734..3176c  preds=2
+     31750  Object v49d8 = this.a.z(x21)
+-- 31700..31728  preds=1
+-- 31170..31174  preds=1
+-- 31120..31120  preds=1
+-- 30c38..30c4c  preds=1
+     30c4c  if (v3d8c == 0) goto L_314f0
+-- 30bfc..30bfc  preds=1
+-- 31770..31784  preds=1
+     31784  if (this.a.N == 0) goto L_317fc
+-- 3172c..3172c  preds=1
+-- 311ac..311e0  preds=2
+     311c4  Object v444c = v42ac.append(v43c0)
+-- 31178..311a0  preds=1
+-- 30c50..30c54  preds=1
+-- 30c00..30c00  preds=1
+-- 31788..3178c  preds=1
+-- 31730..31730  preds=1
+-- 311e4..311e4  preds=1
+     311e4  if (v444c == 0) goto L_311fc
+-- 311a4..311a4  preds=1
+-- 30c8c..30cc0  preds=2
+     30ca4  Object v3f2c = v3d8c.append(v3ea0)
+-- 30c58..30c80  preds=1
+-- 317c4..317f4  preds=2
+     317dc  this.a.N.append(v49d8)
+-- 31790..317b8  preds=1
+-- 311fc..311fc  preds=2
+     311fc  if (v43c0 == 0) goto L_31214
+-- 311e8..311f8  preds=1
+-- 311a8..311a8  preds=1
+-- 30cc4..30cc4  preds=1
+     30cc4  if (v3f2c == 0) goto L_30cdc
+-- 30c84..30c84  preds=1
+-- 317f8..317f8  preds=1
+     317f8  goto L_2f644
+-- 317bc..317bc  preds=1
+-- 31214..31234  preds=2
+     31228  String v44b0 = "/fastboot -s tcp:localhost:5007'"
+-- 31200..31210  preds=1
+-- 30cdc..30cdc  preds=2
+     30cdc  if (v3ea0 == 0) goto L_30cf4
+-- 30cc8..30cd8  preds=1
+-- 30c88..30c88  preds=1
+-- 317c0..317c0  preds=1
+-- 3126c..312a0  preds=2
+     31284  Object v450c = v42ac.append(v44b0)
+-- 31238..31260  preds=1
+-- 30cf4..30d14  preds=2
+     30d08  String v3f90 = "/fastboot"
+-- 30ce0..30cf0  preds=1
+-- 312a4..312a4  preds=1
+     312a4  if (v450c == 0) goto L_312bc
+-- 31264..31264  preds=1
+-- 30d4c..30d80  preds=2
+     30d64  Object v3fec = v3d8c.append(v3f90)
+-- 30d18..30d40  preds=1
+-- 312bc..312c0  preds=2
+-- 312a8..312b8  preds=1
+-- 31268..31268  preds=1
+-- 30d84..30d84  preds=1
+     30d84  if (v3fec == 0) goto L_30d9c
+-- 30d44..30d44  preds=1
+-- 312f8..31328  preds=2
+     3130c  Object v4594 = v42ac.toString()
+-- 312c4..312ec  preds=1
+-- 30d9c..30da0  preds=2
+-- 30d88..30d98  preds=1
+-- 30d48..30d48  preds=1
+-- 3132c..31340  preds=1
+     31340  if (this.a.R == 0) goto L_314f0
+-- 312f0..312f0  preds=1
+-- 30dd8..30e08  preds=2
+     30dec  Object v4074 = v3d8c.toString()
+-- 30da4..30dcc  preds=1
+-- 31344..31348  preds=1
+-- 312f4..312f4  preds=1
+-- 30e0c..30e20  preds=1
+     30e20  if (this.a.R == 0) goto L_314f0
+-- 30dd0..30dd0  preds=1
+-- 31380..313b0  preds=2
+     31398  this.a.R.c(v4594)
+-- 3134c..31374  preds=1
+-- 30e24..30e28  preds=1
+-- 30dd4..30dd4  preds=1
+-- 313b4..313b8  preds=1
+-- 31378..31378  preds=1
+-- 30e60..30e64  preds=2
+     30e64  goto L_31644
+-- 30e2c..30e54  preds=1
+-- 313f0..3141c  preds=2
+-- 313bc..313e4  preds=1
+-- 3137c..3137c  preds=1
+-- 30e58..30e58  preds=1
+-- 31420..31424  preds=1
+-- 313e8..313e8  preds=1
+-- 30e5c..30e5c  preds=1
+-- 31428..3142c  preds=1
+-- 313ec..313ec  preds=1
+-- 31464..31494  preds=2
+     3147c  lb0.H(this.a, v4190)
+-- 31430..31458  preds=1
+-- 31498..3149c  preds=1
+-- 3145c..3145c  preds=1
+-- 314d4..314ec  preds=2
+     314e8  this.a.u = 0
+     314ec  goto L_3165c
+-- 314a0..314c8  preds=1
+-- 31460..31460  preds=1
+-- 314cc..314cc  preds=1
+-- 314d0..314d0  preds=1

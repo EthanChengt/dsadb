@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="16.0dip">
+        <TextView android:textSize="16.0sp" android:textColor="?e0" android:id="@id/dl" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:text="TextView" android:lineSpacingExtra="8.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" />
+    </ScrollView>
+</LinearLayout>

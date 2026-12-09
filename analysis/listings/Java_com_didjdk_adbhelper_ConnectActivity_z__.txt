@@ -1,0 +1,89 @@
+# function a3fc8 size=352 insns=88
+  a3fc8     sub      sp, sp, #0x50                               
+  a3fcc     stp      x20, x19, [sp, #0x30]                       
+  a3fd0     stp      x29, x30, [sp, #0x40]                       
+  a3fd4     add      x29, sp, #0x40                              
+  a3fd8     mrs      x8, tpidr_el0                               
+  a3fdc     ldr      x8, [x8, #0x28]                             
+  a3fe0     mov      x19, x0                                     
+  a3fe4     stur     x8, [x29, #-0x18]                           
+  a3fe8     stp      xzr, xzr, [sp, #0x10]                       
+  a3fec     stp      xzr, xzr, [sp]                              
+  a3ff0     ldr      x8, [x19]                                   
+  a3ff4     ldr      x8, [x8, #0xc8]                             
+  a3ff8     blr      x8                                          
+  a3ffc     mov      x20, x0                                     
+  a4000     cbz      x20, #0xa40e8                               
+  a4004     adrp     x4, #0x180000                               
+  a4008     adrp     x5, #0x180000                               
+  a400c     adrp     x6, #0x180000                               
+  a4010     add      x4, x4, #0x8b0                              
+  a4014     add      x5, x5, #0x8d8                              
+  a4018     add      x6, x6, #0x8e0                              
+  a401c     add      x1, sp, #0x18                               
+  a4020     add      x2, sp, #8                                  
+  a4024     mov      x0, x19                                     
+  a4028     mov      w3, wzr                                     
+  a402c     bl       #0xd160                                     
+  a4030     tbnz     w0, #0, #0xa4100                            
+  a4034     ldr      x8, [x19]                                   
+  a4038     ldr      x2, [sp, #8]                                
+  a403c     mov      x0, x19                                     
+  a4040     mov      x1, x20                                     
+  a4044     ldr      x8, [x8, #0x2f8]                            
+  a4048     blr      x8                                          
+  a404c     ldr      x8, [x19]                                   
+  a4050     mov      x20, x0                                     
+  a4054     mov      x0, x19                                     
+  a4058     ldr      x8, [x8, #0x720]                            
+  a405c     blr      x8                                          
+  a4060     tst      w0, #0xff                                   
+  a4064     cset     w8, ne                                      
+  a4068     cmp      x20, #0                                     
+  a406c     cset     w9, eq                                      
+  a4070     and      w10, w9, w8                                 
+  a4074     tbnz     w10, #0, #0xa4100                           
+  a4078     eor      w8, w9, w8                                  
+  a407c     tbnz     w8, #0, #0xa4100                            
+  a4080     ldr      x2, [sp]                                    
+  a4084     cbnz     x2, #0xa40bc                                
+  a4088     adrp     x4, #0x180000                               
+  a408c     adrp     x5, #0x180000                               
+  a4090     adrp     x6, #0x180000                               
+  a4094     add      x4, x4, #0x900                              
+  a4098     add      x5, x5, #0x91c                              
+  a409c     add      x6, x6, #0x924                              
+  a40a0     add      x1, sp, #0x10                               
+  a40a4     mov      x2, sp                                      
+  a40a8     mov      x0, x19                                     
+  a40ac     mov      w3, wzr                                     
+  a40b0     bl       #0xd390                                     
+  a40b4     tbnz     w0, #0, #0xa4100                            
+  a40b8     ldr      x2, [sp]                                    
+  a40bc     ldr      x8, [x19]                                   
+  a40c0     add      x3, sp, #0x20                               
+  a40c4     mov      x0, x19                                     
+  a40c8     mov      x1, x20                                     
+  a40cc     ldr      x8, [x8, #0x1f8]                            
+  a40d0     blr      x8                                          
+  a40d4     ldr      x8, [x19]                                   
+  a40d8     mov      x0, x19                                     
+  a40dc     ldr      x8, [x8, #0x720]                            
+  a40e0     blr      x8                                          
+  a40e4     b        #0xa4100                                    
+  a40e8     adrp     x1, #0x180000                               
+  a40ec     adrp     x2, #0x180000                               
+  a40f0     add      x1, x1, #0x870                              
+  a40f4     add      x2, x2, #0x890                              
+  a40f8     mov      x0, x19                                     
+  a40fc     bl       #0xd6f0                                     
+  a4100     mrs      x8, tpidr_el0                               
+  a4104     ldr      x8, [x8, #0x28]                             
+  a4108     ldur     x9, [x29, #-0x18]                           
+  a410c     cmp      x8, x9                                      
+  a4110     b.ne     #0xa4124                                    
+  a4114     ldp      x29, x30, [sp, #0x40]                       
+  a4118     ldp      x20, x19, [sp, #0x30]                       
+  a411c     add      sp, sp, #0x50                               
+  a4120     ret                                                  
+  a4124     bl       #0xd420                                     

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:background="?android:selectableItemBackground" android:paddingLeft="4.0dip" android:paddingTop="24.0dip" android:paddingRight="4.0dip" android:paddingBottom="24.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:k1="@id/qe" app:kr="@id/qe">
+        <TextView android:textSize="16.0sp" android:textColor="?e0" android:id="@id/qe" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="运行内存" android:layout_marginStart="8.0dip" app:ko="l0" app:kr="l0" />
+        <TextView android:textSize="16.0sp" android:gravity="right" android:id="@id/qf" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:text="4 GB" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" app:k0="l0" app:k6="l0" app:kn="@id/qe" app:kr="l0" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View android:id="@id/ds" android:background="?android:listDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+</LinearLayout>

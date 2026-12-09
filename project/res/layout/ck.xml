@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="@dimen/f4"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center|top" android:orientation="horizontal" android:paddingLeft="@dimen/f1" android:paddingTop="@dimen/f1" android:paddingRight="@dimen/f1" android:layout_width="fill_parent" android:layout_height="@dimen/f4" android:paddingStart="@dimen/f1" android:paddingEnd="@dimen/f1" style="?m9">
+        <com.google.android.material.button.MaterialButton android:gravity="center" android:layout_gravity="top" android:id="@id/c_" android:padding="12.0dip" android:layout_width="@dimen/gw" android:layout_height="@dimen/gw" android:insetTop="0.0dip" android:insetBottom="0.0dip" android:contentDescription="@string/dd" app:if="@drawable/bq" app:im="?dy" app:o4="@color/co" style="@style/q3" />
+        <FrameLayout android:id="@id/k3" android:paddingLeft="@dimen/f6" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" android:paddingStart="@dimen/f6">
+            <TextView android:gravity="start|bottom|center" android:layout_gravity="start|center|top" android:id="@id/k8" android:layout_width="fill_parent" android:layout_height="wrap_content" app:hj="@dimen/fm" style="?ma" />
+            <TextView android:gravity="start|bottom|center" android:layout_gravity="start|center|top" android:id="@id/k2" android:paddingBottom="@dimen/ff" android:layout_width="fill_parent" android:layout_height="wrap_content" app:hj="@dimen/fg" app:le="@dimen/f5" style="?m_" />
+        </FrameLayout>
+        <LinearLayout android:orientation="@integer/m" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.google.android.material.button.MaterialButton android:layout_gravity="end|center|top" android:id="@id/d5" android:layout_width="wrap_content" android:layout_height="@dimen/gw" android:text="@string/du" android:contentDescription="@string/du" style="?m7" />
+            <include layout="@layout/cn" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="@dimen/f2" style="?m8" />
+</merge>

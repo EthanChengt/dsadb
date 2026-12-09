@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <EditText android:id="@id/h1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="" android:hint="@string/b3" android:ems="10" android:layout_weight="1.0" android:layout_marginStart="8.0dip" app:k7="@id/bv" app:ko="l0" app:kr="l0" />
+    <Button android:id="@id/bv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="↑" android:layout_marginStart="8.0dip" app:k0="@id/h1" app:k7="@id/bu" app:kn="@id/h1" style="@style/nk" />
+    <Button android:id="@id/bu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="↓" android:layout_weight="1.0" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" app:k0="@id/h1" app:k6="l0" app:kn="@id/bv" style="@style/nk" />
+    <Button android:id="@id/ed" android:visibility="visible" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="运行" android:layout_weight="3.0" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" app:k6="l0" app:ko="l0" app:kq="@id/h1" />
+    <androidx.core.widget.NestedScrollView android:scrollbarAlwaysDrawVerticalTrack="true" android:id="@id/d3" android:background="@drawable/ah" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginBottom="8.0dip" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" app:k0="l0" app:k6="l0" app:ko="l0" app:kq="@id/ed">
+        <EditText android:textSize="14.0dip" android:textColor="?e0" android:id="@id/o0" android:background="#00000000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="4.0dip" android:layout_marginBottom="8.0dip" android:editable="false" android:textIsSelectable="true" android:layout_marginStart="4.0dip" android:layout_marginEnd="4.0dip" />
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/au" android:id="@id/b6" android:orderInCategory="100" android:title="@string/ev" app:im="@color/eh" app:om="bg" />
+    <item android:icon="@drawable/aq" android:id="@id/az" android:orderInCategory="100" android:title="fastboot命令" app:im="@color/ey" app:om="bg" />
+    <item android:id="@id/b7" android:orderInCategory="100" android:title="@string/fr" app:om="ko" />
+    <item android:id="@id/b8" android:orderInCategory="100" android:title="@string/g0" app:om="ko" />
+    <item android:icon="@drawable/d_" android:id="@id/b9" android:orderInCategory="100" android:title="@string/gk" app:im="@color/e4" app:om="fx" />
+</menu>

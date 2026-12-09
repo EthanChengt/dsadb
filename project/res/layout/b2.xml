@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/ou" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="设备识别码：" android:layout_marginStart="24.0dip" app:ko="l0" app:kr="l0" />
+    <TextView android:textStyle="bold" android:id="@id/dn" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TextView" app:k0="@id/ou" app:kn="@id/ou" app:kr="@id/ou" />
+    <TextView android:textSize="14.0sp" android:textColor="#fff44336" android:id="@id/do" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginStart="24.0dip" app:ko="l0" app:kq="@id/ou" />
+    <EditText android:id="@id/h4" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:hint="请输入转账单号" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:k6="l0" app:ko="l0" app:kq="@id/do" />
+</androidx.constraintlayout.widget.ConstraintLayout>

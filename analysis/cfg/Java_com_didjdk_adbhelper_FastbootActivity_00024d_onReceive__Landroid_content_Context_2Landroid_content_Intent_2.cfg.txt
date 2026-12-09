@@ -1,0 +1,2374 @@
+# Java_com_didjdk_adbhelper_FastbootActivity_00024d_onReceive__Landroid_content_Context_2Landroid_content_Intent_2  (2834 insns)
+
+L_ab580:
+  ab610    JNI NewLocalRef        
+
+L_ab618:
+  ab628    JNI NewLocalRef        
+
+L_ab630:
+  ab640    JNI NewLocalRef        
+
+L_ab648:
+  ab64c    if (x21) goto L_ae084  
+
+L_ab650:
+  ab65c    str "android/content/Intent" 
+  ab660    str "getAction"        
+  ab664    str "()Ljava/lang/String;" 
+  ab678    _Z18d2c_resolve_method ['android/content/Intent', 'getAction', '()Ljava/lang/String;'] 
+
+L_ab67c:
+  ab67c    if (w0  #0) goto L_ae09c 
+
+L_ab69c:
+  ab6a8    JNI ExceptionCheck     
+
+L_ab6b0:
+  ab6b4    if (w8) goto L_ae09c   
+
+L_ab6b8:
+  ab6b8    if (x23) goto L_ab6d0  
+
+L_ab6bc:
+  ab6c8    JNI DeleteLocalRef     
+
+L_ab6d0:
+  ab6d8    str "android.hardware.usb.action.USB_DEVICE_DETACHED" 
+  ab6e0    JNI NewStringUTF       
+
+L_ab6e8:
+  ab6ec    if (x24) goto L_ae084  
+
+L_ab6f0:
+  ab6f4    if (x2) goto L_ab72c   
+
+L_ab6f8:
+  ab704    str "java/lang/String" 
+  ab708    str "equals"           
+  ab70c    str "(Ljava/lang/Object;)Z" 
+  ab720    _Z18d2c_resolve_method ['java/lang/String', 'equals', '(Ljava/lang/Object;)Z'] 
+
+L_ab724:
+  ab724    if (w0  #0) goto L_ae09c 
+
+L_ab72c:
+  ab740    JNI CallBooleanMethodA 
+
+L_ab748:
+  ab754    JNI ExceptionCheck     
+
+L_ab75c:
+  ab760    if (w8) goto L_ae09c   
+
+L_ab764:
+  ab768    if (w8) goto L_ab84c   
+
+L_ab76c:
+  ab76c    if (x20) goto L_ae084  
+
+L_ab770:
+  ab77c    JNI MonitorEnter       
+
+L_ab784:
+  ab78c    JNI ExceptionCheck     
+
+L_ab794:
+  ab798    if (w8) goto L_ae09c   
+
+L_ab79c:
+  ab7a8    JNI DeleteLocalRef     
+
+L_ab7b0:
+  ab7b8    str "device"           
+  ab7c0    JNI NewStringUTF       
+
+L_ab7c8:
+  ab7d0    if (x2) goto L_ab808   
+
+L_ab7d4:
+  ab7e0    str "android/content/Intent" 
+  ab7e4    str "getParcelableExtra" 
+  ab7e8    str "(Ljava/lang/String;)Landroid/os/Parcelable;" 
+  ab7fc    _Z18d2c_resolve_method ['android/content/Intent', 'getParcelableExtra', '(Ljava/lang/String;)Landroid/os/Parcelable;'] 
+
+L_ab800:
+  ab800    if (w0  #0) goto L_ab840 
+
+L_ab808:
+  ab81c    JNI CallObjectMethodA  
+
+L_ab824:
+  ab830    JNI ExceptionCheck     
+
+L_ab838:
+  ab83c    if (w8) goto L_abdc4   
+
+L_ab840:
+  ab848    goto L_ae0d4           
+
+L_ab850:
+  ab850    if (x24) goto L_ab868  
+
+L_ab854:
+  ab860    JNI DeleteLocalRef     
+
+L_ab868:
+  ab870    str "android.hardware.usb.action.USB_DEVICE_ATTACHED" 
+  ab878    JNI NewStringUTF       
+
+L_ab880:
+  ab884    if (x24) goto L_ae084  
+
+L_ab888:
+  ab88c    if (x2) goto L_ab8c4   
+
+L_ab890:
+  ab89c    str "java/lang/String" 
+  ab8a0    str "equals"           
+  ab8a4    str "(Ljava/lang/Object;)Z" 
+  ab8b8    _Z18d2c_resolve_method ['java/lang/String', 'equals', '(Ljava/lang/Object;)Z'] 
+
+L_ab8bc:
+  ab8bc    if (w0  #0) goto L_ae09c 
+
+L_ab8c4:
+  ab8d8    JNI CallBooleanMethodA 
+
+L_ab8e0:
+  ab8ec    JNI ExceptionCheck     
+
+L_ab8f4:
+  ab8f8    if (w8) goto L_ae09c   
+
+L_ab8fc:
+  ab900    if (w8) goto L_abb70   
+
+L_ab904:
+  ab904    if (x20) goto L_ae084  
+
+L_ab908:
+  ab914    JNI MonitorEnter       
+
+L_ab91c:
+  ab924    JNI ExceptionCheck     
+
+L_ab92c:
+  ab930    if (w8) goto L_ae09c   
+
+L_ab934:
+  ab940    JNI DeleteLocalRef     
+
+L_ab948:
+  ab950    str "1"                
+  ab958    JNI NewStringUTF       
+
+L_ab960:
+  ab964    if (x23) goto L_ab97c  
+
+L_ab968:
+  ab974    JNI DeleteLocalRef     
+
+L_ab97c:
+  ab984    str "ATTACHED-device"  
+  ab98c    JNI NewStringUTF       
+
+L_ab994:
+  ab99c    if (x2) goto L_ab9d4   
+
+L_ab9a0:
+  ab9ac    str "android/util/Log" 
+  ab9b0    str "d"                
+  ab9b4    str "(Ljava/lang/String;Ljava/lang/String;)I" 
+  ab9c0    const 1                
+  ab9c8    _Z18d2c_resolve_method ['android/util/Log', 'd', '(Ljava/lang/String;Ljava/lang/String;)I'] 
+
+L_ab9cc:
+  ab9cc    if (w0  #0) goto L_abab0 
+
+L_ab9d4:
+  ab9e8    JNI CallStaticIntMethodA 
+
+L_ab9f0:
+  ab9f8    JNI ExceptionCheck     
+
+L_aba00:
+  aba04    if (w8) goto L_abab0   
+
+L_aba08:
+  aba08    if (x24) goto L_aba20  
+
+L_aba0c:
+  aba18    JNI DeleteLocalRef     
+
+L_aba20:
+  aba28    str "device"           
+  aba30    JNI NewStringUTF       
+
+L_aba38:
+  aba40    if (x2) goto L_aba78   
+
+L_aba44:
+  aba50    str "android/content/Intent" 
+  aba54    str "getParcelableExtra" 
+  aba58    str "(Ljava/lang/String;)Landroid/os/Parcelable;" 
+  aba6c    _Z18d2c_resolve_method ['android/content/Intent', 'getParcelableExtra', '(Ljava/lang/String;)Landroid/os/Parcelable;'] 
+
+L_aba70:
+  aba70    if (w0  #0) goto L_abab0 
+
+L_aba78:
+  aba8c    JNI CallObjectMethodA  
+
+L_aba94:
+  abaa0    JNI ExceptionCheck     
+
+L_abaa8:
+  abaac    if (w8) goto L_abf34   
+
+L_abab0:
+  abab4    str "java/lang/Throwable" 
+
+L_abab8:
+  abac0    JNI ExceptionOccurred  
+
+L_abac8:
+  abad4    JNI ExceptionClear     
+
+L_abadc:
+  abae8    _Z18d2c_is_instance_of 
+
+L_abaec:
+  abaec    if (w0  #0) goto L_abf10 
+
+L_abaf0:
+  abaf0    if (x22) goto L_abb08  
+
+L_abaf4:
+  abb00    JNI DeleteLocalRef     
+
+L_abb08:
+  abb14    JNI MonitorExit        
+
+L_abb1c:
+  abb1c    if (w0) goto L_abb3c   
+
+L_abb20:
+  abb28    JNI ExceptionCheck     
+
+L_abb30:
+  abb38    if (w8) goto L_abab8   
+
+L_abb3c:
+  abb3c    if (x23) goto L_ae084  
+
+L_abb40:
+  abb4c    JNI Throw              
+
+L_abb54:
+  abb5c    JNI ExceptionCheck     
+
+L_abb64:
+  abb68    if (w8) goto L_ae09c   
+
+L_abb70:
+  abb70    if (x24) goto L_abb88  
+
+L_abb74:
+  abb80    JNI DeleteLocalRef     
+
+L_abb88:
+  abb90    str "com.didjdk.adbconnect.usb.permission" 
+  abb98    JNI NewStringUTF       
+
+L_abba0:
+  abba4    if (x23) goto L_ae084  
+
+L_abba8:
+  abbac    if (x2) goto L_abbe4   
+
+L_abbb0:
+  abbbc    str "java/lang/String" 
+  abbc0    str "equals"           
+  abbc4    str "(Ljava/lang/Object;)Z" 
+  abbd8    _Z18d2c_resolve_method ['java/lang/String', 'equals', '(Ljava/lang/Object;)Z'] 
+
+L_abbdc:
+  abbdc    if (w0  #0) goto L_ae09c 
+
+L_abbe4:
+  abbf8    JNI CallBooleanMethodA 
+
+L_abc00:
+  abc0c    JNI ExceptionCheck     
+
+L_abc14:
+  abc28    if (w10  #0) goto L_ae09c 
+
+L_abc2c:
+  abc30    if (w8  #0) goto L_ae09c 
+
+L_abc34:
+  abc34    if (x20) goto L_ae084  
+
+L_abc38:
+  abc44    JNI MonitorEnter       
+
+L_abc4c:
+  abc54    JNI ExceptionCheck     
+
+L_abc5c:
+  abc60    if (w8) goto L_ae09c   
+
+L_abc64:
+  abc64    if (x22) goto L_abc7c  
+
+L_abc68:
+  abc74    JNI DeleteLocalRef     
+
+L_abc7c:
+  abc84    str "device"           
+  abc8c    JNI NewStringUTF       
+
+L_abc94:
+  abc9c    if (x2) goto L_abcd4   
+
+L_abca0:
+  abcac    str "android/content/Intent" 
+  abcb0    str "getParcelableExtra" 
+  abcb4    str "(Ljava/lang/String;)Landroid/os/Parcelable;" 
+  abcc8    _Z18d2c_resolve_method ['android/content/Intent', 'getParcelableExtra', '(Ljava/lang/String;)Landroid/os/Parcelable;'] 
+
+L_abccc:
+  abccc    if (w0  #0) goto L_abd0c 
+
+L_abcd4:
+  abce8    JNI CallObjectMethodA  
+
+L_abcf0:
+  abcfc    JNI ExceptionCheck     
+
+L_abd04:
+  abd08    if (w8) goto L_ac320   
+
+L_abd0c:
+  abd10    str "java/lang/Throwable" 
+
+L_abd14:
+  abd1c    JNI ExceptionOccurred  
+
+L_abd24:
+  abd30    JNI ExceptionClear     
+
+L_abd38:
+  abd44    _Z18d2c_is_instance_of 
+
+L_abd48:
+  abd48    if (w0  #0) goto L_ac2fc 
+
+L_abd4c:
+  abd4c    if (x24) goto L_abd64  
+
+L_abd50:
+  abd5c    JNI DeleteLocalRef     
+
+L_abd64:
+  abd70    JNI MonitorExit        
+
+L_abd78:
+  abd78    if (w0) goto L_abd98   
+
+L_abd7c:
+  abd84    JNI ExceptionCheck     
+
+L_abd8c:
+  abd94    if (w8) goto L_abd14   
+
+L_abd98:
+  abd98    if (x21) goto L_ae084  
+
+L_abd9c:
+  abda8    JNI Throw              
+
+L_abdb0:
+  abdb8    JNI ExceptionCheck     
+
+L_abdc0:
+  abdc0    goto L_ae09c           
+
+L_abdc4:
+  abdc4    if (x25) goto L_abddc  
+
+L_abdc8:
+  abdd4    JNI DeleteLocalRef     
+
+L_abddc:
+  abde0    if (x2) goto L_abe00   
+
+L_abde4:
+  abde8    str "android/hardware/usb/UsbDevice" 
+  abdf4    _Z17d2c_resolve_class ['android/hardware/usb/UsbDevice'] 
+
+L_abdf8:
+  abdf8    if (w0  #0) goto L_abf08 
+
+L_abe00:
+  abe04    str "android/hardware/usb/UsbDevice" 
+  abe10    _Z14d2c_check_cast ['android/hardware/usb/UsbDevice'] 
+
+L_abe14:
+  abe14    if (w0  #0) goto L_abf08 
+
+L_abe18:
+  abe20    JNI ExceptionCheck     
+
+L_abe28:
+  abe2c    if (w8) goto L_abf08   
+
+L_abe30:
+  abe34    if (x2) goto L_abe6c   
+
+L_abe38:
+  abe44    str "com/didjdk/adbhelper/FastbootActivity$d" 
+  abe48    str "a"                
+  abe4c    str "Lcom/didjdk/adbhelper/FastbootActivity;" 
+  abe60    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity$d', 'a', 'Lcom/didjdk/adbhelper/FastbootActivity;'] 
+
+L_abe64:
+  abe64    if (w0  #0) goto L_abf08 
+
+L_abe6c:
+  abe78    JNI GetObjectField     
+
+L_abe80:
+  abe8c    JNI ExceptionCheck     
+
+L_abe94:
+  abe98    if (w8) goto L_abf08   
+
+L_abe9c:
+  abea4    if (x2) goto L_abedc   
+
+L_abea8:
+  abeb4    str "com/didjdk/adbhelper/FastbootActivity" 
+  abeb8    str "e0"               
+  abebc    str "I"                
+  abec8    const 1                
+  abed0    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity', 'e0', 'I'] 
+
+L_abed4:
+  abed4    if (w0  #0) goto L_abf08 
+
+L_abedc:
+  abee8    JNI GetStaticIntField  
+
+L_abef0:
+  abef8    JNI ExceptionCheck     
+
+L_abf00:
+  abf04    if (w8) goto L_abf74   
+
+L_abf08:
+  abf0c    goto L_ae0d4           
+
+L_abf10:
+  abf1c    JNI Throw              
+
+L_abf24:
+  abf30    goto L_ae1bc           
+
+L_abf34:
+  abf34    if (x24) goto L_abf4c  
+
+L_abf38:
+  abf44    JNI DeleteLocalRef     
+
+L_abf4c:
+  abf50    if (x2) goto L_ac380   
+
+L_abf54:
+  abf58    str "android/hardware/usb/UsbDevice" 
+  abf64    _Z17d2c_resolve_class ['android/hardware/usb/UsbDevice'] 
+
+L_abf68:
+  abf68    if (w0  #0) goto L_ac37c 
+
+L_abf6c:
+  abf70    goto L_abab0           
+
+L_abf74:
+  abf78    if (x8) goto L_ac360   
+
+L_abf7c:
+  abf80    if (x2) goto L_abfb8   
+
+L_abf84:
+  abf90    str "com/didjdk/adbhelper/FastbootActivity" 
+  abf94    str "B"                
+  abf98    str "(Landroid/hardware/usb/UsbDevice;)Z" 
+  abfac    _Z18d2c_resolve_method ['com/didjdk/adbhelper/FastbootActivity', 'B', '(Landroid/hardware/usb/UsbDevice;)Z'] 
+
+L_abfb0:
+  abfb0    if (w0  #0) goto L_abf08 
+
+L_abfb8:
+  abfcc    JNI CallBooleanMethodA 
+
+L_abfd4:
+  abfe0    JNI ExceptionCheck     
+
+L_abfe8:
+  abfec    if (w8) goto L_abf08   
+
+L_abff0:
+  abff4    if (w8) goto L_ac4b4   
+
+L_abff8:
+  abffc    if (x2) goto L_ac034   
+
+L_ac000:
+  ac00c    str "com/didjdk/adbhelper/FastbootActivity$d" 
+  ac010    str "a"                
+  ac014    str "Lcom/didjdk/adbhelper/FastbootActivity;" 
+  ac028    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity$d', 'a', 'Lcom/didjdk/adbhelper/FastbootActivity;'] 
+
+L_ac02c:
+  ac02c    if (w0  #0) goto L_abf08 
+
+L_ac034:
+  ac040    JNI GetObjectField     
+
+L_ac048:
+  ac054    JNI ExceptionCheck     
+
+L_ac05c:
+  ac060    if (w8) goto L_abf08   
+
+L_ac064:
+  ac070    JNI DeleteLocalRef     
+
+L_ac078:
+  ac078    if (x25) goto L_ac360  
+
+L_ac07c:
+  ac080    if (x2) goto L_ac0b8   
+
+L_ac084:
+  ac090    str "com/didjdk/adbhelper/FastbootActivity" 
+  ac094    str "s"                
+  ac098    str "Z"                
+  ac0ac    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity', 's', 'Z'] 
+
+L_ac0b0:
+  ac0b0    if (w0  #0) goto L_abf08 
+
+L_ac0b8:
+  ac0c4    JNI GetBooleanField    
+
+L_ac0cc:
+  ac0d8    JNI ExceptionCheck     
+
+L_ac0e0:
+  ac0e4    if (w8) goto L_abf08   
+
+L_ac0e8:
+  ac0ec    if (w8) goto L_ac940   
+
+L_ac0f0:
+  ac0f8    str "设备已断开"            
+  ac100    JNI NewStringUTF       
+
+L_ac108:
+  ac110    if (x2) goto L_ac148   
+
+L_ac114:
+  ac120    str "b/s/m"            
+  ac124    str "H"                
+  ac128    str "(Landroid/content/Context;Ljava/lang/CharSequence;)V" 
+  ac134    const 1                
+  ac13c    _Z18d2c_resolve_method ['b/s/m', 'H', '(Landroid/content/Context;Ljava/lang/CharSequence;)V'] 
+
+L_ac140:
+  ac140    if (w0  #0) goto L_ae0d4 
+
+L_ac148:
+  ac15c    JNI CallStaticVoidMethodA 
+
+L_ac164:
+  ac16c    JNI ExceptionCheck     
+
+L_ac174:
+  ac178    if (w8) goto L_ae0d4   
+
+L_ac17c:
+  ac180    if (x2) goto L_ac1b8   
+
+L_ac184:
+  ac190    str "com/didjdk/adbhelper/FastbootActivity$d" 
+  ac194    str "a"                
+  ac198    str "Lcom/didjdk/adbhelper/FastbootActivity;" 
+  ac1ac    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity$d', 'a', 'Lcom/didjdk/adbhelper/FastbootActivity;'] 
+
+L_ac1b0:
+  ac1b0    if (w0  #0) goto L_ae0d4 
+
+L_ac1b8:
+  ac1c4    JNI GetObjectField     
+
+L_ac1cc:
+  ac1d8    JNI ExceptionCheck     
+
+L_ac1e0:
+  ac1e4    if (w8) goto L_ae0d4   
+
+L_ac1e8:
+  ac1f4    JNI DeleteLocalRef     
+
+L_ac1fc:
+  ac1fc    if (x26) goto L_ac94c  
+
+L_ac200:
+  ac204    if (x2) goto L_ac23c   
+
+L_ac208:
+  ac214    str "com/didjdk/adbhelper/FastbootActivity" 
+  ac218    str "c0"               
+  ac21c    str "Landroid/os/Handler;" 
+  ac230    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity', 'c0', 'Landroid/os/Handler;'] 
+
+L_ac234:
+  ac234    if (w0  #0) goto L_ae0d4 
+
+L_ac23c:
+  ac248    JNI GetObjectField     
+
+L_ac264:
+  ac268    if (w8) goto L_ae0d4   
+
+L_ac26c:
+  ac278    JNI DeleteLocalRef     
+
+L_ac280:
+  ac284    if (x8) goto L_ac94c   
+
+L_ac288:
+  ac28c    if (x2) goto L_ac2c4   
+
+L_ac290:
+  ac29c    str "android/os/Handler" 
+  ac2a0    str "sendEmptyMessage" 
+  ac2a4    str "(I)Z"             
+  ac2b8    _Z18d2c_resolve_method ['android/os/Handler', 'sendEmptyMessage', '(I)Z'] 
+
+L_ac2bc:
+  ac2bc    if (w0  #0) goto L_ae0d4 
+
+L_ac2c4:
+  ac2d8    JNI CallBooleanMethodA 
+
+L_ac2e0:
+  ac2e8    JNI ExceptionCheck     
+
+L_ac2f0:
+  ac2f4    if (w8) goto L_ae0d4   
+
+L_ac2f8:
+  ac2f8    goto L_ac4b8           
+
+L_ac2fc:
+  ac308    JNI Throw              
+
+L_ac310:
+  ac31c    goto L_ae1bc           
+
+L_ac320:
+  ac320    if (x24) goto L_ac338  
+
+L_ac324:
+  ac330    JNI DeleteLocalRef     
+
+L_ac338:
+  ac33c    if (x2) goto L_ac404   
+
+L_ac340:
+  ac344    str "android/hardware/usb/UsbDevice" 
+  ac350    _Z17d2c_resolve_class ['android/hardware/usb/UsbDevice'] 
+
+L_ac354:
+  ac354    if (w0  #0) goto L_ac400 
+
+L_ac358:
+  ac35c    goto L_abd0c           
+
+L_ac360:
+  ac368    str "java/lang/NullPointerException" 
+  ac36c    str "NullPointerException" 
+  ac374    _Z19d2c_throw_exception ['NullPointerException'] 
+
+L_ac378:
+  ac378    goto L_abf08           
+
+L_ac380:
+  ac384    str "android/hardware/usb/UsbDevice" 
+  ac390    _Z14d2c_check_cast ['android/hardware/usb/UsbDevice'] 
+
+L_ac394:
+  ac394    if (w0  #0) goto L_ac3a0 
+
+L_ac398:
+  ac39c    goto L_abab0           
+
+L_ac3a0:
+  ac3a8    JNI ExceptionCheck     
+
+L_ac3b0:
+  ac3b4    if (w8) goto L_ac3c0   
+
+L_ac3b8:
+  ac3bc    goto L_abab0           
+
+L_ac3c0:
+  ac3c4    if (x2) goto L_ac584   
+
+L_ac3c8:
+  ac3d4    str "com/didjdk/adbhelper/FastbootActivity$d" 
+  ac3d8    str "a"                
+  ac3dc    str "Lcom/didjdk/adbhelper/FastbootActivity;" 
+  ac3f0    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity$d', 'a', 'Lcom/didjdk/adbhelper/FastbootActivity;'] 
+
+L_ac3f4:
+  ac3f4    if (w0  #0) goto L_ac580 
+
+L_ac3f8:
+  ac3fc    goto L_abab0           
+
+L_ac404:
+  ac408    str "android/hardware/usb/UsbDevice" 
+  ac414    _Z14d2c_check_cast ['android/hardware/usb/UsbDevice'] 
+
+L_ac418:
+  ac418    if (w0  #0) goto L_ac424 
+
+L_ac41c:
+  ac420    goto L_abd0c           
+
+L_ac424:
+  ac42c    JNI ExceptionCheck     
+
+L_ac434:
+  ac438    if (w8) goto L_ac444   
+
+L_ac43c:
+  ac440    goto L_abd0c           
+
+L_ac444:
+  ac450    JNI DeleteLocalRef     
+
+L_ac458:
+  ac460    str "permission"       
+  ac468    JNI NewStringUTF       
+
+L_ac470:
+  ac478    if (x2) goto L_ac618   
+
+L_ac47c:
+  ac488    str "android/content/Intent" 
+  ac48c    str "getBooleanExtra"  
+  ac490    str "(Ljava/lang/String;Z)Z" 
+  ac4a4    _Z18d2c_resolve_method ['android/content/Intent', 'getBooleanExtra', '(Ljava/lang/String;Z)Z'] 
+
+L_ac4a8:
+  ac4a8    if (w0  #0) goto L_ac614 
+
+L_ac4ac:
+  ac4b0    goto L_abd0c           
+
+L_ac4b8:
+  ac4b8    if (x24) goto L_ac94c  
+
+L_ac4bc:
+  ac4c0    if (x2) goto L_ac4f8   
+
+L_ac4c4:
+  ac4d0    str "android/hardware/usb/UsbDevice" 
+  ac4d4    str "getDeviceName"    
+  ac4d8    str "()Ljava/lang/String;" 
+  ac4ec    _Z18d2c_resolve_method ['android/hardware/usb/UsbDevice', 'getDeviceName', '()Ljava/lang/String;'] 
+
+L_ac4f0:
+  ac4f0    if (w0  #0) goto L_ae0d4 
+
+L_ac4f8:
+  ac508    JNI CallObjectMethodA  
+
+L_ac524:
+  ac528    if (w8) goto L_ae0d4   
+
+L_ac52c:
+  ac538    JNI DeleteLocalRef     
+
+L_ac540:
+  ac544    if (x2) goto L_ac8b0   
+
+L_ac548:
+  ac554    str "com/didjdk/adbhelper/FastbootActivity$d" 
+  ac558    str "a"                
+  ac55c    str "Lcom/didjdk/adbhelper/FastbootActivity;" 
+  ac570    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity$d', 'a', 'Lcom/didjdk/adbhelper/FastbootActivity;'] 
+
+L_ac574:
+  ac574    if (w0  #0) goto L_ac8ac 
+
+L_ac578:
+  ac57c    goto L_ae0d4           
+
+L_ac584:
+  ac590    JNI GetObjectField     
+
+L_ac598:
+  ac5a4    JNI ExceptionCheck     
+
+L_ac5ac:
+  ac5b0    if (w8) goto L_ac5bc   
+
+L_ac5b4:
+  ac5b8    goto L_abab0           
+
+L_ac5bc:
+  ac5bc    if (x25) goto L_ac5d4  
+
+L_ac5c0:
+  ac5cc    JNI DeleteLocalRef     
+
+L_ac5d4:
+  ac5d8    if (x2) goto L_ac728   
+
+L_ac5dc:
+  ac5e8    str "com/didjdk/adbhelper/FastbootActivity" 
+  ac5ec    str "e0"               
+  ac5f0    str "I"                
+  ac5fc    const 1                
+  ac604    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity', 'e0', 'I'] 
+
+L_ac608:
+  ac608    if (w0  #0) goto L_ac724 
+
+L_ac60c:
+  ac610    goto L_abab0           
+
+L_ac618:
+  ac630    JNI CallBooleanMethodA 
+
+L_ac638:
+  ac644    JNI ExceptionCheck     
+
+L_ac64c:
+  ac650    if (w8) goto L_ac65c   
+
+L_ac654:
+  ac658    goto L_abd0c           
+
+L_ac65c:
+  ac670    if (w10  #0) goto L_ad7f4 
+
+L_ac674:
+  ac67c    if (w8  #0) goto L_ad7f4 
+
+L_ac680:
+  ac68c    JNI DeleteLocalRef     
+
+L_ac694:
+  ac69c    str "1"                
+  ac6a4    JNI NewStringUTF       
+
+L_ac6ac:
+  ac6b0    if (x23) goto L_ac6c8  
+
+L_ac6b4:
+  ac6c0    JNI DeleteLocalRef     
+
+L_ac6c8:
+  ac6d0    str "PERMISSION-device" 
+  ac6d8    JNI NewStringUTF       
+
+L_ac6e0:
+  ac6e8    if (x2) goto L_ac7a4   
+
+L_ac6ec:
+  ac6f8    str "android/util/Log" 
+  ac6fc    str "d"                
+  ac700    str "(Ljava/lang/String;Ljava/lang/String;)I" 
+  ac70c    const 1                
+  ac714    _Z18d2c_resolve_method ['android/util/Log', 'd', '(Ljava/lang/String;Ljava/lang/String;)I'] 
+
+L_ac718:
+  ac718    if (w0  #0) goto L_ac7a0 
+
+L_ac71c:
+  ac720    goto L_abd0c           
+
+L_ac728:
+  ac734    JNI GetStaticIntField  
+
+L_ac73c:
+  ac744    JNI ExceptionCheck     
+
+L_ac74c:
+  ac750    if (w8) goto L_ac75c   
+
+L_ac754:
+  ac758    goto L_abab0           
+
+L_ac75c:
+  ac75c    if (x26) goto L_ae048  
+
+L_ac760:
+  ac764    if (x2) goto L_ac824   
+
+L_ac768:
+  ac774    str "com/didjdk/adbhelper/FastbootActivity" 
+  ac778    str "B"                
+  ac77c    str "(Landroid/hardware/usb/UsbDevice;)Z" 
+  ac790    _Z18d2c_resolve_method ['com/didjdk/adbhelper/FastbootActivity', 'B', '(Landroid/hardware/usb/UsbDevice;)Z'] 
+
+L_ac794:
+  ac794    if (w0  #0) goto L_ac820 
+
+L_ac798:
+  ac79c    goto L_abab0           
+
+L_ac7a4:
+  ac7b8    JNI CallStaticIntMethodA 
+
+L_ac7c0:
+  ac7c8    JNI ExceptionCheck     
+
+L_ac7d0:
+  ac7d4    if (w8) goto L_ac7e0   
+
+L_ac7d8:
+  ac7dc    goto L_abd0c           
+
+L_ac7e0:
+  ac7e4    if (x2) goto L_ac9a8   
+
+L_ac7e8:
+  ac7f4    str "com/didjdk/adbhelper/FastbootActivity$d" 
+  ac7f8    str "a"                
+  ac7fc    str "Lcom/didjdk/adbhelper/FastbootActivity;" 
+  ac810    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity$d', 'a', 'Lcom/didjdk/adbhelper/FastbootActivity;'] 
+
+L_ac814:
+  ac814    if (w0  #0) goto L_ac9a4 
+
+L_ac818:
+  ac81c    goto L_abd0c           
+
+L_ac824:
+  ac838    JNI CallBooleanMethodA 
+
+L_ac840:
+  ac84c    JNI ExceptionCheck     
+
+L_ac854:
+  ac858    if (w8) goto L_ac864   
+
+L_ac85c:
+  ac860    goto L_abab0           
+
+L_ac864:
+  ac86c    if (w8) goto L_ac968   
+
+L_ac870:
+  ac870    if (x2) goto L_aca40   
+
+L_ac874:
+  ac880    str "com/didjdk/adbhelper/FastbootActivity$d" 
+  ac884    str "a"                
+  ac888    str "Lcom/didjdk/adbhelper/FastbootActivity;" 
+  ac89c    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity$d', 'a', 'Lcom/didjdk/adbhelper/FastbootActivity;'] 
+
+L_ac8a0:
+  ac8a0    if (w0  #0) goto L_aca3c 
+
+L_ac8a4:
+  ac8a8    goto L_abab0           
+
+L_ac8b0:
+  ac8bc    JNI GetObjectField     
+
+L_ac8c4:
+  ac8d0    JNI ExceptionCheck     
+
+L_ac8d8:
+  ac8dc    if (w8) goto L_ac8e8   
+
+L_ac8e0:
+  ac8e4    goto L_ae0d4           
+
+L_ac8e8:
+  ac8f4    JNI DeleteLocalRef     
+
+L_ac8fc:
+  ac8fc    if (x25) goto L_ace4c  
+
+L_ac900:
+  ac904    if (x2) goto L_acad4   
+
+L_ac908:
+  ac914    str "com/didjdk/adbhelper/FastbootActivity" 
+  ac918    str "V"                
+  ac91c    str "Landroid/hardware/usb/UsbDevice;" 
+  ac930    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity', 'V', 'Landroid/hardware/usb/UsbDevice;'] 
+
+L_ac934:
+  ac934    if (w0  #0) goto L_acad0 
+
+L_ac938:
+  ac93c    goto L_ae0d4           
+
+L_ac940:
+  ac948    if (x24) goto L_ac4bc  
+
+L_ac94c:
+  ac954    str "java/lang/NullPointerException" 
+  ac958    str "NullPointerException" 
+  ac960    _Z19d2c_throw_exception ['NullPointerException'] 
+
+L_ac964:
+  ac964    goto L_ae0d4           
+
+L_ac968:
+  ac968    if (x2) goto L_acb68   
+
+L_ac96c:
+  ac978    str "com/didjdk/adbhelper/FastbootActivity$d" 
+  ac97c    str "a"                
+  ac980    str "Lcom/didjdk/adbhelper/FastbootActivity;" 
+  ac994    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity$d', 'a', 'Lcom/didjdk/adbhelper/FastbootActivity;'] 
+
+L_ac998:
+  ac998    if (w0  #0) goto L_acb64 
+
+L_ac99c:
+  ac9a0    goto L_abab0           
+
+L_ac9a8:
+  ac9b4    JNI GetObjectField     
+
+L_ac9bc:
+  ac9c8    JNI ExceptionCheck     
+
+L_ac9d0:
+  ac9d4    if (w8) goto L_ac9e0   
+
+L_ac9d8:
+  ac9dc    goto L_abd0c           
+
+L_ac9e0:
+  ac9e0    if (x21) goto L_ac9f8  
+
+L_ac9e4:
+  ac9f0    JNI DeleteLocalRef     
+
+L_ac9f8:
+  ac9f8    if (x23) goto L_ad688  
+
+L_ac9fc:
+  aca00    if (x2) goto L_acca0   
+
+L_aca04:
+  aca10    str "com/didjdk/adbhelper/FastbootActivity" 
+  aca14    str "c0"               
+  aca18    str "Landroid/os/Handler;" 
+  aca2c    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity', 'c0', 'Landroid/os/Handler;'] 
+
+L_aca30:
+  aca30    if (w0  #0) goto L_acc9c 
+
+L_aca34:
+  aca38    goto L_abd0c           
+
+L_aca40:
+  aca4c    JNI GetObjectField     
+
+L_aca54:
+  aca60    JNI ExceptionCheck     
+
+L_aca68:
+  aca6c    if (w8) goto L_aca78   
+
+L_aca70:
+  aca74    goto L_abab0           
+
+L_aca78:
+  aca84    JNI DeleteLocalRef     
+
+L_aca8c:
+  aca8c    if (x25) goto L_ae048  
+
+L_aca90:
+  aca94    if (x2) goto L_acd34   
+
+L_aca98:
+  acaa4    str "com/didjdk/adbhelper/FastbootActivity" 
+  acaa8    str "u"                
+  acaac    str "Z"                
+  acac0    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity', 'u', 'Z'] 
+
+L_acac4:
+  acac4    if (w0  #0) goto L_acd30 
+
+L_acac8:
+  acacc    goto L_abab0           
+
+L_acad4:
+  acae0    JNI GetObjectField     
+
+L_acae8:
+  acaf4    JNI ExceptionCheck     
+
+L_acafc:
+  acb00    if (w8) goto L_acb0c   
+
+L_acb04:
+  acb08    goto L_ae0d4           
+
+L_acb0c:
+  acb18    JNI DeleteLocalRef     
+
+L_acb20:
+  acb20    if (x24) goto L_ad5b0  
+
+L_acb24:
+  acb28    if (x2) goto L_acdb8   
+
+L_acb2c:
+  acb38    str "android/hardware/usb/UsbDevice" 
+  acb3c    str "getDeviceName"    
+  acb40    str "()Ljava/lang/String;" 
+  acb54    _Z18d2c_resolve_method ['android/hardware/usb/UsbDevice', 'getDeviceName', '()Ljava/lang/String;'] 
+
+L_acb58:
+  acb58    if (w0  #0) goto L_acdb4 
+
+L_acb5c:
+  acb60    goto L_ae0d4           
+
+L_acb68:
+  acb74    JNI GetObjectField     
+
+L_acb7c:
+  acb88    JNI ExceptionCheck     
+
+L_acb90:
+  acb94    if (w8) goto L_acba0   
+
+L_acb98:
+  acb9c    goto L_abab0           
+
+L_acba0:
+  acba0    if (x23) goto L_acbb8  
+
+L_acba4:
+  acbb0    JNI DeleteLocalRef     
+
+L_acbb8:
+  acbc4    JNI DeleteLocalRef     
+
+L_acbcc:
+  acbd4    str "插入的设备不是fastboot设备" 
+  acbdc    JNI NewStringUTF       
+
+L_acbe4:
+  acbec    if (x2) goto L_acc24   
+
+L_acbf0:
+  acbfc    str "b/s/m"            
+  acc00    str "H"                
+  acc04    str "(Landroid/content/Context;Ljava/lang/CharSequence;)V" 
+  acc10    const 1                
+  acc18    _Z18d2c_resolve_method ['b/s/m', 'H', '(Landroid/content/Context;Ljava/lang/CharSequence;)V'] 
+
+L_acc1c:
+  acc1c    if (w0  #0) goto L_abab0 
+
+L_acc40:
+  acc48    JNI ExceptionCheck     
+
+L_acc50:
+  acc58    if (w8) goto L_abab0   
+
+L_acc5c:
+  acc68    JNI MonitorExit        
+
+L_acc70:
+  acc70    if (w0) goto L_acc90   
+
+L_acc74:
+  acc7c    JNI ExceptionCheck     
+
+L_acc84:
+  acc8c    if (w8) goto L_abab0   
+
+L_acc90:
+  acc94    if (x24) goto L_abb74  
+
+L_acc98:
+  acc98    goto L_abb88           
+
+L_acca0:
+  accac    JNI GetObjectField     
+
+L_accb4:
+  accc0    JNI ExceptionCheck     
+
+L_accc8:
+  acccc    if (w8) goto L_accd8   
+
+L_accd0:
+  accd4    goto L_abd0c           
+
+L_accd8:
+  acce4    JNI DeleteLocalRef     
+
+L_accec:
+  accec    if (x21) goto L_ad688  
+
+L_accf0:
+  accf4    if (x2) goto L_acee0   
+
+L_accf8:
+  acd04    str "android/os/Handler" 
+  acd08    str "sendEmptyMessage" 
+  acd0c    str "(I)Z"             
+  acd20    _Z18d2c_resolve_method ['android/os/Handler', 'sendEmptyMessage', '(I)Z'] 
+
+L_acd24:
+  acd24    if (w0  #0) goto L_acedc 
+
+L_acd28:
+  acd2c    goto L_abd0c           
+
+L_acd34:
+  acd40    JNI GetBooleanField    
+
+L_acd48:
+  acd54    JNI ExceptionCheck     
+
+L_acd5c:
+  acd60    if (w8) goto L_acd6c   
+
+L_acd64:
+  acd68    goto L_abab0           
+
+L_acd6c:
+  acd70    if (w8) goto L_ace6c   
+
+L_acd74:
+  acd78    if (x2) goto L_acf64   
+
+L_acd7c:
+  acd88    str "com/didjdk/adbhelper/FastbootActivity" 
+  acd8c    str "R"                
+  acd90    str "Lc/c/a/r3;"       
+  acda4    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity', 'R', 'Lc/c/a/r3;'] 
+
+L_acda8:
+  acda8    if (w0  #0) goto L_acf60 
+
+L_acdac:
+  acdb0    goto L_abab0           
+
+L_acdb8:
+  acdc8    JNI CallObjectMethodA  
+
+L_acdd0:
+  acddc    JNI ExceptionCheck     
+
+L_acde4:
+  acde8    if (w8) goto L_acdf4   
+
+L_acdec:
+  acdf0    goto L_ae0d4           
+
+L_acdf4:
+  ace00    JNI DeleteLocalRef     
+
+L_ace08:
+  ace08    if (x25) goto L_ace4c  
+
+L_ace0c:
+  ace10    if (x2) goto L_ad3a8   
+
+L_ace14:
+  ace20    str "java/lang/String" 
+  ace24    str "equals"           
+  ace28    str "(Ljava/lang/Object;)Z" 
+  ace3c    _Z18d2c_resolve_method ['java/lang/String', 'equals', '(Ljava/lang/Object;)Z'] 
+
+L_ace40:
+  ace40    if (w0  #0) goto L_ad3a4 
+
+L_ace44:
+  ace48    goto L_ae0d4           
+
+L_ace4c:
+  ace54    str "java/lang/NullPointerException" 
+  ace58    str "NullPointerException" 
+  ace60    _Z19d2c_throw_exception ['NullPointerException'] 
+
+L_ace64:
+  ace68    goto L_ae0d4           
+
+L_ace6c:
+  ace78    JNI DeleteLocalRef     
+
+L_ace80:
+  ace88    str "permission"       
+  ace90    JNI NewStringUTF       
+
+L_ace98:
+  acea0    if (x2) goto L_ad6ac   
+
+L_acea4:
+  aceb0    str "android/content/Intent" 
+  aceb4    str "getBooleanExtra"  
+  aceb8    str "(Ljava/lang/String;Z)Z" 
+  acecc    _Z18d2c_resolve_method ['android/content/Intent', 'getBooleanExtra', '(Ljava/lang/String;Z)Z'] 
+
+L_aced0:
+  aced0    if (w0  #0) goto L_ad6a8 
+
+L_aced4:
+  aced8    goto L_abab0           
+
+L_acee0:
+  acee0    const 1                
+  acef8    JNI CallBooleanMethodA 
+
+L_acf00:
+  acf08    JNI ExceptionCheck     
+
+L_acf10:
+  acf14    if (w8) goto L_acf20   
+
+L_acf18:
+  acf1c    goto L_abd0c           
+
+L_acf20:
+  acf24    if (x2) goto L_ad5f8   
+
+L_acf28:
+  acf34    str "com/didjdk/adbhelper/FastbootActivity$d" 
+  acf38    str "a"                
+  acf3c    str "Lcom/didjdk/adbhelper/FastbootActivity;" 
+  acf50    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity$d', 'a', 'Lcom/didjdk/adbhelper/FastbootActivity;'] 
+
+L_acf54:
+  acf54    if (w0  #0) goto L_ad5f4 
+
+L_acf58:
+  acf5c    goto L_abd0c           
+
+L_acf64:
+  acf70    JNI GetObjectField     
+
+L_acf78:
+  acf84    JNI ExceptionCheck     
+
+L_acf8c:
+  acf90    if (w8) goto L_acf9c   
+
+L_acf94:
+  acf98    goto L_abab0           
+
+L_acf9c:
+  acf9c    if (x23) goto L_acfb4  
+
+L_acfa0:
+  acfac    JNI DeleteLocalRef     
+
+L_acfb4:
+  acfc0    JNI DeleteLocalRef     
+
+L_acfc8:
+  acfcc    if (x1) goto L_acfec   
+
+L_acfd0:
+  acfd4    str "java/lang/StringBuilder" 
+  acfe0    _Z17d2c_resolve_class ['java/lang/StringBuilder'] 
+
+L_acfe4:
+  acfe4    if (w0  #0) goto L_abab0 
+
+L_acfec:
+  acff4    JNI AllocObject        
+
+L_acffc:
+  ad008    JNI ExceptionCheck     
+
+L_ad010:
+  ad014    if (w8) goto L_abab0   
+
+L_ad018:
+  ad018    if (x23) goto L_ad798  
+
+L_ad01c:
+  ad020    if (x2) goto L_ad058   
+
+L_ad024:
+  ad030    str "java/lang/StringBuilder" 
+  ad034    str "<init>"           
+  ad038    str "()V"              
+  ad04c    _Z18d2c_resolve_method ['java/lang/StringBuilder', '<init>', '()V'] 
+
+L_ad050:
+  ad050    if (w0  #0) goto L_abab0 
+
+L_ad058:
+  ad068    JNI CallVoidMethodA    
+
+L_ad070:
+  ad078    JNI ExceptionCheck     
+
+L_ad080:
+  ad084    if (w8) goto L_abab0   
+
+L_ad088:
+  ad090    str "fastboot devices 2>&1;echo " 
+  ad098    JNI NewStringUTF       
+
+L_ad0a0:
+  ad0a8    if (x2) goto L_ad0e0   
+
+L_ad0ac:
+  ad0b8    str "java/lang/StringBuilder" 
+  ad0bc    str "append"           
+  ad0c0    str "(Ljava/lang/String;)Ljava/lang/StringBuilder;" 
+  ad0d4    _Z18d2c_resolve_method ['java/lang/StringBuilder', 'append', '(Ljava/lang/String;)Ljava/lang/StringBuilder;'] 
+
+L_ad0d8:
+  ad0d8    if (w0  #0) goto L_abab0 
+
+L_ad0e0:
+  ad0f4    JNI CallObjectMethodA  
+
+L_ad0fc:
+  ad108    JNI ExceptionCheck     
+
+L_ad110:
+  ad114    if (w8) goto L_abab0   
+
+L_ad118:
+  ad118    if (x26) goto L_ad130  
+
+L_ad11c:
+  ad128    JNI DeleteLocalRef     
+
+L_ad130:
+  ad134    if (x2) goto L_ad16c   
+
+L_ad138:
+  ad144    str "com/didjdk/adbhelper/FastbootActivity$d" 
+  ad148    str "a"                
+  ad14c    str "Lcom/didjdk/adbhelper/FastbootActivity;" 
+  ad160    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity$d', 'a', 'Lcom/didjdk/adbhelper/FastbootActivity;'] 
+
+L_ad164:
+  ad164    if (w0  #0) goto L_abab0 
+
+L_ad16c:
+  ad178    JNI GetObjectField     
+
+L_ad180:
+  ad18c    JNI ExceptionCheck     
+
+L_ad194:
+  ad198    if (w8) goto L_abab0   
+
+L_ad19c:
+  ad19c    if (x25) goto L_ad1b4  
+
+L_ad1a0:
+  ad1ac    JNI DeleteLocalRef     
+
+L_ad1b4:
+  ad1b4    if (x26) goto L_ad798  
+
+L_ad1b8:
+  ad1bc    if (x2) goto L_ad1f4   
+
+L_ad1c0:
+  ad1cc    str "com/didjdk/adbhelper/FastbootActivity" 
+  ad1d0    str "r"                
+  ad1d4    str "Ljava/lang/String;" 
+  ad1e8    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity', 'r', 'Ljava/lang/String;'] 
+
+L_ad1ec:
+  ad1ec    if (w0  #0) goto L_abab0 
+
+L_ad1f4:
+  ad200    JNI GetObjectField     
+
+L_ad208:
+  ad214    JNI ExceptionCheck     
+
+L_ad21c:
+  ad220    if (w8) goto L_abab0   
+
+L_ad224:
+  ad230    JNI DeleteLocalRef     
+
+L_ad238:
+  ad23c    if (x2) goto L_ad274   
+
+L_ad240:
+  ad24c    str "java/lang/StringBuilder" 
+  ad250    str "append"           
+  ad254    str "(Ljava/lang/String;)Ljava/lang/StringBuilder;" 
+  ad268    _Z18d2c_resolve_method ['java/lang/StringBuilder', 'append', '(Ljava/lang/String;)Ljava/lang/StringBuilder;'] 
+
+L_ad26c:
+  ad26c    if (w0  #0) goto L_abab0 
+
+L_ad274:
+  ad288    JNI CallObjectMethodA  
+
+L_ad290:
+  ad29c    JNI ExceptionCheck     
+
+L_ad2a4:
+  ad2a8    if (w8) goto L_abab0   
+
+L_ad2ac:
+  ad2ac    if (x25) goto L_ad2c4  
+
+L_ad2b0:
+  ad2bc    JNI DeleteLocalRef     
+
+L_ad2c4:
+  ad2c8    if (x2) goto L_ad300   
+
+L_ad2cc:
+  ad2d8    str "java/lang/StringBuilder" 
+  ad2dc    str "toString"         
+  ad2e0    str "()Ljava/lang/String;" 
+  ad2f4    _Z18d2c_resolve_method ['java/lang/StringBuilder', 'toString', '()Ljava/lang/String;'] 
+
+L_ad2f8:
+  ad2f8    if (w0  #0) goto L_abab0 
+
+L_ad300:
+  ad310    JNI CallObjectMethodA  
+
+L_ad318:
+  ad324    JNI ExceptionCheck     
+
+L_ad32c:
+  ad330    if (w8) goto L_abab0   
+
+L_ad334:
+  ad340    JNI DeleteLocalRef     
+
+L_ad348:
+  ad348    if (x24) goto L_ad798  
+
+L_ad34c:
+  ad350    if (x2) goto L_ad388   
+
+L_ad354:
+  ad360    str "c/c/a/r3"         
+  ad364    str "c"                
+  ad368    str "(Ljava/lang/String;)V" 
+  ad37c    _Z18d2c_resolve_method ['c/c/a/r3', 'c', '(Ljava/lang/String;)V'] 
+
+L_ad380:
+  ad380    if (w0  #0) goto L_abab0 
+
+L_ad388:
+  ad3a0    goto L_acc3c           
+
+L_ad3a8:
+  ad3c0    JNI CallBooleanMethodA 
+
+L_ad3c8:
+  ad3d4    JNI ExceptionCheck     
+
+L_ad3dc:
+  ad3e0    if (w8) goto L_ad3ec   
+
+L_ad3e4:
+  ad3e8    goto L_ae0d4           
+
+L_ad3ec:
+  ad3f0    if (w8) goto L_ad5b0   
+
+L_ad3f4:
+  ad3f8    if (x2) goto L_ad430   
+
+L_ad3fc:
+  ad408    str "com/didjdk/adbhelper/FastbootActivity$d" 
+  ad40c    str "a"                
+  ad410    str "Lcom/didjdk/adbhelper/FastbootActivity;" 
+  ad424    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity$d', 'a', 'Lcom/didjdk/adbhelper/FastbootActivity;'] 
+
+L_ad428:
+  ad428    if (w0  #0) goto L_ad574 
+
+L_ad430:
+  ad43c    JNI GetObjectField     
+
+L_ad444:
+  ad450    JNI ExceptionCheck     
+
+L_ad458:
+  ad45c    if (w8) goto L_ad574   
+
+L_ad460:
+  ad464    if (x8) goto L_ad47c   
+
+L_ad468:
+  ad474    JNI DeleteLocalRef     
+
+L_ad47c:
+  ad488    JNI DeleteLocalRef     
+
+L_ad490:
+  ad494    if (x2) goto L_ad4cc   
+
+L_ad498:
+  ad4a4    str "com/didjdk/adbhelper/FastbootActivity" 
+  ad4a8    str "x"                
+  ad4b8    const 1                
+  ad4c0    _Z18d2c_resolve_method ['com/didjdk/adbhelper/FastbootActivity', 'x'] 
+
+L_ad4c4:
+  ad4c4    if (w0  #0) goto L_ad570 
+
+L_ad4cc:
+  ad4e4    JNI CallStaticBooleanMethodA 
+
+L_ad4ec:
+  ad4f4    JNI ExceptionCheck     
+
+L_ad4fc:
+  ad500    if (w8) goto L_ad570   
+
+L_ad504:
+  ad508    if (x2) goto L_ad540   
+
+L_ad50c:
+  ad518    str "com/didjdk/adbhelper/FastbootActivity$d" 
+  ad51c    str "a"                
+  ad520    str "Lcom/didjdk/adbhelper/FastbootActivity;" 
+  ad534    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity$d', 'a', 'Lcom/didjdk/adbhelper/FastbootActivity;'] 
+
+L_ad538:
+  ad538    if (w0  #0) goto L_ad570 
+
+L_ad540:
+  ad54c    JNI GetObjectField     
+
+L_ad568:
+  ad56c    if (w8) goto L_ad940   
+
+L_ad574:
+  ad57c    JNI ExceptionOccurred  
+
+L_ad584:
+  ad590    JNI ExceptionClear     
+
+L_ad598:
+  ad59c    str "java/lang/Exception" 
+  ad5a8    _Z18d2c_is_instance_of ['java/lang/Exception'] 
+
+L_ad5ac:
+  ad5ac    if (w0  #0) goto L_ad738 
+
+L_ad5b0:
+  ad5bc    JNI MonitorExit        
+
+L_ad5c4:
+  ad5c4    if (w0) goto L_ad5e8   
+
+L_ad5c8:
+  ad5d0    JNI ExceptionCheck     
+
+L_ad5d8:
+  ad5e0    if (w8) goto L_ae0d4   
+
+L_ad5e4:
+  ad5e4    goto L_ab850           
+
+L_ad5e8:
+  ad5ec    if (x24) goto L_ab854  
+
+L_ad5f0:
+  ad5f0    goto L_ab868           
+
+L_ad5f8:
+  ad604    JNI GetObjectField     
+
+L_ad60c:
+  ad618    JNI ExceptionCheck     
+
+L_ad620:
+  ad624    if (w8) goto L_ad630   
+
+L_ad628:
+  ad62c    goto L_abd0c           
+
+L_ad630:
+  ad63c    JNI DeleteLocalRef     
+
+L_ad644:
+  ad644    if (x23) goto L_ad688  
+
+L_ad648:
+  ad64c    if (x2) goto L_ad7b8   
+
+L_ad650:
+  ad65c    str "com/didjdk/adbhelper/FastbootActivity" 
+  ad660    str "y"                
+  ad664    str "(Landroid/hardware/usb/UsbDevice;)V" 
+  ad678    _Z18d2c_resolve_method ['com/didjdk/adbhelper/FastbootActivity', 'y', '(Landroid/hardware/usb/UsbDevice;)V'] 
+
+L_ad67c:
+  ad67c    if (w0  #0) goto L_ad7b4 
+
+L_ad680:
+  ad684    goto L_abd0c           
+
+L_ad688:
+  ad690    str "java/lang/NullPointerException" 
+  ad694    str "NullPointerException" 
+  ad69c    _Z19d2c_throw_exception ['NullPointerException'] 
+
+L_ad6a0:
+  ad6a4    goto L_abd0c           
+
+L_ad6ac:
+  ad6c4    JNI CallBooleanMethodA 
+
+L_ad6cc:
+  ad6d8    JNI ExceptionCheck     
+
+L_ad6e0:
+  ad6e4    if (w8) goto L_ad6f0   
+
+L_ad6e8:
+  ad6ec    goto L_abab0           
+
+L_ad6f0:
+  ad6f8    if (w8) goto L_ad75c   
+
+L_ad6fc:
+  ad6fc    if (x2) goto L_ad830   
+
+L_ad700:
+  ad70c    str "com/didjdk/adbhelper/FastbootActivity$d" 
+  ad710    str "a"                
+  ad714    str "Lcom/didjdk/adbhelper/FastbootActivity;" 
+  ad728    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity$d', 'a', 'Lcom/didjdk/adbhelper/FastbootActivity;'] 
+
+L_ad72c:
+  ad72c    if (w0  #0) goto L_ad82c 
+
+L_ad730:
+  ad734    goto L_abab0           
+
+L_ad738:
+  ad73c    str "java/lang/Throwable" 
+  ad748    _Z18d2c_is_instance_of ['java/lang/Throwable'] 
+
+L_ad74c:
+  ad74c    if (w0  #0) goto L_ae19c 
+
+L_ad750:
+  ad754    if (x22) goto L_ae114  
+
+L_ad758:
+  ad758    goto L_ae128           
+
+L_ad75c:
+  ad75c    if (x2) goto L_ad8c8   
+
+L_ad760:
+  ad76c    str "com/didjdk/adbhelper/FastbootActivity$d" 
+  ad770    str "a"                
+  ad774    str "Lcom/didjdk/adbhelper/FastbootActivity;" 
+  ad788    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity$d', 'a', 'Lcom/didjdk/adbhelper/FastbootActivity;'] 
+
+L_ad78c:
+  ad78c    if (w0  #0) goto L_ad8c4 
+
+L_ad790:
+  ad794    goto L_abab0           
+
+L_ad798:
+  ad7a0    str "java/lang/NullPointerException" 
+  ad7a4    str "NullPointerException" 
+  ad7ac    _Z19d2c_throw_exception ['NullPointerException'] 
+
+L_ad7b0:
+  ad7b0    goto L_abab0           
+
+L_ad7b8:
+  ad7cc    JNI CallVoidMethodA    
+
+L_ad7d4:
+  ad7dc    JNI ExceptionCheck     
+
+L_ad7e4:
+  ad7e8    if (w8) goto L_ad7f4   
+
+L_ad7ec:
+  ad7f0    goto L_abd0c           
+
+L_ad7f4:
+  ad800    JNI MonitorExit        
+
+L_ad808:
+  ad808    if (w0) goto L_ae09c   
+
+L_ad80c:
+  ad814    JNI ExceptionCheck     
+
+L_ad81c:
+  ad824    if (w8) goto L_abd0c   
+
+L_ad828:
+  ad828    goto L_ae09c           
+
+L_ad830:
+  ad83c    JNI GetObjectField     
+
+L_ad844:
+  ad850    JNI ExceptionCheck     
+
+L_ad858:
+  ad85c    if (w8) goto L_ad868   
+
+L_ad860:
+  ad864    goto L_abab0           
+
+L_ad868:
+  ad868    if (x24) goto L_ad880  
+
+L_ad86c:
+  ad878    JNI DeleteLocalRef     
+
+L_ad880:
+  ad880    if (x25) goto L_ae048  
+
+L_ad884:
+  ad888    if (x2) goto L_adb4c   
+
+L_ad88c:
+  ad898    str "com/didjdk/adbhelper/FastbootActivity" 
+  ad89c    str "c0"               
+  ad8a0    str "Landroid/os/Handler;" 
+  ad8b4    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity', 'c0', 'Landroid/os/Handler;'] 
+
+L_ad8b8:
+  ad8b8    if (w0  #0) goto L_adb48 
+
+L_ad8bc:
+  ad8c0    goto L_abab0           
+
+L_ad8c8:
+  ad8d4    JNI GetObjectField     
+
+L_ad8dc:
+  ad8e8    JNI ExceptionCheck     
+
+L_ad8f0:
+  ad8f4    if (w8) goto L_ad900   
+
+L_ad8f8:
+  ad8fc    goto L_abab0           
+
+L_ad900:
+  ad900    if (x24) goto L_ad918  
+
+L_ad904:
+  ad910    JNI DeleteLocalRef     
+
+L_ad918:
+  ad91c    if (x1) goto L_adbe0   
+
+L_ad920:
+  ad924    str "android/content/Intent" 
+  ad930    _Z17d2c_resolve_class ['android/content/Intent'] 
+
+L_ad934:
+  ad934    if (w0  #0) goto L_adbdc 
+
+L_ad938:
+  ad93c    goto L_abab0           
+
+L_ad940:
+  ad940    if (x24) goto L_ad958  
+
+L_ad944:
+  ad950    JNI DeleteLocalRef     
+
+L_ad958:
+  ad95c    if (x8) goto L_adc74   
+
+L_ad960:
+  ad964    if (x2) goto L_ad99c   
+
+L_ad968:
+  ad974    str "com/didjdk/adbhelper/FastbootActivity" 
+  ad978    str "Y"                
+  ad97c    str "Lc/c/a/v3;"       
+  ad990    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity', 'Y', 'Lc/c/a/v3;'] 
+
+L_ad994:
+  ad994    if (w0  #0) goto L_ad574 
+
+L_ad99c:
+  ad9a8    JNI GetObjectField     
+
+L_ad9b0:
+  ad9bc    JNI ExceptionCheck     
+
+L_ad9c4:
+  ad9c8    if (w8) goto L_ad574   
+
+L_ad9cc:
+  ad9d8    JNI DeleteLocalRef     
+
+L_ad9e0:
+  ad9e0    if (x24) goto L_add98  
+
+L_ad9e4:
+  ad9e8    if (x2) goto L_ada20   
+
+L_ad9ec:
+  ad9f8    str "c/c/a/v3"         
+  ad9fc    str "c"                
+  ada00    str "()V"              
+  ada14    _Z18d2c_resolve_method ['c/c/a/v3', 'c', '()V'] 
+
+L_ada18:
+  ada18    if (w0  #0) goto L_ad570 
+
+L_ada20:
+  ada30    JNI CallVoidMethodA    
+
+L_ada38:
+  ada40    JNI ExceptionCheck     
+
+L_ada48:
+  ada4c    if (w8) goto L_ad570   
+
+L_ada50:
+  ada54    if (x2) goto L_ada8c   
+
+L_ada58:
+  ada64    str "com/didjdk/adbhelper/FastbootActivity$d" 
+  ada68    str "a"                
+  ada6c    str "Lcom/didjdk/adbhelper/FastbootActivity;" 
+  ada80    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity$d', 'a', 'Lcom/didjdk/adbhelper/FastbootActivity;'] 
+
+L_ada84:
+  ada84    if (w0  #0) goto L_ad570 
+
+L_ada8c:
+  ada98    JNI GetObjectField     
+
+L_adab4:
+  adab8    if (w8) goto L_ad570   
+
+L_adabc:
+  adac8    JNI DeleteLocalRef     
+
+L_adad0:
+  adad4    if (x8) goto L_adc74   
+
+L_adad8:
+  adadc    if (x2) goto L_adb14   
+
+L_adae0:
+  adaec    str "com/didjdk/adbhelper/FastbootActivity" 
+  adaf0    str "Y"                
+  adaf4    str "Lc/c/a/v3;"       
+  adb08    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity', 'Y', 'Lc/c/a/v3;'] 
+
+L_adb0c:
+  adb0c    if (w0  #0) goto L_ad574 
+
+L_adb14:
+  adb24    JNI SetObjectField     
+
+L_adb2c:
+  adb34    JNI ExceptionCheck     
+
+L_adb3c:
+  adb40    if (w8) goto L_ad574   
+
+L_adb44:
+  adb44    goto L_ad5b0           
+
+L_adb4c:
+  adb58    JNI GetObjectField     
+
+L_adb60:
+  adb6c    JNI ExceptionCheck     
+
+L_adb74:
+  adb78    if (w8) goto L_adb84   
+
+L_adb7c:
+  adb80    goto L_abab0           
+
+L_adb84:
+  adb90    JNI DeleteLocalRef     
+
+L_adb98:
+  adb98    if (x24) goto L_ae048  
+
+L_adb9c:
+  adba0    if (x2) goto L_adc98   
+
+L_adba4:
+  adbb0    str "android/os/Handler" 
+  adbb4    str "sendEmptyMessage" 
+  adbb8    str "(I)Z"             
+  adbcc    _Z18d2c_resolve_method ['android/os/Handler', 'sendEmptyMessage', '(I)Z'] 
+
+L_adbd0:
+  adbd0    if (w0  #0) goto L_adc94 
+
+L_adbd4:
+  adbd8    goto L_abab0           
+
+L_adbe0:
+  adbe8    JNI AllocObject        
+
+L_adbf0:
+  adbfc    JNI ExceptionCheck     
+
+L_adc04:
+  adc08    if (w8) goto L_adc14   
+
+L_adc0c:
+  adc10    goto L_abab0           
+
+L_adc14:
+  adc1c    str "com.didjdk.adbconnect.usb.permission" 
+  adc24    JNI NewStringUTF       
+
+L_adc2c:
+  adc30    if (x24) goto L_ae048  
+
+L_adc34:
+  adc38    if (x2) goto L_add1c   
+
+L_adc3c:
+  adc48    str "android/content/Intent" 
+  adc4c    str "<init>"           
+  adc50    str "(Ljava/lang/String;)V" 
+  adc64    _Z18d2c_resolve_method ['android/content/Intent', '<init>', '(Ljava/lang/String;)V'] 
+
+L_adc68:
+  adc68    if (w0  #0) goto L_add18 
+
+L_adc6c:
+  adc70    goto L_abab0           
+
+L_adc74:
+  adc7c    str "java/lang/NullPointerException" 
+  adc80    str "NullPointerException" 
+  adc88    _Z19d2c_throw_exception ['NullPointerException'] 
+
+L_adc8c:
+  adc90    goto L_ad574           
+
+L_adc98:
+  adc98    const 1                
+  adcb0    JNI CallBooleanMethodA 
+
+L_adcb8:
+  adcc0    JNI ExceptionCheck     
+
+L_adcc8:
+  adccc    if (w8) goto L_adcd8   
+
+L_adcd0:
+  adcd4    goto L_abab0           
+
+L_adcd8:
+  adcdc    if (x2) goto L_adda4   
+
+L_adce0:
+  adcec    str "com/didjdk/adbhelper/FastbootActivity$d" 
+  adcf0    str "a"                
+  adcf4    str "Lcom/didjdk/adbhelper/FastbootActivity;" 
+  add08    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity$d', 'a', 'Lcom/didjdk/adbhelper/FastbootActivity;'] 
+
+L_add0c:
+  add0c    if (w0  #0) goto L_adda0 
+
+L_add10:
+  add14    goto L_abab0           
+
+L_add1c:
+  add30    JNI CallVoidMethodA    
+
+L_add38:
+  add40    JNI ExceptionCheck     
+
+L_add48:
+  add4c    if (w8) goto L_add58   
+
+L_add50:
+  add54    goto L_abab0           
+
+L_add58:
+  add5c    if (x2) goto L_ade38   
+
+L_add60:
+  add6c    str "android/app/PendingIntent" 
+  add70    str "getBroadcast"     
+  add80    const 1                
+  add88    _Z18d2c_resolve_method ['android/app/PendingIntent', 'getBroadcast'] 
+
+L_add8c:
+  add8c    if (w0  #0) goto L_ade34 
+
+L_add90:
+  add94    goto L_abab0           
+
+L_add98:
+  add9c    goto L_ad5b0           
+
+L_adda4:
+  addb0    JNI GetObjectField     
+
+L_addb8:
+  addc4    JNI ExceptionCheck     
+
+L_addcc:
+  addd0    if (w8) goto L_adddc   
+
+L_addd4:
+  addd8    goto L_abab0           
+
+L_adddc:
+  adde8    JNI DeleteLocalRef     
+
+L_addf0:
+  addf0    if (x25) goto L_ae048  
+
+L_addf4:
+  addf8    if (x2) goto L_adf78   
+
+L_addfc:
+  ade08    str "com/didjdk/adbhelper/FastbootActivity" 
+  ade0c    str "y"                
+  ade10    str "(Landroid/hardware/usb/UsbDevice;)V" 
+  ade24    _Z18d2c_resolve_method ['com/didjdk/adbhelper/FastbootActivity', 'y', '(Landroid/hardware/usb/UsbDevice;)V'] 
+
+L_ade28:
+  ade28    if (w0  #0) goto L_adf74 
+
+L_ade2c:
+  ade30    goto L_abab0           
+
+L_ade38:
+  ade38    const 0x40000000       
+  ade5c    JNI CallStaticObjectMethodA 
+
+L_ade64:
+  ade70    JNI ExceptionCheck     
+
+L_ade78:
+  ade7c    if (w8) goto L_ade88   
+
+L_ade80:
+  ade84    goto L_abab0           
+
+L_ade88:
+  ade88    if (x25) goto L_adea0  
+
+L_ade8c:
+  ade98    JNI DeleteLocalRef     
+
+L_adea0:
+  adea4    if (x2) goto L_adee4   
+
+L_adea8:
+  adeb4    str "com/didjdk/adbhelper/FastbootActivity$d" 
+  adeb8    str "a"                
+  adebc    str "Lcom/didjdk/adbhelper/FastbootActivity;" 
+  aded0    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity$d', 'a', 'Lcom/didjdk/adbhelper/FastbootActivity;'] 
+
+L_aded4:
+  aded4    if (w0  #0) goto L_adee0 
+
+L_aded8:
+  adedc    goto L_abab0           
+
+L_adee4:
+  adef0    JNI GetObjectField     
+
+L_adef8:
+  adf04    JNI ExceptionCheck     
+
+L_adf0c:
+  adf10    if (w8) goto L_adf1c   
+
+L_adf14:
+  adf18    goto L_abab0           
+
+L_adf1c:
+  adf28    JNI DeleteLocalRef     
+
+L_adf30:
+  adf30    if (x25) goto L_ae048  
+
+L_adf34:
+  adf38    if (x2) goto L_adfb8   
+
+L_adf3c:
+  adf48    str "com/didjdk/adbhelper/FastbootActivity" 
+  adf4c    str "W"                
+  adf50    str "Landroid/hardware/usb/UsbManager;" 
+  adf64    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FastbootActivity', 'W', 'Landroid/hardware/usb/UsbManager;'] 
+
+L_adf68:
+  adf68    if (w0  #0) goto L_adfb4 
+
+L_adf6c:
+  adf70    goto L_abab0           
+
+L_adf8c:
+  adf8c    JNI CallVoidMethodA    
+
+L_adf94:
+  adf9c    JNI ExceptionCheck     
+
+L_adfa4:
+  adfac    if (w8) goto L_abab0   
+
+L_adfb0:
+  adfb0    goto L_acc5c           
+
+L_adfb8:
+  adfc4    JNI GetObjectField     
+
+L_adfcc:
+  adfd8    JNI ExceptionCheck     
+
+L_adfe0:
+  adfe4    if (w8) goto L_adff0   
+
+L_adfe8:
+  adfec    goto L_abab0           
+
+L_adff0:
+  adffc    JNI DeleteLocalRef     
+
+L_ae004:
+  ae004    if (x24) goto L_ae048  
+
+L_ae008:
+  ae00c    if (x2) goto L_ae06c   
+
+L_ae010:
+  ae01c    str "android/hardware/usb/UsbManager" 
+  ae020    str "requestPermission" 
+  ae038    _Z18d2c_resolve_method ['android/hardware/usb/UsbManager', 'requestPermission'] 
+
+L_ae03c:
+  ae03c    if (w0  #0) goto L_ae068 
+
+L_ae040:
+  ae044    goto L_abab0           
+
+L_ae048:
+  ae050    str "java/lang/NullPointerException" 
+  ae054    str "NullPointerException" 
+  ae05c    _Z19d2c_throw_exception ['NullPointerException'] 
+
+L_ae060:
+  ae064    goto L_abab0           
+
+L_ae06c:
+  ae080    goto L_adf8c           
+
+L_ae084:
+  ae08c    str "java/lang/NullPointerException" 
+  ae090    str "NullPointerException" 
+  ae098    _Z19d2c_throw_exception ['NullPointerException'] 
+
+L_ae09c:
+  ae0ac    if (#0xae0d0 ne) goto L_ae0d0 
+
+L_ae0d0:
+  ae0d0    __stack_chk_fail       
+
+L_ae0d4:
+  ae0dc    JNI ExceptionOccurred  
+
+L_ae0e4:
+  ae0f0    JNI ExceptionClear     
+
+L_ae0f8:
+  ae0fc    str "java/lang/Throwable" 
+  ae108    _Z18d2c_is_instance_of ['java/lang/Throwable'] 
+
+L_ae10c:
+  ae10c    if (w0  #0) goto L_ae19c 
+
+L_ae110:
+  ae110    if (x22) goto L_ae128  
+
+L_ae114:
+  ae120    JNI DeleteLocalRef     
+
+L_ae128:
+  ae134    JNI MonitorExit        
+
+L_ae13c:
+  ae13c    if (w0) goto L_ae160   
+
+L_ae140:
+  ae148    JNI ExceptionCheck     
+
+L_ae150:
+  ae154    if (w8) goto L_ae160   
+
+L_ae158:
+  ae15c    goto L_ae0d4           
+
+L_ae160:
+  ae160    if (x25) goto L_ae084  
+
+L_ae164:
+  ae170    JNI Throw              
+
+L_ae178:
+  ae180    JNI ExceptionCheck     
+
+L_ae188:
+  ae18c    if (w8) goto L_ae09c   
+
+L_ae190:
+  ae194    if (x24) goto L_ab854  
+
+L_ae198:
+  ae198    goto L_ab868           
+
+L_ae19c:
+  ae1a8    JNI Throw              
+
+L_ae1bc:
+  ae1bc    JNI DeleteLocalRef     
+
+L_ae1c4:
+  ae1c4    goto L_ae09c           

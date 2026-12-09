@@ -1,0 +1,794 @@
+# function da184 size=3172 insns=793
+  da184     sub      sp, sp, #0xf0                               
+  da188     stp      x24, x23, [sp, #0xb0]                       
+  da18c     stp      x22, x21, [sp, #0xc0]                       
+  da190     stp      x20, x19, [sp, #0xd0]                       
+  da194     stp      x29, x30, [sp, #0xe0]                       
+  da198     add      x29, sp, #0xe0                              
+  da19c     mrs      x8, tpidr_el0                               
+  da1a0     ldr      x8, [x8, #0x28]                             
+  da1a4     mov      x19, x0                                     
+  da1a8     mov      x1, x2                                      
+  da1ac     mov      x22, x4                                     
+  da1b0     stur     x8, [x29, #-0x38]                           
+  da1b4     stp      xzr, xzr, [x29, #-0x58]                     
+  da1b8     stp      xzr, xzr, [x29, #-0x68]                     
+  da1bc     stp      xzr, xzr, [sp, #0x68]                       
+  da1c0     stp      xzr, xzr, [sp, #0x58]                       
+  da1c4     stp      xzr, xzr, [sp, #0x48]                       
+  da1c8     stp      xzr, xzr, [sp, #0x38]                       
+  da1cc     stp      xzr, xzr, [sp, #0x28]                       
+  da1d0     stp      xzr, xzr, [sp, #0x18]                       
+  da1d4     stp      xzr, xzr, [sp, #8]                          
+  da1d8     str      xzr, [sp]                                   
+  da1dc     ldr      x8, [x19]                                   
+  da1e0     mov      x21, x3                                     
+  da1e4     ldr      x8, [x8, #0xc8]                             
+  da1e8     blr      x8                                          
+  da1ec     ldr      x8, [x19]                                   
+  da1f0     mov      x20, x0                                     
+  da1f4     mov      x0, x19                                     
+  da1f8     mov      x1, x21                                     
+  da1fc     ldr      x8, [x8, #0xc8]                             
+  da200     blr      x8                                          
+  da204     ldr      x8, [x19]                                   
+  da208     mov      x21, x0                                     
+  da20c     mov      x0, x19                                     
+  da210     mov      x1, x22                                     
+  da214     ldr      x8, [x8, #0xc8]                             
+  da218     blr      x8                                          
+  da21c     mov      x22, x0                                     
+  da220     cbz      x20, #0xdacb8                               
+  da224     ldr      x8, [x19]                                   
+  da228     mov      x0, x19                                     
+  da22c     mov      x1, x20                                     
+  da230     ldr      x8, [x8, #0x6c8]                            
+  da234     blr      x8                                          
+  da238     ldr      x8, [x19]                                   
+  da23c     mov      x0, x19                                     
+  da240     ldr      x8, [x8, #0x720]                            
+  da244     blr      x8                                          
+  da248     and      w8, w0, #0xff                               
+  da24c     cbnz     w8, #0xdadb4                                
+  da250     cmp      x21, #0                                     
+  da254     cset     w8, eq                                      
+  da258     cmp      x22, #0                                     
+  da25c     orr      x10, x21, x22                               
+  da260     cset     w9, eq                                      
+  da264     cbz      x10, #0xdaadc                               
+  da268     eor      w8, w8, w9                                  
+  da26c     tbnz     w8, #0, #0xdaadc                            
+  da270     adrp     x4, #0x184000                               
+  da274     adrp     x5, #0x184000                               
+  da278     adrp     x6, #0x184000                               
+  da27c     add      x4, x4, #0x390                              
+  da280     add      x5, x5, #0x3b8                              
+  da284     add      x6, x6, #0x3c0                              
+  da288     sub      x1, x29, #0x50                              
+  da28c     add      x2, sp, #0x58                               
+  da290     mov      x0, x19                                     
+  da294     mov      w3, wzr                                     
+  da298     bl       #0xd160                                     
+  da29c     tbnz     w0, #0, #0xdad50                            
+  da2a0     ldr      x8, [x19]                                   
+  da2a4     ldr      x2, [sp, #0x58]                             
+  da2a8     mov      x0, x19                                     
+  da2ac     mov      x1, x20                                     
+  da2b0     ldr      x8, [x8, #0x2f8]                            
+  da2b4     blr      x8                                          
+  da2b8     ldr      x8, [x19]                                   
+  da2bc     mov      x24, x0                                     
+  da2c0     mov      x0, x19                                     
+  da2c4     ldr      x8, [x8, #0x720]                            
+  da2c8     blr      x8                                          
+  da2cc     and      w8, w0, #0xff                               
+  da2d0     cbnz     w8, #0xdad50                                
+  da2d4     cbz      x24, #0xda9cc                               
+  da2d8     ldr      x2, [sp, #0x30]                             
+  da2dc     cbnz     x2, #0xda314                                
+  da2e0     adrp     x4, #0x184000                               
+  da2e4     adrp     x5, #0x184000                               
+  da2e8     adrp     x6, #0x184000                               
+  da2ec     add      x4, x4, #0x3f0                              
+  da2f0     add      x5, x5, #0x410                              
+  da2f4     add      x6, x6, #0x420                              
+  da2f8     sub      x1, x29, #0x58                              
+  da2fc     add      x2, sp, #0x30                               
+  da300     mov      x0, x19                                     
+  da304     mov      w3, wzr                                     
+  da308     bl       #0xd390                                     
+  da30c     tbnz     w0, #0, #0xdad50                            
+  da310     ldr      x2, [sp, #0x30]                             
+  da314     stur     x21, [x29, #-0x48]                          
+  da318     ldr      x8, [x19]                                   
+  da31c     sub      x3, x29, #0x48                              
+  da320     mov      x0, x19                                     
+  da324     mov      x1, x24                                     
+  da328     ldr      x8, [x8, #0x120]                            
+  da32c     blr      x8                                          
+  da330     ldr      x8, [x19]                                   
+  da334     mov      x23, x0                                     
+  da338     mov      x0, x19                                     
+  da33c     ldr      x8, [x8, #0x720]                            
+  da340     blr      x8                                          
+  da344     and      w8, w0, #0xff                               
+  da348     cbnz     w8, #0xdad50                                
+  da34c     ldr      x8, [x19]                                   
+  da350     mov      x0, x19                                     
+  da354     mov      x1, x24                                     
+  da358     ldr      x8, [x8, #0xb8]                             
+  da35c     blr      x8                                          
+  da360     ldr      x2, [sp, #0x50]                             
+  da364     cbnz     x2, #0xda39c                                
+  da368     adrp     x4, #0x184000                               
+  da36c     adrp     x5, #0x184000                               
+  da370     adrp     x6, #0x184000                               
+  da374     add      x4, x4, #0x390                              
+  da378     add      x5, x5, #0x470                              
+  da37c     add      x6, x6, #0x480                              
+  da380     sub      x1, x29, #0x50                              
+  da384     add      x2, sp, #0x50                               
+  da388     mov      x0, x19                                     
+  da38c     mov      w3, wzr                                     
+  da390     bl       #0xd160                                     
+  da394     tbnz     w0, #0, #0xdad50                            
+  da398     ldr      x2, [sp, #0x50]                             
+  da39c     ldr      x8, [x19]                                   
+  da3a0     mov      x0, x19                                     
+  da3a4     mov      x1, x20                                     
+  da3a8     mov      x3, x23                                     
+  da3ac     ldr      x8, [x8, #0x340]                            
+  da3b0     blr      x8                                          
+  da3b4     ldr      x8, [x19]                                   
+  da3b8     mov      x0, x19                                     
+  da3bc     ldr      x8, [x8, #0x720]                            
+  da3c0     blr      x8                                          
+  da3c4     and      w8, w0, #0xff                               
+  da3c8     cbnz     w8, #0xdad50                                
+  da3cc     cbz      x23, #0xdaadc                               
+  da3d0     ldr      x2, [sp, #0x28]                             
+  da3d4     cbnz     x2, #0xda40c                                
+  da3d8     adrp     x4, #0x184000                               
+  da3dc     adrp     x5, #0x184000                               
+  da3e0     adrp     x6, #0x184000                               
+  da3e4     add      x4, x4, #0x4b0                              
+  da3e8     add      x5, x5, #0x4dc                              
+  da3ec     add      x6, x6, #0x4f0                              
+  da3f0     sub      x1, x29, #0x60                              
+  da3f4     add      x2, sp, #0x28                               
+  da3f8     mov      x0, x19                                     
+  da3fc     mov      w3, wzr                                     
+  da400     bl       #0xd390                                     
+  da404     tbnz     w0, #0, #0xdad50                            
+  da408     ldr      x2, [sp, #0x28]                             
+  da40c     stur     x22, [x29, #-0x48]                          
+  da410     sturb    wzr, [x29, #-0x40]                          
+  da414     ldr      x8, [x19]                                   
+  da418     sub      x3, x29, #0x48                              
+  da41c     mov      x0, x19                                     
+  da420     mov      x1, x23                                     
+  da424     ldr      x8, [x8, #0x138]                            
+  da428     blr      x8                                          
+  da42c     ldr      x8, [x19]                                   
+  da430     mov      w23, w0                                     
+  da434     mov      x0, x19                                     
+  da438     ldr      x8, [x8, #0x720]                            
+  da43c     blr      x8                                          
+  da440     and      w8, w0, #0xff                               
+  da444     cbnz     w8, #0xdad50                                
+  da448     and      w8, w23, #0xff                              
+  da44c     cbz      w8, #0xda9e8                                
+  da450     ldr      x2, [sp, #0x48]                             
+  da454     cbnz     x2, #0xda48c                                
+  da458     adrp     x4, #0x184000                               
+  da45c     adrp     x5, #0x184000                               
+  da460     adrp     x6, #0x184000                               
+  da464     add      x4, x4, #0x390                              
+  da468     add      x5, x5, #0x518                              
+  da46c     add      x6, x6, #0x520                              
+  da470     sub      x1, x29, #0x50                              
+  da474     add      x2, sp, #0x48                               
+  da478     mov      x0, x19                                     
+  da47c     mov      w3, wzr                                     
+  da480     bl       #0xd160                                     
+  da484     tbnz     w0, #0, #0xdad50                            
+  da488     ldr      x2, [sp, #0x48]                             
+  da48c     ldr      x8, [x19]                                   
+  da490     mov      x0, x19                                     
+  da494     mov      x1, x20                                     
+  da498     ldr      x8, [x8, #0x2f8]                            
+  da49c     blr      x8                                          
+  da4a0     ldr      x8, [x19]                                   
+  da4a4     mov      x23, x0                                     
+  da4a8     mov      x0, x19                                     
+  da4ac     ldr      x8, [x8, #0x720]                            
+  da4b0     blr      x8                                          
+  da4b4     and      w8, w0, #0xff                               
+  da4b8     cbnz     w8, #0xdad50                                
+  da4bc     cbz      x23, #0xda9cc                               
+  da4c0     ldr      x2, [sp, #0x20]                             
+  da4c4     cbnz     x2, #0xda4fc                                
+  da4c8     adrp     x4, #0x184000                               
+  da4cc     adrp     x5, #0x184000                               
+  da4d0     adrp     x6, #0x184000                               
+  da4d4     add      x4, x4, #0x540                              
+  da4d8     add      x5, x5, #0x560                              
+  da4dc     add      x6, x6, #0x574                              
+  da4e0     sub      x1, x29, #0x68                              
+  da4e4     add      x2, sp, #0x20                               
+  da4e8     mov      x0, x19                                     
+  da4ec     mov      w3, wzr                                     
+  da4f0     bl       #0xd390                                     
+  da4f4     tbnz     w0, #0, #0xdad50                            
+  da4f8     ldr      x2, [sp, #0x20]                             
+  da4fc     mov      w8, #1                                      
+  da500     stur     w8, [x29, #-0x48]                           
+  da504     ldr      x8, [x19]                                   
+  da508     sub      x3, x29, #0x48                              
+  da50c     mov      x0, x19                                     
+  da510     mov      x1, x23                                     
+  da514     ldr      x8, [x8, #0x138]                            
+  da518     blr      x8                                          
+  da51c     ldr      x8, [x19]                                   
+  da520     mov      x0, x19                                     
+  da524     ldr      x8, [x8, #0x720]                            
+  da528     blr      x8                                          
+  da52c     and      w8, w0, #0xff                               
+  da530     cbnz     w8, #0xdad50                                
+  da534     ldr      x8, [x19]                                   
+  da538     mov      x0, x19                                     
+  da53c     mov      x1, x23                                     
+  da540     ldr      x8, [x8, #0xb8]                             
+  da544     blr      x8                                          
+  da548     ldr      x1, [sp, #0x70]                             
+  da54c     cbnz     x1, #0xda56c                                
+  da550     adrp     x2, #0x184000                               
+  da554     add      x2, x2, #0x57c                              
+  da558     add      x1, sp, #0x70                               
+  da55c     mov      x0, x19                                     
+  da560     bl       #0xd190                                     
+  da564     tbnz     w0, #0, #0xdad50                            
+  da568     ldr      x1, [sp, #0x70]                             
+  da56c     ldr      x8, [x19]                                   
+  da570     mov      x0, x19                                     
+  da574     ldr      x8, [x8, #0xd8]                             
+  da578     blr      x8                                          
+  da57c     ldr      x8, [x19]                                   
+  da580     mov      x23, x0                                     
+  da584     mov      x0, x19                                     
+  da588     ldr      x8, [x8, #0x720]                            
+  da58c     blr      x8                                          
+  da590     and      w8, w0, #0xff                               
+  da594     cbnz     w8, #0xdad50                                
+  da598     ldr      x2, [sp, #0x50]                             
+  da59c     cbnz     x2, #0xda5d4                                
+  da5a0     adrp     x4, #0x184000                               
+  da5a4     adrp     x5, #0x184000                               
+  da5a8     adrp     x6, #0x184000                               
+  da5ac     add      x4, x4, #0x390                              
+  da5b0     add      x5, x5, #0x470                              
+  da5b4     add      x6, x6, #0x480                              
+  da5b8     sub      x1, x29, #0x50                              
+  da5bc     add      x2, sp, #0x50                               
+  da5c0     mov      x0, x19                                     
+  da5c4     mov      w3, wzr                                     
+  da5c8     bl       #0xd160                                     
+  da5cc     tbnz     w0, #0, #0xdad50                            
+  da5d0     ldr      x2, [sp, #0x50]                             
+  da5d4     ldr      x8, [x19]                                   
+  da5d8     mov      x0, x19                                     
+  da5dc     mov      x1, x20                                     
+  da5e0     ldr      x8, [x8, #0x2f8]                            
+  da5e4     blr      x8                                          
+  da5e8     ldr      x8, [x19]                                   
+  da5ec     mov      x24, x0                                     
+  da5f0     mov      x0, x19                                     
+  da5f4     ldr      x8, [x8, #0x720]                            
+  da5f8     blr      x8                                          
+  da5fc     and      w8, w0, #0xff                               
+  da600     cbnz     w8, #0xdad50                                
+  da604     cbz      x23, #0xda9cc                               
+  da608     ldr      x2, [sp, #0x18]                             
+  da60c     cbnz     x2, #0xda644                                
+  da610     adrp     x4, #0x184000                               
+  da614     adrp     x5, #0x184000                               
+  da618     adrp     x6, #0x184000                               
+  da61c     add      x4, x4, #0x57c                              
+  da620     add      x5, x5, #0x588                              
+  da624     add      x6, x6, #0x590                              
+  da628     add      x1, sp, #0x70                               
+  da62c     add      x2, sp, #0x18                               
+  da630     mov      x0, x19                                     
+  da634     mov      w3, wzr                                     
+  da638     bl       #0xd390                                     
+  da63c     tbnz     w0, #0, #0xdad50                            
+  da640     ldr      x2, [sp, #0x18]                             
+  da644     stp      x24, x22, [x29, #-0x48]                     
+  da648     ldr      x8, [x19]                                   
+  da64c     sub      x3, x29, #0x48                              
+  da650     mov      x0, x19                                     
+  da654     mov      x1, x23                                     
+  da658     ldr      x8, [x8, #0x1f8]                            
+  da65c     blr      x8                                          
+  da660     ldr      x8, [x19]                                   
+  da664     mov      x0, x19                                     
+  da668     ldr      x8, [x8, #0x720]                            
+  da66c     blr      x8                                          
+  da670     and      w8, w0, #0xff                               
+  da674     cbnz     w8, #0xdad50                                
+  da678     ldr      x2, [sp, #0x40]                             
+  da67c     cbnz     x2, #0xda6b4                                
+  da680     adrp     x4, #0x184000                               
+  da684     adrp     x5, #0x184000                               
+  da688     adrp     x6, #0x184000                               
+  da68c     add      x4, x4, #0x390                              
+  da690     add      x5, x5, #0x5e4                              
+  da694     add      x6, x6, #0x5e8                              
+  da698     sub      x1, x29, #0x50                              
+  da69c     add      x2, sp, #0x40                               
+  da6a0     mov      x0, x19                                     
+  da6a4     mov      w3, wzr                                     
+  da6a8     bl       #0xd160                                     
+  da6ac     tbnz     w0, #0, #0xdad50                            
+  da6b0     ldr      x2, [sp, #0x40]                             
+  da6b4     ldr      x8, [x19]                                   
+  da6b8     mov      x0, x19                                     
+  da6bc     mov      x1, x20                                     
+  da6c0     mov      x3, x23                                     
+  da6c4     ldr      x8, [x8, #0x340]                            
+  da6c8     blr      x8                                          
+  da6cc     ldr      x8, [x19]                                   
+  da6d0     mov      x0, x19                                     
+  da6d4     ldr      x8, [x8, #0x720]                            
+  da6d8     blr      x8                                          
+  da6dc     and      w8, w0, #0xff                               
+  da6e0     cbnz     w8, #0xdad50                                
+  da6e4     ldr      x2, [sp, #0x38]                             
+  da6e8     cbnz     x2, #0xda720                                
+  da6ec     adrp     x4, #0x184000                               
+  da6f0     adrp     x5, #0x184000                               
+  da6f4     adrp     x6, #0x184000                               
+  da6f8     add      x4, x4, #0x390                              
+  da6fc     add      x5, x5, #0x5f4                              
+  da700     add      x6, x6, #0x600                              
+  da704     sub      x1, x29, #0x50                              
+  da708     add      x2, sp, #0x38                               
+  da70c     mov      x0, x19                                     
+  da710     mov      w3, wzr                                     
+  da714     bl       #0xd160                                     
+  da718     tbnz     w0, #0, #0xdad50                            
+  da71c     ldr      x2, [sp, #0x38]                             
+  da720     ldr      x8, [x19]                                   
+  da724     mov      x0, x19                                     
+  da728     mov      x1, x20                                     
+  da72c     mov      x3, x21                                     
+  da730     ldr      x8, [x8, #0x340]                            
+  da734     blr      x8                                          
+  da738     ldr      x8, [x19]                                   
+  da73c     mov      x0, x19                                     
+  da740     ldr      x8, [x8, #0x720]                            
+  da744     blr      x8                                          
+  da748     and      w8, w0, #0xff                               
+  da74c     cbnz     w8, #0xdad50                                
+  da750     ldr      x2, [sp, #0x48]                             
+  da754     cbnz     x2, #0xda78c                                
+  da758     adrp     x4, #0x184000                               
+  da75c     adrp     x5, #0x184000                               
+  da760     adrp     x6, #0x184000                               
+  da764     add      x4, x4, #0x390                              
+  da768     add      x5, x5, #0x518                              
+  da76c     add      x6, x6, #0x520                              
+  da770     sub      x1, x29, #0x50                              
+  da774     add      x2, sp, #0x48                               
+  da778     mov      x0, x19                                     
+  da77c     mov      w3, wzr                                     
+  da780     bl       #0xd160                                     
+  da784     tbnz     w0, #0, #0xdad50                            
+  da788     ldr      x2, [sp, #0x48]                             
+  da78c     ldr      x8, [x19]                                   
+  da790     mov      x0, x19                                     
+  da794     mov      x1, x20                                     
+  da798     ldr      x8, [x8, #0x2f8]                            
+  da79c     blr      x8                                          
+  da7a0     ldr      x8, [x19]                                   
+  da7a4     mov      x22, x0                                     
+  da7a8     mov      x0, x19                                     
+  da7ac     ldr      x8, [x8, #0x720]                            
+  da7b0     blr      x8                                          
+  da7b4     and      w8, w0, #0xff                               
+  da7b8     cbnz     w8, #0xdad50                                
+  da7bc     ldr      x8, [x19]                                   
+  da7c0     mov      x0, x19                                     
+  da7c4     mov      x1, x21                                     
+  da7c8     ldr      x8, [x8, #0xb8]                             
+  da7cc     blr      x8                                          
+  da7d0     cbz      x22, #0xdac28                               
+  da7d4     ldr      x2, [sp, #0x20]                             
+  da7d8     cbnz     x2, #0xda810                                
+  da7dc     adrp     x4, #0x184000                               
+  da7e0     adrp     x5, #0x184000                               
+  da7e4     adrp     x6, #0x184000                               
+  da7e8     add      x4, x4, #0x540                              
+  da7ec     add      x5, x5, #0x560                              
+  da7f0     add      x6, x6, #0x574                              
+  da7f4     sub      x1, x29, #0x68                              
+  da7f8     add      x2, sp, #0x20                               
+  da7fc     mov      x0, x19                                     
+  da800     mov      w3, wzr                                     
+  da804     bl       #0xd390                                     
+  da808     tbnz     w0, #0, #0xdad4c                            
+  da80c     ldr      x2, [sp, #0x20]                             
+  da810     mov      w8, #2                                      
+  da814     stur     w8, [x29, #-0x48]                           
+  da818     ldr      x8, [x19]                                   
+  da81c     sub      x3, x29, #0x48                              
+  da820     mov      x0, x19                                     
+  da824     mov      x1, x22                                     
+  da828     ldr      x8, [x8, #0x138]                            
+  da82c     blr      x8                                          
+  da830     ldr      x8, [x19]                                   
+  da834     mov      x0, x19                                     
+  da838     ldr      x8, [x8, #0x720]                            
+  da83c     blr      x8                                          
+  da840     and      w8, w0, #0xff                               
+  da844     cbnz     w8, #0xdad4c                                
+  da848     ldr      x8, [x19]                                   
+  da84c     mov      x0, x19                                     
+  da850     mov      x1, x22                                     
+  da854     ldr      x8, [x8, #0xb8]                             
+  da858     blr      x8                                          
+  da85c     ldr      x1, [sp, #0x68]                             
+  da860     cbnz     x1, #0xda884                                
+  da864     adrp     x2, #0x184000                               
+  da868     add      x2, x2, #0x624                              
+  da86c     add      x1, sp, #0x68                               
+  da870     mov      x0, x19                                     
+  da874     bl       #0xd190                                     
+  da878     mov      x21, x22                                    
+  da87c     tbnz     w0, #0, #0xdad50                            
+  da880     ldr      x1, [sp, #0x68]                             
+  da884     ldr      x8, [x19]                                   
+  da888     mov      x0, x19                                     
+  da88c     ldr      x8, [x8, #0xd8]                             
+  da890     blr      x8                                          
+  da894     ldr      x8, [x19]                                   
+  da898     mov      x21, x0                                     
+  da89c     mov      x0, x19                                     
+  da8a0     ldr      x8, [x8, #0x720]                            
+  da8a4     blr      x8                                          
+  da8a8     and      w8, w0, #0xff                               
+  da8ac     cbnz     w8, #0xdad50                                
+  da8b0     cbz      x21, #0xda9cc                               
+  da8b4     ldr      x2, [sp, #0x10]                             
+  da8b8     cbnz     x2, #0xda8f0                                
+  da8bc     adrp     x4, #0x184000                               
+  da8c0     adrp     x5, #0x184000                               
+  da8c4     adrp     x6, #0x184000                               
+  da8c8     add      x4, x4, #0x624                              
+  da8cc     add      x5, x5, #0x588                              
+  da8d0     add      x6, x6, #0x630                              
+  da8d4     add      x1, sp, #0x68                               
+  da8d8     add      x2, sp, #0x10                               
+  da8dc     mov      x0, x19                                     
+  da8e0     mov      w3, wzr                                     
+  da8e4     bl       #0xd390                                     
+  da8e8     tbnz     w0, #0, #0xdad50                            
+  da8ec     ldr      x2, [sp, #0x10]                             
+  da8f0     stur     x20, [x29, #-0x48]                          
+  da8f4     ldr      x8, [x19]                                   
+  da8f8     sub      x3, x29, #0x48                              
+  da8fc     mov      x0, x19                                     
+  da900     mov      x1, x21                                     
+  da904     ldr      x8, [x8, #0x1f8]                            
+  da908     blr      x8                                          
+  da90c     ldr      x8, [x19]                                   
+  da910     mov      x0, x19                                     
+  da914     ldr      x8, [x8, #0x720]                            
+  da918     blr      x8                                          
+  da91c     and      w8, w0, #0xff                               
+  da920     cbnz     w8, #0xdad50                                
+  da924     ldr      x2, [sp, #8]                                
+  da928     cbnz     x2, #0xda960                                
+  da92c     adrp     x4, #0x184000                               
+  da930     adrp     x5, #0x184000                               
+  da934     adrp     x6, #0x184000                               
+  da938     add      x4, x4, #0x660                              
+  da93c     add      x5, x5, #0x678                              
+  da940     add      x6, x6, #0x690                              
+  da944     add      x1, sp, #0x60                               
+  da948     add      x2, sp, #8                                  
+  da94c     mov      x0, x19                                     
+  da950     mov      w3, wzr                                     
+  da954     bl       #0xd390                                     
+  da958     tbnz     w0, #0, #0xdad50                            
+  da95c     ldr      x2, [sp, #8]                                
+  da960     stur     x21, [x29, #-0x48]                          
+  da964     ldr      x8, [x19]                                   
+  da968     sub      x3, x29, #0x48                              
+  da96c     mov      x0, x19                                     
+  da970     mov      x1, x20                                     
+  da974     ldr      x8, [x8, #0x1f8]                            
+  da978     blr      x8                                          
+  da97c     ldr      x8, [x19]                                   
+  da980     mov      x0, x19                                     
+  da984     ldr      x8, [x8, #0x720]                            
+  da988     blr      x8                                          
+  da98c     and      w8, w0, #0xff                               
+  da990     cbnz     w8, #0xdad50                                
+  da994     ldr      x8, [x19]                                   
+  da998     mov      x0, x19                                     
+  da99c     mov      x1, x20                                     
+  da9a0     ldr      x8, [x8, #0x6d0]                            
+  da9a4     blr      x8                                          
+  da9a8     cbz      w0, #0xdacb0                                
+  da9ac     ldr      x8, [x19]                                   
+  da9b0     mov      x0, x19                                     
+  da9b4     ldr      x8, [x8, #0x720]                            
+  da9b8     blr      x8                                          
+  da9bc     and      w8, w0, #0xff                               
+  da9c0     cbnz     w8, #0xdadb4                                
+  da9c4     mov      w0, #1                                      
+  da9c8     b        #0xdadb8                                    
+  da9cc     adrp     x1, #0x184000                               
+  da9d0     adrp     x2, #0x184000                               
+  da9d4     add      x1, x1, #0x350                              
+  da9d8     add      x2, x2, #0x370                              
+  da9dc     mov      x0, x19                                     
+  da9e0     bl       #0xd6f0                                     
+  da9e4     b        #0xdad50                                    
+  da9e8     ldr      x2, [sp, #0x50]                             
+  da9ec     cbnz     x2, #0xdaa24                                
+  da9f0     adrp     x4, #0x184000                               
+  da9f4     adrp     x5, #0x184000                               
+  da9f8     adrp     x6, #0x184000                               
+  da9fc     add      x4, x4, #0x390                              
+  daa00     add      x5, x5, #0x470                              
+  daa04     add      x6, x6, #0x480                              
+  daa08     sub      x1, x29, #0x50                              
+  daa0c     add      x2, sp, #0x50                               
+  daa10     mov      x0, x19                                     
+  daa14     mov      w3, wzr                                     
+  daa18     bl       #0xd160                                     
+  daa1c     tbnz     w0, #0, #0xdad50                            
+  daa20     ldr      x2, [sp, #0x50]                             
+  daa24     ldr      x8, [x19]                                   
+  daa28     mov      x0, x19                                     
+  daa2c     mov      x1, x20                                     
+  daa30     ldr      x8, [x8, #0x2f8]                            
+  daa34     blr      x8                                          
+  daa38     ldr      x8, [x19]                                   
+  daa3c     mov      x22, x0                                     
+  daa40     mov      x0, x19                                     
+  daa44     ldr      x8, [x8, #0x720]                            
+  daa48     blr      x8                                          
+  daa4c     and      w8, w0, #0xff                               
+  daa50     cbnz     w8, #0xdad50                                
+  daa54     ldr      x8, [x19]                                   
+  daa58     mov      x0, x19                                     
+  daa5c     mov      x1, x21                                     
+  daa60     ldr      x8, [x8, #0xb8]                             
+  daa64     blr      x8                                          
+  daa68     cbz      x22, #0xdac28                               
+  daa6c     ldr      x2, [sp]                                    
+  daa70     cbnz     x2, #0xdaaa8                                
+  daa74     adrp     x4, #0x184000                               
+  daa78     adrp     x5, #0x184000                               
+  daa7c     adrp     x6, #0x184000                               
+  daa80     add      x4, x4, #0x4b0                              
+  daa84     add      x5, x5, #0x6a8                              
+  daa88     add      x6, x6, #0x6b0                              
+  daa8c     sub      x1, x29, #0x60                              
+  daa90     mov      x2, sp                                      
+  daa94     mov      x0, x19                                     
+  daa98     mov      w3, wzr                                     
+  daa9c     bl       #0xd390                                     
+  daaa0     tbnz     w0, #0, #0xdad4c                            
+  daaa4     ldr      x2, [sp]                                    
+  daaa8     ldr      x8, [x19]                                   
+  daaac     mov      x21, x22                                    
+  daab0     sub      x3, x29, #0x48                              
+  daab4     mov      x0, x19                                     
+  daab8     ldr      x8, [x8, #0x1f8]                            
+  daabc     mov      x1, x21                                     
+  daac0     blr      x8                                          
+  daac4     ldr      x8, [x19]                                   
+  daac8     mov      x0, x19                                     
+  daacc     ldr      x8, [x8, #0x720]                            
+  daad0     blr      x8                                          
+  daad4     and      w8, w0, #0xff                               
+  daad8     cbnz     w8, #0xdad50                                
+  daadc     ldr      x2, [sp, #0x48]                             
+  daae0     cbnz     x2, #0xdab18                                
+  daae4     adrp     x4, #0x184000                               
+  daae8     adrp     x5, #0x184000                               
+  daaec     adrp     x6, #0x184000                               
+  daaf0     add      x4, x4, #0x390                              
+  daaf4     add      x5, x5, #0x518                              
+  daaf8     add      x6, x6, #0x520                              
+  daafc     sub      x1, x29, #0x50                              
+  dab00     add      x2, sp, #0x48                               
+  dab04     mov      x0, x19                                     
+  dab08     mov      w3, wzr                                     
+  dab0c     bl       #0xd160                                     
+  dab10     tbnz     w0, #0, #0xdad50                            
+  dab14     ldr      x2, [sp, #0x48]                             
+  dab18     ldr      x8, [x19]                                   
+  dab1c     mov      x0, x19                                     
+  dab20     mov      x1, x20                                     
+  dab24     ldr      x8, [x8, #0x2f8]                            
+  dab28     blr      x8                                          
+  dab2c     ldr      x8, [x19]                                   
+  dab30     mov      x22, x0                                     
+  dab34     mov      x0, x19                                     
+  dab38     ldr      x8, [x8, #0x720]                            
+  dab3c     blr      x8                                          
+  dab40     and      w8, w0, #0xff                               
+  dab44     cbnz     w8, #0xdad50                                
+  dab48     cbz      x21, #0xdab60                               
+  dab4c     ldr      x8, [x19]                                   
+  dab50     mov      x0, x19                                     
+  dab54     mov      x1, x21                                     
+  dab58     ldr      x8, [x8, #0xb8]                             
+  dab5c     blr      x8                                          
+  dab60     cbz      x22, #0xdac28                               
+  dab64     ldr      x2, [sp, #0x20]                             
+  dab68     cbnz     x2, #0xdaba0                                
+  dab6c     adrp     x4, #0x184000                               
+  dab70     adrp     x5, #0x184000                               
+  dab74     adrp     x6, #0x184000                               
+  dab78     add      x4, x4, #0x540                              
+  dab7c     add      x5, x5, #0x560                              
+  dab80     add      x6, x6, #0x574                              
+  dab84     sub      x1, x29, #0x68                              
+  dab88     add      x2, sp, #0x20                               
+  dab8c     mov      x0, x19                                     
+  dab90     mov      w3, wzr                                     
+  dab94     bl       #0xd390                                     
+  dab98     tbnz     w0, #0, #0xdad4c                            
+  dab9c     ldr      x2, [sp, #0x20]                             
+  daba0     stur     wzr, [x29, #-0x48]                          
+  daba4     ldr      x8, [x19]                                   
+  daba8     sub      x3, x29, #0x48                              
+  dabac     mov      x0, x19                                     
+  dabb0     mov      x1, x22                                     
+  dabb4     ldr      x8, [x8, #0x138]                            
+  dabb8     blr      x8                                          
+  dabbc     ldr      x8, [x19]                                   
+  dabc0     mov      x0, x19                                     
+  dabc4     ldr      x8, [x8, #0x720]                            
+  dabc8     blr      x8                                          
+  dabcc     and      w8, w0, #0xff                               
+  dabd0     cbnz     w8, #0xdad4c                                
+  dabd4     ldr      x8, [x19]                                   
+  dabd8     mov      x0, x19                                     
+  dabdc     mov      x1, x22                                     
+  dabe0     ldr      x8, [x8, #0xb8]                             
+  dabe4     blr      x8                                          
+  dabe8     ldr      x2, [sp, #0x38]                             
+  dabec     cbnz     x2, #0xdac4c                                
+  dabf0     adrp     x4, #0x184000                               
+  dabf4     adrp     x5, #0x184000                               
+  dabf8     adrp     x6, #0x184000                               
+  dabfc     add      x4, x4, #0x390                              
+  dac00     add      x5, x5, #0x5f4                              
+  dac04     add      x6, x6, #0x600                              
+  dac08     sub      x1, x29, #0x50                              
+  dac0c     add      x2, sp, #0x38                               
+  dac10     mov      x0, x19                                     
+  dac14     mov      w3, wzr                                     
+  dac18     bl       #0xd160                                     
+  dac1c     tbz      w0, #0, #0xdac48                            
+  dac20     mov      x21, xzr                                    
+  dac24     b        #0xdad50                                    
+  dac28     adrp     x1, #0x184000                               
+  dac2c     adrp     x2, #0x184000                               
+  dac30     add      x1, x1, #0x350                              
+  dac34     add      x2, x2, #0x370                              
+  dac38     mov      x0, x19                                     
+  dac3c     bl       #0xd6f0                                     
+  dac40     mov      x21, xzr                                    
+  dac44     b        #0xdad50                                    
+  dac48     ldr      x2, [sp, #0x38]                             
+  dac4c     ldr      x8, [x19]                                   
+  dac50     mov      x0, x19                                     
+  dac54     mov      x1, x20                                     
+  dac58     mov      x3, xzr                                     
+  dac5c     ldr      x8, [x8, #0x340]                            
+  dac60     blr      x8                                          
+  dac64     ldr      x8, [x19]                                   
+  dac68     mov      x0, x19                                     
+  dac6c     ldr      x8, [x8, #0x720]                            
+  dac70     blr      x8                                          
+  dac74     and      w8, w0, #0xff                               
+  dac78     mov      x21, xzr                                    
+  dac7c     cbnz     w8, #0xdad50                                
+  dac80     ldr      x8, [x19]                                   
+  dac84     mov      x0, x19                                     
+  dac88     mov      x1, x20                                     
+  dac8c     ldr      x8, [x8, #0x6d0]                            
+  dac90     blr      x8                                          
+  dac94     cbz      w0, #0xdadb8                                
+  dac98     ldr      x8, [x19]                                   
+  dac9c     mov      x0, x19                                     
+  daca0     ldr      x8, [x8, #0x720]                            
+  daca4     blr      x8                                          
+  daca8     and      w8, w0, #0xff                               
+  dacac     b        #0xdadb4                                    
+  dacb0     mov      w0, #1                                      
+  dacb4     b        #0xdadb8                                    
+  dacb8     adrp     x1, #0x184000                               
+  dacbc     adrp     x2, #0x184000                               
+  dacc0     add      x1, x1, #0x350                              
+  dacc4     add      x2, x2, #0x370                              
+  dacc8     mov      x0, x19                                     
+  daccc     bl       #0xd6f0                                     
+  dacd0     b        #0xdadb4                                    
+  dacd4     cbz      x21, #0xdacec                               
+  dacd8     ldr      x8, [x19]                                   
+  dacdc     mov      x0, x19                                     
+  dace0     mov      x1, x21                                     
+  dace4     ldr      x8, [x8, #0xb8]                             
+  dace8     blr      x8                                          
+  dacec     ldr      x8, [x19]                                   
+  dacf0     mov      x0, x19                                     
+  dacf4     mov      x1, x20                                     
+  dacf8     ldr      x8, [x8, #0x6d0]                            
+  dacfc     blr      x8                                          
+  dad00     cbz      w0, #0xdad1c                                
+  dad04     ldr      x8, [x19]                                   
+  dad08     mov      x0, x19                                     
+  dad0c     ldr      x8, [x8, #0x720]                            
+  dad10     blr      x8                                          
+  dad14     and      w8, w0, #0xff                               
+  dad18     cbnz     w8, #0xdadb4                                
+  dad1c     cbz      x22, #0xdacb8                               
+  dad20     ldr      x8, [x19]                                   
+  dad24     mov      x0, x19                                     
+  dad28     mov      x1, x22                                     
+  dad2c     ldr      x8, [x8, #0x68]                             
+  dad30     blr      x8                                          
+  dad34     ldr      x8, [x19]                                   
+  dad38     mov      x0, x19                                     
+  dad3c     ldr      x8, [x8, #0x720]                            
+  dad40     blr      x8                                          
+  dad44     and      w8, w0, #0xff                               
+  dad48     cbnz     w8, #0xdadb4                                
+  dad4c     mov      x21, x22                                    
+  dad50     ldr      x8, [x19]                                   
+  dad54     mov      x0, x19                                     
+  dad58     ldr      x8, [x8, #0x78]                             
+  dad5c     blr      x8                                          
+  dad60     ldr      x8, [x19]                                   
+  dad64     mov      x22, x0                                     
+  dad68     mov      x0, x19                                     
+  dad6c     ldr      x8, [x8, #0x88]                             
+  dad70     blr      x8                                          
+  dad74     adrp     x2, #0x184000                               
+  dad78     add      x2, x2, #0x6c0                              
+  dad7c     mov      x0, x19                                     
+  dad80     mov      x1, x22                                     
+  dad84     bl       #0xd680                                     
+  dad88     tbnz     w0, #0, #0xdacd4                            
+  dad8c     ldr      x8, [x19]                                   
+  dad90     mov      x0, x19                                     
+  dad94     mov      x1, x22                                     
+  dad98     ldr      x8, [x8, #0x68]                             
+  dad9c     blr      x8                                          
+  dada0     ldr      x8, [x19]                                   
+  dada4     mov      x0, x19                                     
+  dada8     mov      x1, x22                                     
+  dadac     ldr      x8, [x8, #0xb8]                             
+  dadb0     blr      x8                                          
+  dadb4     mov      w0, wzr                                     
+  dadb8     mrs      x8, tpidr_el0                               
+  dadbc     ldr      x8, [x8, #0x28]                             
+  dadc0     ldur     x9, [x29, #-0x38]                           
+  dadc4     cmp      x8, x9                                      
+  dadc8     b.ne     #0xdade4                                    
+  dadcc     ldp      x29, x30, [sp, #0xe0]                       
+  dadd0     ldp      x20, x19, [sp, #0xd0]                       
+  dadd4     ldp      x22, x21, [sp, #0xc0]                       
+  dadd8     ldp      x24, x23, [sp, #0xb0]                       
+  daddc     add      sp, sp, #0xf0                               
+  dade0     ret                                                  
+  dade4     bl       #0xd420                                     

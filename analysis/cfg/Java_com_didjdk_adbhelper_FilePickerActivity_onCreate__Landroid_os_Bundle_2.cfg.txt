@@ -1,0 +1,1149 @@
+# Java_com_didjdk_adbhelper_FilePickerActivity_onCreate__Landroid_os_Bundle_2  (1484 insns)
+
+L_e0d3c:
+  e0dcc    JNI NewLocalRef        
+
+L_e0dd4:
+  e0de4    JNI NewLocalRef        
+
+L_e0dec:
+  e0df0    if (x20) goto L_e23b8  
+
+L_e0df4:
+  e0e00    str "c/c/a/y2"         
+  e0e04    str "onCreate"         
+  e0e08    str "(Landroid/os/Bundle;)V" 
+  e0e1c    _Z18d2c_resolve_method ['c/c/a/y2', 'onCreate', '(Landroid/os/Bundle;)V'] 
+
+L_e0e20:
+  e0e20    if (w0  #0) goto L_e23d0 
+
+L_e0e48:
+  e0e50    JNI ExceptionCheck     
+
+L_e0e58:
+  e0e5c    if (w8) goto L_e23d0   
+
+L_e0e60:
+  e0e64    if (x2) goto L_e0e9c   
+
+L_e0e68:
+  e0e74    str "b/b/c/j"          
+  e0e78    str "setContentView"   
+  e0e7c    str "(I)V"             
+  e0e90    _Z18d2c_resolve_method ['b/b/c/j', 'setContentView', '(I)V'] 
+
+L_e0e94:
+  e0e94    if (w0  #0) goto L_e23d0 
+
+L_e0e9c:
+  e0e9c    const 0x7f0c0000       
+  e0ea0    const 33               
+  e0eb8    JNI CallVoidMethodA    
+
+L_e0ec0:
+  e0ec8    JNI ExceptionCheck     
+
+L_e0ed0:
+  e0ed4    if (w8) goto L_e23d0   
+
+L_e0ed8:
+  e0edc    if (x2) goto L_e0f14   
+
+L_e0ee0:
+  e0eec    str "android/app/Activity" 
+  e0ef0    str "getIntent"        
+  e0ef4    str "()Landroid/content/Intent;" 
+  e0f08    _Z18d2c_resolve_method ['android/app/Activity', 'getIntent', '()Landroid/content/Intent;'] 
+
+L_e0f0c:
+  e0f0c    if (w0  #0) goto L_e23d0 
+
+L_e0f14:
+  e0f24    JNI CallObjectMethodA  
+
+L_e0f2c:
+  e0f38    JNI ExceptionCheck     
+
+L_e0f40:
+  e0f44    if (w8) goto L_e23d0   
+
+L_e0f48:
+  e0f48    if (x22) goto L_e0f60  
+
+L_e0f4c:
+  e0f58    JNI DeleteLocalRef     
+
+L_e0f60:
+  e0f68    str "picker_mode"      
+  e0f70    JNI NewStringUTF       
+
+L_e0f78:
+  e0f7c    if (x21) goto L_e23b8  
+
+L_e0f80:
+  e0f84    if (x2) goto L_e0fbc   
+
+L_e0f88:
+  e0f94    str "android/content/Intent" 
+  e0f98    str "getIntExtra"      
+  e0f9c    str "(Ljava/lang/String;I)I" 
+  e0fb0    _Z18d2c_resolve_method ['android/content/Intent', 'getIntExtra', '(Ljava/lang/String;I)I'] 
+
+L_e0fb4:
+  e0fb4    if (w0  #0) goto L_e23d0 
+
+L_e0fbc:
+  e0fd4    JNI CallIntMethodA     
+
+L_e0fdc:
+  e0fe8    JNI ExceptionCheck     
+
+L_e0ff0:
+  e0ff4    if (w8) goto L_e23d0   
+
+L_e0ff8:
+  e0ffc    if (x2) goto L_e1034   
+
+L_e1000:
+  e100c    str "com/didjdk/adbhelper/FilePickerActivity" 
+  e1010    str "q"                
+  e1014    str "I"                
+  e1028    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FilePickerActivity', 'q', 'I'] 
+
+L_e102c:
+  e102c    if (w0  #0) goto L_e23d0 
+
+L_e1034:
+  e1044    JNI SetIntField        
+
+L_e104c:
+  e1054    JNI ExceptionCheck     
+
+L_e105c:
+  e1060    if (w8) goto L_e23d0   
+
+L_e1064:
+  e1068    if (x2) goto L_e10a0   
+
+L_e106c:
+  e1078    str "b/s/j"            
+  e107c    str "a"                
+  e108c    const 1                
+  e1094    _Z18d2c_resolve_method ['b/s/j', 'a'] 
+
+L_e1098:
+  e1098    if (w0  #0) goto L_e23d0 
+
+L_e10a0:
+  e10b4    JNI CallStaticObjectMethodA 
+
+L_e10bc:
+  e10c8    JNI ExceptionCheck     
+
+L_e10d0:
+  e10d4    if (w8) goto L_e23d0   
+
+L_e10d8:
+  e10e4    JNI DeleteLocalRef     
+
+L_e10ec:
+  e10ec    if (x23) goto L_e1104  
+
+L_e10f0:
+  e10fc    JNI DeleteLocalRef     
+
+L_e1104:
+  e110c    str "last_used_directory" 
+  e1114    JNI NewStringUTF       
+
+L_e111c:
+  e1124    if (x2) goto L_e115c   
+
+L_e1128:
+  e1134    str "c/a/a/a/a"        
+  e1138    str "e"                
+  e113c    str "(Ljava/lang/String;)Ljava/lang/StringBuilder;" 
+  e1148    const 1                
+  e1150    _Z18d2c_resolve_method ['c/a/a/a/a', 'e', '(Ljava/lang/String;)Ljava/lang/StringBuilder;'] 
+
+L_e1154:
+  e1154    if (w0  #0) goto L_e23d0 
+
+L_e115c:
+  e1170    JNI CallStaticObjectMethodA 
+
+L_e1178:
+  e1184    JNI ExceptionCheck     
+
+L_e118c:
+  e1190    if (w8) goto L_e23d0   
+
+L_e1194:
+  e1194    if (x23) goto L_e11ac  
+
+L_e1198:
+  e11a4    JNI DeleteLocalRef     
+
+L_e11ac:
+  e11b0    if (x2) goto L_e11e8   
+
+L_e11b4:
+  e11c0    str "com/didjdk/adbhelper/FilePickerActivity" 
+  e11c4    str "q"                
+  e11c8    str "I"                
+  e11dc    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FilePickerActivity', 'q', 'I'] 
+
+L_e11e0:
+  e11e0    if (w0  #0) goto L_e23d0 
+
+L_e11e8:
+  e11f4    JNI GetIntField        
+
+L_e11fc:
+  e1208    JNI ExceptionCheck     
+
+L_e1210:
+  e1214    if (w8) goto L_e23d0   
+
+L_e1218:
+  e1218    if (x21) goto L_e23b8  
+
+L_e121c:
+  e1220    if (x2) goto L_e1258   
+
+L_e1224:
+  e1230    str "java/lang/StringBuilder" 
+  e1234    str "append"           
+  e1238    str "(I)Ljava/lang/StringBuilder;" 
+  e124c    _Z18d2c_resolve_method ['java/lang/StringBuilder', 'append', '(I)Ljava/lang/StringBuilder;'] 
+
+L_e1250:
+  e1250    if (w0  #0) goto L_e23d0 
+
+L_e1258:
+  e126c    JNI CallObjectMethodA  
+
+L_e1274:
+  e1280    JNI ExceptionCheck     
+
+L_e1288:
+  e128c    if (w8) goto L_e23d0   
+
+L_e1290:
+  e1290    if (x23) goto L_e12a8  
+
+L_e1294:
+  e12a0    JNI DeleteLocalRef     
+
+L_e12a8:
+  e12ac    if (x2) goto L_e12e4   
+
+L_e12b0:
+  e12bc    str "java/lang/StringBuilder" 
+  e12c0    str "toString"         
+  e12c4    str "()Ljava/lang/String;" 
+  e12d8    _Z18d2c_resolve_method ['java/lang/StringBuilder', 'toString', '()Ljava/lang/String;'] 
+
+L_e12dc:
+  e12dc    if (w0  #0) goto L_e23d0 
+
+L_e12e4:
+  e12f4    JNI CallObjectMethodA  
+
+L_e12fc:
+  e1308    JNI ExceptionCheck     
+
+L_e1310:
+  e1314    if (w8) goto L_e23d0   
+
+L_e1318:
+  e1324    JNI DeleteLocalRef     
+
+L_e132c:
+  e1330    if (x2) goto L_e1368   
+
+L_e1334:
+  e1340    str "android/os/Environment" 
+  e1344    str "getExternalStorageDirectory" 
+  e1348    str "()Ljava/io/File;" 
+  e1354    const 1                
+  e135c    _Z18d2c_resolve_method ['android/os/Environment', 'getExternalStorageDirectory', '()Ljava/io/File;'] 
+
+L_e1360:
+  e1360    if (w0  #0) goto L_e23d0 
+
+L_e1368:
+  e1378    JNI CallStaticObjectMethodA 
+
+L_e1380:
+  e138c    JNI ExceptionCheck     
+
+L_e1394:
+  e1398    if (w8) goto L_e23d0   
+
+L_e139c:
+  e139c    if (x24) goto L_e23b8  
+
+L_e13a0:
+  e13a4    if (x2) goto L_e13dc   
+
+L_e13a8:
+  e13b4    str "java/io/File"     
+  e13b8    str "getAbsolutePath"  
+  e13bc    str "()Ljava/lang/String;" 
+  e13d0    _Z18d2c_resolve_method ['java/io/File', 'getAbsolutePath', '()Ljava/lang/String;'] 
+
+L_e13d4:
+  e13d4    if (w0  #0) goto L_e23d0 
+
+L_e13dc:
+  e13ec    JNI CallObjectMethodA  
+
+L_e13f4:
+  e1400    JNI ExceptionCheck     
+
+L_e1408:
+  e140c    if (w8) goto L_e23d0   
+
+L_e1410:
+  e141c    JNI DeleteLocalRef     
+
+L_e1424:
+  e1424    if (x22) goto L_e23b8  
+
+L_e1428:
+  e142c    if (x2) goto L_e1464   
+
+L_e1430:
+  e143c    str "android/content/SharedPreferences" 
+  e1440    str "getString"        
+  e1444    str "(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;" 
+  e1458    _Z18d2c_resolve_method ['android/content/SharedPreferences', 'getString', '(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;'] 
+
+L_e145c:
+  e145c    if (w0  #0) goto L_e23d0 
+
+L_e1464:
+  e1478    JNI CallObjectMethodA  
+
+L_e1480:
+  e148c    JNI ExceptionCheck     
+
+L_e1494:
+  e1498    if (w8) goto L_e23d0   
+
+L_e149c:
+  e14a8    JNI DeleteLocalRef     
+
+L_e14b0:
+  e14b4    if (x2) goto L_e14ec   
+
+L_e14b8:
+  e14c4    str "com/didjdk/adbhelper/FilePickerActivity" 
+  e14c8    str "w"                
+  e14cc    str "Ljava/lang/String;" 
+  e14e0    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FilePickerActivity', 'w', 'Ljava/lang/String;'] 
+
+L_e14e4:
+  e14e4    if (w0  #0) goto L_e23d0 
+
+L_e14ec:
+  e14fc    JNI SetObjectField     
+
+L_e1504:
+  e150c    JNI ExceptionCheck     
+
+L_e1514:
+  e1518    if (w8) goto L_e23d0   
+
+L_e151c:
+  e1520    if (x2) goto L_e1558   
+
+L_e1524:
+  e1530    str "b/b/c/j"          
+  e1534    str "findViewById"     
+  e1538    str "(I)Landroid/view/View;" 
+  e154c    _Z18d2c_resolve_method ['b/b/c/j', 'findViewById', '(I)Landroid/view/View;'] 
+
+L_e1550:
+  e1550    if (w0  #0) goto L_e23d0 
+
+L_e1558:
+  e1558    const 0x7f090000       
+  e155c    const 594              
+  e1574    JNI CallObjectMethodA  
+
+L_e157c:
+  e1588    JNI ExceptionCheck     
+
+L_e1590:
+  e1594    if (w8) goto L_e23d0   
+
+L_e1598:
+  e1598    if (x23) goto L_e15b0  
+
+L_e159c:
+  e15a8    JNI DeleteLocalRef     
+
+L_e15b0:
+  e15b4    if (x2) goto L_e15d4   
+
+L_e15b8:
+  e15bc    str "androidx/appcompat/widget/Toolbar" 
+  e15c8    _Z17d2c_resolve_class ['androidx/appcompat/widget/Toolbar'] 
+
+L_e15cc:
+  e15cc    if (w0  #0) goto L_e23d0 
+
+L_e15d4:
+  e15d8    str "androidx/appcompat/widget/Toolbar" 
+  e15e4    _Z14d2c_check_cast ['androidx/appcompat/widget/Toolbar'] 
+
+L_e15e8:
+  e15e8    if (w0  #0) goto L_e23d0 
+
+L_e15ec:
+  e15f4    JNI ExceptionCheck     
+
+L_e15fc:
+  e1600    if (w8) goto L_e23d0   
+
+L_e1604:
+  e1608    if (x2) goto L_e1640   
+
+L_e160c:
+  e1618    str "b/b/c/j"          
+  e161c    str "w"                
+  e1620    str "(Landroidx/appcompat/widget/Toolbar;)V" 
+  e1634    _Z18d2c_resolve_method ['b/b/c/j', 'w', '(Landroidx/appcompat/widget/Toolbar;)V'] 
+
+L_e1638:
+  e1638    if (w0  #0) goto L_e23d0 
+
+L_e1640:
+  e1654    JNI CallVoidMethodA    
+
+L_e165c:
+  e1664    JNI ExceptionCheck     
+
+L_e166c:
+  e1670    if (w8) goto L_e23d0   
+
+L_e1674:
+  e1678    if (x2) goto L_e16b0   
+
+L_e167c:
+  e1688    str "b/b/c/j"          
+  e168c    str "r"                
+  e1690    str "()Lb/b/c/a;"      
+  e16a4    _Z18d2c_resolve_method ['b/b/c/j', 'r', '()Lb/b/c/a;'] 
+
+L_e16a8:
+  e16a8    if (w0  #0) goto L_e23d0 
+
+L_e16b0:
+  e16c0    JNI CallObjectMethodA  
+
+L_e16c8:
+  e16d4    JNI ExceptionCheck     
+
+L_e16dc:
+  e16e0    if (w8) goto L_e23d0   
+
+L_e16e4:
+  e16e4    if (x22) goto L_e16fc  
+
+L_e16e8:
+  e16f4    JNI DeleteLocalRef     
+
+L_e16fc:
+  e16fc    if (x23) goto L_e23b8  
+
+L_e1700:
+  e1704    if (x2) goto L_e173c   
+
+L_e1708:
+  e1714    str "b/b/c/a"          
+  e1718    str "m"                
+  e171c    str "(Z)V"             
+  e1730    _Z18d2c_resolve_method ['b/b/c/a', 'm', '(Z)V'] 
+
+L_e1734:
+  e1734    if (w0  #0) goto L_e23d0 
+
+L_e173c:
+  e173c    const 1                
+  e1754    JNI CallVoidMethodA    
+
+L_e175c:
+  e1764    JNI ExceptionCheck     
+
+L_e176c:
+  e1770    if (w8) goto L_e23d0   
+
+L_e1774:
+  e1778    if (x2) goto L_e17b0   
+
+L_e177c:
+  e1788    str "b/b/c/j"          
+  e178c    str "findViewById"     
+  e1790    str "(I)Landroid/view/View;" 
+  e17a4    _Z18d2c_resolve_method ['b/b/c/j', 'findViewById', '(I)Landroid/view/View;'] 
+
+L_e17a8:
+  e17a8    if (w0  #0) goto L_e23d0 
+
+L_e17b0:
+  e17c8    JNI CallObjectMethodA  
+
+L_e17d0:
+  e17dc    JNI ExceptionCheck     
+
+L_e17e4:
+  e17e8    if (w8) goto L_e23d0   
+
+L_e17ec:
+  e17f8    JNI DeleteLocalRef     
+
+L_e1800:
+  e1804    if (x2) goto L_e1824   
+
+L_e1808:
+  e180c    str "android/widget/TextView" 
+  e1818    _Z17d2c_resolve_class ['android/widget/TextView'] 
+
+L_e181c:
+  e181c    if (w0  #0) goto L_e23d0 
+
+L_e1824:
+  e1828    str "android/widget/TextView" 
+  e1834    _Z14d2c_check_cast ['android/widget/TextView'] 
+
+L_e1838:
+  e1838    if (w0  #0) goto L_e23d0 
+
+L_e183c:
+  e1844    JNI ExceptionCheck     
+
+L_e184c:
+  e1850    if (w8) goto L_e23d0   
+
+L_e1854:
+  e1854    if (x22) goto L_e23b8  
+
+L_e1858:
+  e185c    if (x2) goto L_e1894   
+
+L_e1860:
+  e186c    str "android/widget/TextView" 
+  e1870    str "setOnClickListener" 
+  e1874    str "(Landroid/view/View$OnClickListener;)V" 
+  e1888    _Z18d2c_resolve_method ['android/widget/TextView', 'setOnClickListener', '(Landroid/view/View$OnClickListener;)V'] 
+
+L_e188c:
+  e188c    if (w0  #0) goto L_e23d0 
+
+L_e1894:
+  e18a8    JNI CallVoidMethodA    
+
+L_e18b0:
+  e18b8    JNI ExceptionCheck     
+
+L_e18c0:
+  e18c4    if (w8) goto L_e23d0   
+
+L_e18c8:
+  e18cc    if (x2) goto L_e1904   
+
+L_e18d0:
+  e18dc    str "com/didjdk/adbhelper/FilePickerActivity" 
+  e18e0    str "q"                
+  e18e4    str "I"                
+  e18f8    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FilePickerActivity', 'q', 'I'] 
+
+L_e18fc:
+  e18fc    if (w0  #0) goto L_e23d0 
+
+L_e1904:
+  e1910    JNI GetIntField        
+
+L_e1918:
+  e1924    JNI ExceptionCheck     
+
+L_e192c:
+  e1930    if (w8) goto L_e23d0   
+
+L_e1934:
+  e1938    if (#0xe1aec hi) goto L_e1aec 
+
+L_e193c:
+  e194c    const 0x7f110000       
+  e1950    const 219              
+
+L_e195c:
+  e1960    if (x2) goto L_e1998   
+
+L_e1964:
+  e1970    str "android/widget/TextView" 
+  e1974    str "setText"          
+  e1978    str "(I)V"             
+  e198c    _Z18d2c_resolve_method ['android/widget/TextView', 'setText', '(I)V'] 
+
+L_e1990:
+  e1990    if (w0  #0) goto L_e23d0 
+
+L_e1998:
+  e19ac    JNI CallVoidMethodA    
+
+L_e19b4:
+  e19bc    JNI ExceptionCheck     
+
+L_e19c4:
+  e19c8    if (w8) goto L_e23d0   
+
+L_e19cc:
+  e19d0    if (x2) goto L_e1a08   
+
+L_e19d4:
+  e19e0    str "b/b/c/j"          
+  e19e4    str "r"                
+  e19e8    str "()Lb/b/c/a;"      
+  e19fc    _Z18d2c_resolve_method ['b/b/c/j', 'r', '()Lb/b/c/a;'] 
+
+L_e1a00:
+  e1a00    if (w0  #0) goto L_e23d0 
+
+L_e1a08:
+  e1a18    JNI CallObjectMethodA  
+
+L_e1a20:
+  e1a2c    JNI ExceptionCheck     
+
+L_e1a34:
+  e1a38    if (w8) goto L_e23d0   
+
+L_e1a3c:
+  e1a48    JNI DeleteLocalRef     
+
+L_e1a50:
+  e1a54    if (x23) goto L_e21d0  
+
+L_e1a58:
+  e1a58    goto L_e23b8           
+
+L_e1a5c:
+  e1a60    if (x2) goto L_e1a98   
+
+L_e1a64:
+  e1a70    str "b/b/c/j"          
+  e1a74    str "r"                
+  e1a78    str "()Lb/b/c/a;"      
+  e1a8c    _Z18d2c_resolve_method ['b/b/c/j', 'r', '()Lb/b/c/a;'] 
+
+L_e1a90:
+  e1a90    if (w0  #0) goto L_e23d0 
+
+L_e1a98:
+  e1aa8    JNI CallObjectMethodA  
+
+L_e1ab0:
+  e1abc    JNI ExceptionCheck     
+
+L_e1ac4:
+  e1ac8    if (w8) goto L_e23d0   
+
+L_e1acc:
+  e1ad8    JNI DeleteLocalRef     
+
+L_e1ae0:
+  e1ae4    if (x23) goto L_e21d0  
+
+L_e1ae8:
+  e1ae8    goto L_e23b8           
+
+L_e1af0:
+  e1af4    if (x2) goto L_e1b2c   
+
+L_e1af8:
+  e1b04    str "b/b/c/j"          
+  e1b08    str "findViewById"     
+  e1b0c    str "(I)Landroid/view/View;" 
+  e1b20    _Z18d2c_resolve_method ['b/b/c/j', 'findViewById', '(I)Landroid/view/View;'] 
+
+L_e1b24:
+  e1b24    if (w0  #0) goto L_e23d0 
+
+L_e1b2c:
+  e1b44    JNI CallObjectMethodA  
+
+L_e1b4c:
+  e1b58    JNI ExceptionCheck     
+
+L_e1b60:
+  e1b64    if (w8) goto L_e23d0   
+
+L_e1b68:
+  e1b74    JNI DeleteLocalRef     
+
+L_e1b7c:
+  e1b80    if (x2) goto L_e1ba0   
+
+L_e1b84:
+  e1b88    str "android/widget/TextView" 
+  e1b94    _Z17d2c_resolve_class ['android/widget/TextView'] 
+
+L_e1b98:
+  e1b98    if (w0  #0) goto L_e23d0 
+
+L_e1ba0:
+  e1ba4    str "android/widget/TextView" 
+  e1bb0    _Z14d2c_check_cast ['android/widget/TextView'] 
+
+L_e1bb4:
+  e1bb4    if (w0  #0) goto L_e23d0 
+
+L_e1bb8:
+  e1bc0    JNI ExceptionCheck     
+
+L_e1bc8:
+  e1bcc    if (w8) goto L_e23d0   
+
+L_e1bd0:
+  e1bd4    if (x2) goto L_e1c0c   
+
+L_e1bd8:
+  e1be4    str "com/didjdk/adbhelper/FilePickerActivity" 
+  e1be8    str "s"                
+  e1bec    str "Landroid/widget/TextView;" 
+  e1c00    _Z17d2c_resolve_field ['com/didjdk/adbhelper/FilePickerActivity', 's', 'Landroid/widget/TextView;'] 
+
+L_e1c04:
+  e1c04    if (w0  #0) goto L_e23d0 
+
+L_e1c0c:
+  e1c1c    JNI SetObjectField     
+
+L_e1c24:
+  e1c2c    JNI ExceptionCheck     
+
+L_e1c34:
+  e1c38    if (w8) goto L_e23d0   
+
+L_e1c3c:
+  e1c40    if (x2) goto L_e1c78   
+
+L_e1c44:
+  e1c50    str "b/b/c/j"          
+  e1c54    str "findViewById"     
+  e1c58    str "(I)Landroid/view/View;" 
+  e1c6c    _Z18d2c_resolve_method ['b/b/c/j', 'findViewById', '(I)Landroid/view/View;'] 
+
+L_e1c70:
+  e1c70    if (w0  #0) goto L_e23d0 
+
+L_e1c78:
+  e1c90    JNI CallObjectMethodA  
+
+L_e1c98:
+  e1ca4    JNI ExceptionCheck     
+
+L_e1cac:
+  e1cb0    if (w8) goto L_e23d0   
+
+L_e1cb4:
+  e1cb4    if (x24) goto L_e1ccc  
+
+L_e1cb8:
+  e1cc4    JNI DeleteLocalRef     
+
+L_e1ccc:
+  e1cd0    if (x2) goto L_e1cf0   
+
+L_e1cd4:
+  e1cd8    str "android/widget/TextView" 
+  e1ce4    _Z17d2c_resolve_class ['android/widget/TextView'] 
+
+L_e1ce8:
+  e1ce8    if (w0  #0) goto L_e23d0 
+
+L_e1cf0:
+  e1cf4    str "android/widget/TextView" 
+  e1d00    _Z14d2c_check_cast ['android/widget/TextView'] 
+
+L_e1d04:
+  e1d04    if (w0  #0) goto L_e23d0 
+
+L_e1d08:
+  e1d10    JNI ExceptionCheck     
+
+L_e1d18:
+  e1d1c    if (w8) goto L_e23d0   
+
+L_e1d20:
+  e1d20    if (x22) goto L_e23b8  
+
+L_e1d24:
+  e1d28    if (x2) goto L_e1d60   
+
+L_e1d2c:
+  e1d38    str "android/widget/TextView" 
+  e1d3c    str "setOnClickListener" 
+  e1d40    str "(Landroid/view/View$OnClickListener;)V" 
+  e1d54    _Z18d2c_resolve_method ['android/widget/TextView', 'setOnClickListener', '(Landroid/view/View$OnClickListener;)V'] 
+
+L_e1d58:
+  e1d58    if (w0  #0) goto L_e23d0 
+
+L_e1d60:
+  e1d74    JNI CallVoidMethodA    
+
+L_e1d7c:
+  e1d84    JNI ExceptionCheck     
+
+L_e1d8c:
+  e1d90    if (w8) goto L_e23d0   
+
+L_e1d94:
+  e1d98    if (x2) goto L_e1dd0   
+
+L_e1d9c:
+  e1da8    str "android/os/Build$VERSION" 
+  e1dac    str "SDK_INT"          
+  e1db0    str "I"                
+  e1dbc    const 1                
+  e1dc4    _Z17d2c_resolve_field ['android/os/Build$VERSION', 'SDK_INT', 'I'] 
+
+L_e1dc8:
+  e1dc8    if (w0  #0) goto L_e23d0 
+
+L_e1dd0:
+  e1ddc    JNI GetStaticIntField  
+
+L_e1de4:
+  e1df0    JNI ExceptionCheck     
+
+L_e1df8:
+  e1dfc    if (w8) goto L_e23d0   
+
+L_e1e00:
+  e1e04    if (#0xe2404 lt) goto L_e2404 
+
+L_e1e08:
+  e1e14    JNI DeleteLocalRef     
+
+L_e1e1c:
+  e1e24    str "android.permission.READ_EXTERNAL_STORAGE" 
+  e1e2c    JNI NewStringUTF       
+
+L_e1e34:
+  e1e38    if (x21) goto L_e1e50  
+
+L_e1e3c:
+  e1e48    JNI DeleteLocalRef     
+
+L_e1e50:
+  e1e58    str "android.permission.WRITE_EXTERNAL_STORAGE" 
+  e1e60    JNI NewStringUTF       
+
+L_e1e68:
+  e1e70    if (x2) goto L_e1e90   
+
+L_e1e74:
+  e1e78    str "java/lang/String" 
+  e1e84    _Z17d2c_resolve_class ['java/lang/String'] 
+
+L_e1e88:
+  e1e88    if (w0  #0) goto L_e23d0 
+
+L_e1e90:
+  e1e94    const 2                
+  e1ea0    JNI NewObjectArray     
+
+L_e1ea8:
+  e1eb0    str "Ljava/lang/String;" 
+  e1eb4    const 2                
+  e1ec8    _Z20d2c_filled_new_array ['Ljava/lang/String;'] 
+
+L_e1ecc:
+  e1ed4    JNI ExceptionCheck     
+
+L_e1edc:
+  e1ee0    if (w8) goto L_e23d0   
+
+L_e1ee4:
+  e1ee4    if (x22) goto L_e1efc  
+
+L_e1ee8:
+  e1ef4    JNI DeleteLocalRef     
+
+L_e1efc:
+  e1efc    if (x21) goto L_e23b8  
+
+L_e1f00:
+  e1f10    JNI GetObjectArrayElement 
+
+L_e1f18:
+  e1f24    JNI ExceptionCheck     
+
+L_e1f2c:
+  e1f30    if (w8) goto L_e23d0   
+
+L_e1f34:
+  e1f38    if (x2) goto L_e1f70   
+
+L_e1f3c:
+  e1f48    str "b/h/c/a"          
+  e1f4c    str "a"                
+  e1f50    str "(Landroid/content/Context;Ljava/lang/String;)I" 
+  e1f5c    const 1                
+  e1f64    _Z18d2c_resolve_method ['b/h/c/a', 'a', '(Landroid/content/Context;Ljava/lang/String;)I'] 
+
+L_e1f68:
+  e1f68    if (w0  #0) goto L_e23d0 
+
+L_e1f70:
+  e1f84    JNI CallStaticIntMethodA 
+
+L_e1f8c:
+  e1f98    JNI ExceptionCheck     
+
+L_e1fa0:
+  e1fa4    if (w8) goto L_e23d0   
+
+L_e1fa8:
+  e1fa8    if (w23) goto L_e2404  
+
+L_e1fac:
+  e1fb0    const 1                
+  e1fbc    JNI GetObjectArrayElement 
+
+L_e1fc4:
+  e1fd0    JNI ExceptionCheck     
+
+L_e1fd8:
+  e1fdc    if (w8) goto L_e23d0   
+
+L_e1fe0:
+  e1fe0    if (x22) goto L_e1ff8  
+
+L_e1fe4:
+  e1ff0    JNI DeleteLocalRef     
+
+L_e1ff8:
+  e1ffc    if (x2) goto L_e2034   
+
+L_e2000:
+  e200c    str "b/h/c/a"          
+  e2010    str "a"                
+  e2014    str "(Landroid/content/Context;Ljava/lang/String;)I" 
+  e2020    const 1                
+  e2028    _Z18d2c_resolve_method ['b/h/c/a', 'a', '(Landroid/content/Context;Ljava/lang/String;)I'] 
+
+L_e202c:
+  e202c    if (w0  #0) goto L_e23d0 
+
+L_e2034:
+  e2048    JNI CallStaticIntMethodA 
+
+L_e2050:
+  e205c    JNI ExceptionCheck     
+
+L_e2064:
+  e2068    if (w8) goto L_e23d0   
+
+L_e206c:
+  e206c    if (w22) goto L_e2404  
+
+L_e2070:
+  e2074    if (x2) goto L_e20ac   
+
+L_e2078:
+  e2084    str "b/h/b/a"          
+  e2088    str "d"                
+  e208c    str "(Landroid/app/Activity;[Ljava/lang/String;I)V" 
+  e2098    const 1                
+  e20a0    _Z18d2c_resolve_method ['b/h/b/a', 'd', '(Landroid/app/Activity;[Ljava/lang/String;I)V'] 
+
+L_e20a4:
+  e20a4    if (w0  #0) goto L_e23d0 
+
+L_e20ac:
+  e20ac    const 1                
+  e20cc    goto L_e2454           
+
+L_e20d0:
+  e20d4    if (x2) goto L_e210c   
+
+L_e20d8:
+  e20e4    str "android/widget/TextView" 
+  e20e8    str "setVisibility"    
+  e20ec    str "(I)V"             
+  e2100    _Z18d2c_resolve_method ['android/widget/TextView', 'setVisibility', '(I)V'] 
+
+L_e2104:
+  e2104    if (w0  #0) goto L_e23d0 
+
+L_e210c:
+  e210c    const 8                
+  e2124    JNI CallVoidMethodA    
+
+L_e212c:
+  e2134    JNI ExceptionCheck     
+
+L_e213c:
+  e2140    if (w8) goto L_e23d0   
+
+L_e2144:
+  e2148    if (x2) goto L_e2180   
+
+L_e214c:
+  e2158    str "b/b/c/j"          
+  e215c    str "r"                
+  e2160    str "()Lb/b/c/a;"      
+  e2174    _Z18d2c_resolve_method ['b/b/c/j', 'r', '()Lb/b/c/a;'] 
+
+L_e2178:
+  e2178    if (w0  #0) goto L_e23d0 
+
+L_e2180:
+  e2190    JNI CallObjectMethodA  
+
+L_e2198:
+  e21a4    JNI ExceptionCheck     
+
+L_e21ac:
+  e21b0    if (w8) goto L_e23d0   
+
+L_e21b4:
+  e21c0    JNI DeleteLocalRef     
+
+L_e21c8:
+  e21cc    if (x23) goto L_e23b8  
+
+L_e21d0:
+  e21d4    if (x2) goto L_e220c   
+
+L_e21d8:
+  e21e4    str "b/b/c/a"          
+  e21e8    str "p"                
+  e21ec    str "(I)V"             
+  e2200    _Z18d2c_resolve_method ['b/b/c/a', 'p', '(I)V'] 
+
+L_e2204:
+  e2204    if (w0  #0) goto L_e23d0 
+
+L_e2210:
+  e2220    JNI CallVoidMethodA    
+
+L_e2228:
+  e2230    JNI ExceptionCheck     
+
+L_e2238:
+  e223c    if (w8) goto L_e23d0   
+
+L_e2240:
+  e2240    goto L_e1af0           
+
+L_e2244:
+  e2248    if (x2) goto L_e2280   
+
+L_e224c:
+  e2258    str "android/widget/TextView" 
+  e225c    str "setVisibility"    
+  e2260    str "(I)V"             
+  e2274    _Z18d2c_resolve_method ['android/widget/TextView', 'setVisibility', '(I)V'] 
+
+L_e2278:
+  e2278    if (w0  #0) goto L_e23d0 
+
+L_e2280:
+  e2280    const 8                
+  e2298    JNI CallVoidMethodA    
+
+L_e22a0:
+  e22a8    JNI ExceptionCheck     
+
+L_e22b0:
+  e22b4    if (w8) goto L_e23d0   
+
+L_e22b8:
+  e22bc    if (x2) goto L_e22f4   
+
+L_e22c0:
+  e22cc    str "b/b/c/j"          
+  e22d0    str "r"                
+  e22d4    str "()Lb/b/c/a;"      
+  e22e8    _Z18d2c_resolve_method ['b/b/c/j', 'r', '()Lb/b/c/a;'] 
+
+L_e22ec:
+  e22ec    if (w0  #0) goto L_e23d0 
+
+L_e22f4:
+  e2304    JNI CallObjectMethodA  
+
+L_e230c:
+  e2318    JNI ExceptionCheck     
+
+L_e2320:
+  e2324    if (w8) goto L_e23d0   
+
+L_e2328:
+  e2334    JNI DeleteLocalRef     
+
+L_e233c:
+  e233c    if (x21) goto L_e2354  
+
+L_e2340:
+  e234c    JNI DeleteLocalRef     
+
+L_e2354:
+  e235c    str "请选择文件"            
+  e2364    JNI NewStringUTF       
+
+L_e236c:
+  e2370    if (x23) goto L_e23b8  
+
+L_e2374:
+  e2378    if (x2) goto L_e23b0   
+
+L_e237c:
+  e2388    str "b/b/c/a"          
+  e238c    str "q"                
+  e2390    str "(Ljava/lang/CharSequence;)V" 
+  e23a4    _Z18d2c_resolve_method ['b/b/c/a', 'q', '(Ljava/lang/CharSequence;)V'] 
+
+L_e23a8:
+  e23a8    if (w0  #0) goto L_e23d0 
+
+L_e23b0:
+  e23b4    goto L_e2210           
+
+L_e23b8:
+  e23c0    str "java/lang/NullPointerException" 
+  e23c4    str "NullPointerException" 
+  e23cc    _Z19d2c_throw_exception ['NullPointerException'] 
+
+L_e23d0:
+  e23e0    if (#0xe2400 ne) goto L_e2400 
+
+L_e2400:
+  e2400    __stack_chk_fail       
+
+L_e2404:
+  e2408    if (x2) goto L_e2440   
+
+L_e240c:
+  e2418    str "com/didjdk/adbhelper/FilePickerActivity" 
+  e241c    str "z"                
+  e2420    str "()V"              
+  e2434    _Z18d2c_resolve_method ['com/didjdk/adbhelper/FilePickerActivity', 'z', '()V'] 
+
+L_e2438:
+  e2438    if (w0  #0) goto L_e23d0 
+
+L_e2458:
+  e2460    JNI ExceptionCheck     
+
+L_e2468:
+  e2468    goto L_e23d0           
