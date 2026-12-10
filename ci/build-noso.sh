@@ -44,11 +44,22 @@ echo "[*] 对齐"
 python3 tools/zipalign.py "$OUT/out/app-unsigned.apk" "$OUT/out/app-aligned.apk" --align 4
 
 echo "[*] 签名"
-KS="ci/tools/debug.keystore"
-if [[ ! -f "$KS" ]]; then
-  keytool -genkeypair -keystore "$KS" -storepass android -keypass android \
-    -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 \
-    -dname "CN=Android Debug,O=Android,C=US" >/dev/null 2>&1
+# SIGN=debug（默认，自动生成调试证书）| release（密钥来自环境变量 / CI secret）
+SIGN="${SIGN:-debug}"
+if [[ "$SIGN" == "release" ]]; then
+  : "${KEYSTORE_FILE:?release 签名需要 KEYSTORE_FILE}"
+  : "${KEYSTORE_PASSWORD:?release 签名需要 KEYSTORE_PASSWORD}"
+  : "${KEY_ALIAS:?release 签名需要 KEY_ALIAS}"
+  : "${KEY_PASSWORD:?release 签名需要 KEY_PASSWORD}"
+  [[ -f "$KEYSTORE_FILE" ]] || { echo "[x] keystore 不存在: $KEYSTORE_FILE"; exit 1; }
+  KS="$KEYSTORE_FILE"; KS_PASS="$KEYSTORE_PASSWORD"; ALIAS="$KEY_ALIAS"; KEY_PASS="$KEY_PASSWORD"
+else
+  KS="ci/tools/debug.keystore"; KS_PASS="android"; ALIAS="androiddebugkey"; KEY_PASS="android"
+  if [[ ! -f "$KS" ]]; then
+    keytool -genkeypair -keystore "$KS" -storepass "$KS_PASS" -keypass "$KEY_PASS" \
+      -alias "$ALIAS" -keyalg RSA -keysize 2048 -validity 10000 \
+      -dname "CN=Android Debug,O=Android,C=US" >/dev/null 2>&1
+  fi
 fi
 SIGN_CLS="ci/tools/sign"
 if [[ ! -f "$SIGN_CLS/Sign.class" ]]; then
@@ -58,7 +69,7 @@ if [[ ! -f "$SIGN_CLS/Sign.class" ]]; then
 fi
 SIGNED="$OUT/out/adb-tool-$VERSION-noso-signed.apk"
 java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -cp ci/tools/apksig.jar:"$SIGN_CLS" Sign \
-  "$OUT/out/app-aligned.apk" "$SIGNED" "$KS" android androiddebugkey android 19
+  "$OUT/out/app-aligned.apk" "$SIGNED" "$KS" "$KS_PASS" "$ALIAS" "$KEY_PASS" 19
 java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -cp ci/tools/apksig.jar:"$SIGN_CLS" Verify "$SIGNED" 19
 
 echo "[*] 自检"
@@ -100,4 +111,7 @@ echo "[*] 静态链接校验（运行期 NoSuchMethodError 兜底）"
 LINK_ARGS=()
 [[ -d build/java2smali/smali ]] && LINK_ARGS+=(--expect-smali build/java2smali/smali)
 python3 tools/linkcheck.py "$SIGNED" "${LINK_ARGS[@]}"
+( cd "$OUT/out" && sha256sum ./*-noso-signed.apk > SHA256SUMS )
+echo "[+] 哈希：$OUT/out/SHA256SUMS"
+cat "$OUT/out/SHA256SUMS"
 ls -lh "$SIGNED"

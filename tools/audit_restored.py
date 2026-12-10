@@ -18,6 +18,7 @@ SMALI = ROOT / "project" / "smali"
 PUBLIC = ROOT / "project" / "res" / "values" / "public.xml"
 LISTINGS = ROOT / "analysis" / "listings"
 DEC_SO = ROOT / "analysis" / "libadbhelper.dec.so"
+SO_STRINGS = ROOT / "analysis" / "so-strings.txt"
 ZH = ROOT / "analysis" / "strings_zh.txt"
 AS = ROOT / "analysis" / "strings.txt"
 
@@ -61,9 +62,13 @@ def smali_strings() -> set[str]:
 
 
 def so_binary_strings() -> set[str]:
-    """直接从解密后的 so 抽串（ASCII + UTF-16LE），native 文案的真正来源。"""
+    """原始 so 里的字符串：优先读解密后的二进制；没带二进制时读 analysis/so-strings.txt（同一份抽取结果）。"""
     out = set()
     if not DEC_SO.is_file():
+        if SO_STRINGS.is_file():
+            for line in SO_STRINGS.read_text(errors="replace").splitlines():
+                if line.strip():
+                    out.add(line)
         return out
     data = DEC_SO.read_bytes()
     for m in re.finditer(rb"[\x20-\x7e]{2,}", data):

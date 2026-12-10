@@ -92,10 +92,15 @@ def main() -> int:
 
     with zipfile.ZipFile(apk) as z:
         names = set(z.namelist())
+        libs_in_apk = sorted(n for n in names if n.startswith("lib/"))
         entries = [e for e in REQUIRED_ENTRIES if not (no_so and e.startswith("lib/"))]
         if no_so:
-            libs = sorted(n for n in names if n.startswith("lib/"))
-            rep.check(not libs, "无 so 变体不应含原生库", "" if not libs else f"仍含 {libs}")
+            rep.check(not libs_in_apk, "无 so 变体不应含原生库", "" if not libs_in_apk else f"仍含 {libs_in_apk}")
+        elif not libs_in_apk:
+            # 源码树本身不带 .so 时，用 build.sh 产出的包必然没有原生库：
+            # 这不是「无 so 变体」的产物，只按结构校验，符号检查无从谈起。
+            entries = [e for e in entries if not e.startswith("lib/")]
+            rep.note("APK 不含原生库（源码树未带 .so），跳过 lib 条目与符号校验")
         for entry in entries:
             rep.check(entry in names, f"条目 {entry}")
         methods = native_methods()

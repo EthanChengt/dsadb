@@ -19,3 +19,8 @@ build-noso/
 
 # 对照包产物
 build-control/
+
+# 二进制件不入库：源码树不依赖任何 .so 或预置 APK
+project/lib/
+apk/
+analysis/*.so

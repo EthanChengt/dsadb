@@ -2,10 +2,13 @@
 """仓库级不变量检查。
 
 这些断言对应的是「改了会静默坏掉」的地方：
-- smali 里每个 native 声明都必须在 libadbhelper.so 里有对应导出符号；
 - native 方法集合与基线一致（新增/删除必须在基线里显式体现）；
 - 版本号与 ConnectActivity 里的 app_version 闸门一致；
-- 构建所需的 assets / so / 菜单资源都在。
+- 构建所需的 assets / 菜单资源都在；
+- 无 so 构建的类清单与还原源码对得上。
+
+仓库里不放任何二进制：.so / 预置 APK 都不入库。若目录里恰好有原始 .so
+（个人对照分析用），额外做导出符号的正反向核对；没有就跳过，不影响门禁。
 """
 
 import re
@@ -25,10 +28,15 @@ REQUIRED = [
     "project/assets/fastboot",
     "project/assets/scrcpy_server",
     "project/res/menu/g.xml",
+    "build.sh",
+]
+
+# 二进制件一律不入库：仓库是纯源码树，`bash ci/build-noso.sh` 不依赖任何 .so 或预置 APK。
+# 手上有原始包的人可以把它们放到这些位置做对照分析，缺了不影响任何 CI 门禁。
+OPTIONAL_BINARIES = [
     "project/lib/arm64-v8a/libadbhelper.so",
     "project/lib/armeabi-v7a/libadbhelper.so",
     "analysis/libadbhelper.dec.so",
-    "build.sh",
 ]
 
 
@@ -43,6 +51,18 @@ def main() -> int:
         p = ROOT / rel
         ok = p.is_file() and p.stat().st_size > 0
         rep.check(ok, f"存在且非空 {rel}", "" if ok else "缺失或为空")
+
+    have_bin = [rel for rel in OPTIONAL_BINARIES if (ROOT / rel).is_file()]
+    rep.note(f"仓库不含二进制件（.so 全 0 个）" if not have_bin else f"检测到本地对照用的二进制：{', '.join(have_bin)}（不入库）")
+
+    # 无 so 构建的输入：清单里每个类都得有还原源码，否则构建时才会炸
+    list_file = ROOT / "ci" / "noso-classes.txt"
+    if list_file.is_file():
+        wanted = [l.split("#")[0].strip() for l in list_file.read_text().splitlines()]
+        wanted = [w for w in wanted if w]
+        missing_src = [w for w in wanted if not (ROOT / "java-recovered" / f"{w}.java").is_file()]
+        rep.check(not missing_src, f"无 so 类清单的 {len(wanted)} 个类都有还原源码",
+                  "" if not missing_src else "缺 " + ", ".join(missing_src[:3]))
 
     if not (ROOT / "project/apktool.yml").is_file():
         return rep.finish()
@@ -82,6 +102,8 @@ def main() -> int:
     # native 声明 vs so 导出符号
     methods = native_methods()
     rep.check(len(methods) > 0, "smali 中能解析到 native 声明", f"{len(methods)} 个")
+    if not DEC_SO.is_file():
+        rep.note("没有 analysis/libadbhelper.dec.so，跳过 so 导出符号正反向核对（native 基线比对仍然生效）")
     if DEC_SO.is_file():
         blob = DEC_SO.read_bytes()
         missing = [m for m in methods if m["jni"].encode() not in blob]
@@ -127,9 +149,9 @@ def main() -> int:
         items = re.findall(r'<item[^>]*android:id="@(0x[0-9a-fA-F]+|[\w/]+)"', xml)
         rep.check(len(items) == 5, "res/menu/g.xml 项数", f"{len(items)} 项")
 
-    killer = list((ROOT / "project/lib").glob("*/libSignatureKiller.so"))
+    killer = list((ROOT / "project/lib").glob("*/libSignatureKiller.so")) if (ROOT / "project/lib").is_dir() else []
     if killer:
-        rep.note("libSignatureKiller.so 仍在（可删，无引用）；如需在 CI 里拦回来，改成硬失败即可")
+        rep.note(f"本地留着 {len(killer)} 个 libSignatureKiller.so（不入库，无引用）")
 
     return rep.finish()
 

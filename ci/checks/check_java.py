@@ -54,19 +54,25 @@ def resolve_ecj() -> Path | None:
         Path(__file__).resolve().parents[3] / "dependencies" / "binaries" / "ecj.jar",
     ]
     for c in candidates:
-        if c and Path(c).is_file():
+        # 本地文件也必须对得上校验和：中断的下载会留下半截 jar，不校验就会一直用坏文件
+        if c and Path(c).is_file() and sha256(Path(c)) == ECJ_SHA256:
             return Path(c)
+        if c and Path(c).is_file():
+            print(f"[!] {c} 校验和不匹配，重新下载")
     dest = ROOT / "ci" / "tools" / "ecj.jar"
     dest.parent.mkdir(parents=True, exist_ok=True)
     print(f"[..] 下载 ecj {ECJ_VERSION}")
+    part = dest.with_suffix(".jar.part")
     try:
-        urllib.request.urlretrieve(ECJ_URL, dest)
+        urllib.request.urlretrieve(ECJ_URL, part)
+        if sha256(part) != ECJ_SHA256:
+            print("[FAIL] ecj 校验和不匹配（下载被篡改或版本漂移）")
+            part.unlink(missing_ok=True)
+            return None
+        part.replace(dest)
     except Exception as exc:  # noqa: BLE001
         print(f"[FAIL] ecj 下载失败：{exc}")
-        return None
-    if sha256(dest) != ECJ_SHA256:
-        print("[FAIL] ecj 校验和不匹配（下载被篡改或版本漂移）")
-        dest.unlink(missing_ok=True)
+        part.unlink(missing_ok=True)
         return None
     return dest
 

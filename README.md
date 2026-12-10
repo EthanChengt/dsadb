@@ -2,7 +2,14 @@
 
 ## 结论先说
 
-**工程已经还原成可以直接回编译的完整项目，并已实测编译通过**（产出 `apk/adbhelper-1.2.9-rebuilt-signed.apk`，5.4 MB，已 v1/v2/v3 签名，可直接装）。资源、清单、smali、assets 全部可改。
+**这是一棵纯源码树：仓库里没有任何 `.so`、没有预置 APK，一条命令就能产出可安装的包。**
+
+```bash
+bash ci/fetch-tools.sh     # 取 apktool/ecj/r8/android.jar/apksig/baksmali（校验 sha256）
+bash ci/build-noso.sh      # 产出 build-noso/out/adb-tool-1.2.9-noso-signed.apk
+```
+
+工具链按需联网下载，源码侧不需要任何二进制输入。资源、清单、smali、assets 全部可改。
 
 **应用 ID 已改为 `adb.tool`**（Java 类包名仍是 `com.didjdk.adbhelper`，不能动，原因见 `docs/package-rename.md`）。`libadbhelper.so` 里的包名校验和 `pm path` 命令已按新 ID 原位修补，两个 ABI 都改过。
 
@@ -35,13 +42,12 @@
 project/                   apktool 工程（核心，可直接编译）
 java-source/               jadx 反编译的 Java 源码（1135 个文件，阅读/移植用）
 java-recovered/            从 so 反推回来的 Java（c/c/a/r3 整类无 native 且编译通过；com/didjdk/adbhelper/ConnectActivity.java 为 onCreate 单函数还原）
-apk/adbhelper-1.2.9-rebuilt-signed.apk   回编译 + 签名后的成品，用于验证工程完整性
 analysis/                  分析报告 + 路线 D 还原产物
   strings.txt              从 so 里还原的 11148 条常量（类名/方法名/签名）
   strings_zh.txt           还原出的 27 条中文 UI 文案
   recovered-calls.md       91 个 native 方法还原成的 Java 级调用清单
   calls.json               同上，机器可读，供后续代码生成
-  libadbhelper.dec.so      解密后的 so（可直接丢进 IDA/Ghidra）
+  （dec.so 不入库：解开原始包后用 tools/decrypt_so.py 现取，产物可直接丢进 IDA/Ghidra）
 docs/native-decompile.md   路线 D：dex2c 反推 Java 的原理、证据、还差什么
 docs/r3-recovered.md       试点类 r3 的还原报告：语句↔指令对照、状态、成本判断
 analysis/pseudo/           91 个 Java_* 函数的伪 Java（v1.0 生成器产出，10043 行）
@@ -107,7 +113,7 @@ python3 ci/checks/check_apk.py build/adbhelper-1.2.9-signed.apk
 | 权限、组件、启动页、包名 | `project/AndroidManifest.xml`。当前应用 ID 是 `adb.tool`，**类包名必须保持 `com.didjdk.adbhelper`**（改了 JNI 符号对不上，90 个 native 方法全崩）；改包名的完整步骤见 `docs/package-rename.md` |
 | Java 层逻辑（文件管理、页面交互、列表适配器等） | `project/smali/` 对应类；用 `java-source/` 里同名文件对照着看，改完写回 smali |
 | 版本号、SDK 版本 | `project/apktool.yml` |
-| 去掉原生库 | 只能删 `libSignatureKiller.so`（见下），`libadbhelper.so` 不能删 |
+| 去掉原生库 | 已默认去掉：`ci/build-noso.sh` 产出的包里 `lib/` 为 0 文件，90 个 native 全部由 `java-recovered/` 的 Java 实现顶替 |
 
 `java-source/` 只是阅读参照：它有 120 处方法没能完全反编译、R 常量是硬编码的旧 ID，直接拿去 Gradle 编译会失败，即使编译成功也会因为 native 调用缺失而崩溃。
 

@@ -21,6 +21,14 @@ VERSION=$(awk '/^versionInfo:/{f=1} f&&/^[[:space:]]+versionName:/{print $2; exi
 VERSION_CODE=$(awk '/^versionInfo:/{f=1} f&&/^[[:space:]]+versionCode:/{print $2; exit}' project/apktool.yml)
 [[ -n "$VERSION" ]] || { echo "[x] 读不到 apktool.yml 的 versionName"; exit 1; }
 
+# 本脚本产出的是「带原生库」的对照包；仓库里不放 .so，所以纯源码树上它必然缺库。
+# 这种包能编译、能安装，但一调到 native 就崩——直接拒绝，指向无 so 构建。
+if [[ -z "$(ls project/lib/*/libadbhelper.so 2>/dev/null)" ]]; then
+  echo "[x] project/lib 下没有 libadbhelper.so：本脚本产出的是带原生库的对照包"
+  echo "    纯源码树请用：bash ci/build-noso.sh（不需要任何 .so 或预置 APK）"
+  exit 1
+fi
+
 OUT="build"
 UNSIGNED="$OUT/adbhelper-$VERSION-unsigned.apk"
 ALIGNED="$OUT/adbhelper-$VERSION-aligned.apk"
