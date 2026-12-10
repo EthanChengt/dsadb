@@ -44,54 +44,6 @@ jobs:
       - name: 仓库不变量 + 还原代码门禁
         run: bash ci/verify.sh
 
-  build:
-    name: 构建并校验 APK
-    needs: verify
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: "17"
-
-      - name: 缓存 apktool 与框架
-        uses: actions/cache@v4
-        with:
-          path: |
-            ci/tools/apktool.jar
-            ~/.local/share/apktool
-          key: apktool-${{ env.APKTOOL_VERSION }}-${{ env.APKTOOL_SHA256 }}
-
-      - name: 回编译 + 对齐 + 调试签名
-        env:
-          APKTOOL_VERSION: ${{ env.APKTOOL_VERSION }}
-          APKTOOL_SHA256: ${{ env.APKTOOL_SHA256 }}
-          SIGN: debug
-        run: bash ci/build.sh
-
-      - name: 产物校验
-        run: python3 ci/checks/check_apk.py "$(ls build/*-signed.apk | head -1)"
-
-      - name: 上传产物
-        uses: actions/upload-artifact@v4
-        with:
-          name: apk-${{ github.sha }}
-          path: |
-            build/*.apk
-            build/SHA256SUMS
-          retention-days: 14
-
-      - name: 摘要
-        run: |
-          {
-            echo "### 构建结果"
-            echo '```'
-            cat build/SHA256SUMS
-            echo '```'
-          } >> "$GITHUB_STEP_SUMMARY"
-
   noso:
     name: 无 so 变体
     needs: verify

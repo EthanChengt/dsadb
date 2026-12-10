@@ -4,6 +4,12 @@ on:
   push:
     tags: ["v*"]
   workflow_dispatch:
+    inputs:
+      tag:
+        description: "发布用 tag，留空则用 v<apktool.yml 的 versionName>"
+        required: false
+        default: ""
+        type: string
 
 permissions:
   contents: write
@@ -14,7 +20,7 @@ env:
 
 jobs:
   release:
-    name: 签名并发布
+    name: 构建无 so 变体并发布
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -24,13 +30,32 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: 校验 tag 与 apktool.yml 版本一致
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 解析版本与发布 tag
+        id: ver
         run: |
+          set -euo pipefail
           VERSION=$(awk '/^versionInfo:/{f=1} f&&/^[[:space:]]+versionName:/{print $2; exit}' project/apktool.yml)
-          if [ "v$VERSION" != "${GITHUB_REF_NAME}" ]; then
-            echo "tag ${GITHUB_REF_NAME} 与 apktool.yml 的 versionName ${VERSION} 不一致"
+          if [ -z "${VERSION:-}" ]; then
+            echo "project/apktool.yml 里读不到 versionName"
             exit 1
           fi
+          if [ "${GITHUB_REF_TYPE}" = "tag" ]; then
+            TAG="${GITHUB_REF_NAME}"
+          else
+            TAG="${{ inputs.tag }}"
+            TAG="${TAG:-v$VERSION}"
+          fi
+          if [ "$TAG" != "v$VERSION" ]; then
+            echo "tag $TAG 与 apktool.yml 的 versionName $VERSION 不一致"
+            exit 1
+          fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "将发布 $TAG（ref_type=$GITHUB_REF_TYPE）"
 
       - name: 还原签名密钥
         env:
@@ -44,7 +69,22 @@ jobs:
           mkdir -p ci/tools
           printf '%s' "$KS_B64" | base64 -d > ci/tools/release.keystore
 
-      - name: 构建 + 正式签名
+      - name: 缓存工具 jar
+        uses: actions/cache@v4
+        with:
+          path: |
+            tools/apktool.jar
+            ci/tools/ecj.jar
+            ci/tools/r8.jar
+            ci/tools/android.jar
+            ci/tools/apksig.jar
+            ci/tools/baksmali.jar
+          key: noso-tools-${{ env.APKTOOL_SHA256 }}
+
+      - name: 取构建工具
+        run: bash ci/fetch-tools.sh
+
+      - name: 构建无 so 变体 + 正式签名
         env:
           APKTOOL_VERSION: ${{ env.APKTOOL_VERSION }}
           APKTOOL_SHA256: ${{ env.APKTOOL_SHA256 }}
@@ -53,16 +93,18 @@ jobs:
           KEYSTORE_PASSWORD: ${{ secrets.RELEASE_KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
-        run: bash ci/build.sh
+        run: bash ci/build-noso.sh
 
       - name: 产物校验
-        run: python3 ci/checks/check_apk.py "$(ls build/*-signed.apk | head -1)"
+        run: python3 ci/checks/check_apk.py "$(ls build-noso/out/*-noso-signed.apk | head -1)" --no-so
 
       - name: 发布 Release
         uses: softprops/action-gh-release@v2
         with:
+          tag_name: ${{ steps.ver.outputs.tag }}
+          target_commitish: ${{ github.sha }}
           files: |
-            build/*-signed.apk
-            build/SHA256SUMS
+            build-noso/out/*-noso-signed.apk
+            build-noso/out/SHA256SUMS
           generate_release_notes: true
           fail_on_unmatched_files: true
