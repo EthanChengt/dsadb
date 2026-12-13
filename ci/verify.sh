@@ -9,6 +9,8 @@ python3 ci/checks/check_repo.py
 echo
 python3 ci/checks/check_java.py
 echo
+python3 ci/checks/check_decrypt.py
+echo
 python3 tools/audit_restored.py
 
 if [[ $# -ge 1 && -n "${1:-}" ]]; then

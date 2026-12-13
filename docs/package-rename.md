@@ -74,3 +74,33 @@
 4. `bash ci/build.sh`，再 `python3 ci/checks/check_apk.py build/*-signed.apk` 验证 badging 里的包名。
 
 包名长度不能超过 20 字节，否则会盖掉相邻常量；短于 20 时靠长度立即数截断，安全。
+
+### 3. 解密密钥（最隐蔽的一处，卡死启动页）
+
+`c.c.a.z3.a.b(Context)` 是这么派生的：
+
+```
+key = getPackageName().substring(0, 16)      // 0x58cb0 压栈的是 int[]{0, 16}
+Cipher.getInstance("AES/CFB/NoPadding").init(DECRYPT_MODE, new SecretKeySpec(key, "AES"),
+                                             new IvParameterSpec(new byte[16]))
+```
+
+App 里所有「看起来像 base64 的字符串」都是这把钥匙加密的：`adb`、`scrcpy_server`、`server`、`c.apk`、
+`adb `、`kill-server;`、`start-server;echo `、`devices -l;echo `、`daemon started successfully`……
+
+改成 `adb.tool` 之后 `getPackageName()` 返回的是 8 个字符，按原来的 `substring(0, 16)` 会直接抛
+`StringIndexOutOfBoundsException`，`init` 失败，`Cipher` 停在未初始化状态。之前为了绕开越界做的
+「不足补零」更糟：密钥变成了 `adb.tool\0\0…`，**不崩，但每条密文都解成乱码**。
+
+后果链条（就是真机上「一直显示正在启动adb服务」的原因）：
+
+1. `Smu.g(act, force, act.t.a("t2SV"), act.t.a("t2SV"))` 拿到的文件名是乱码 → assets 里的 `adb` 根本没被复制出来；
+2. `w = act.t.a("t2SV2A==")` 是乱码 → shell 里执行的不是 `adb kill-server;adb start-server`，是一条垃圾命令；
+3. `t.handleMessage` 里等的是 `daemon started successfully`（也是密文解出来的），永远等不到 → `K` 一直是 false，
+   `L` 这个 TextView 始终停在布局里的初始文案 `@string/gz`「启动adb服务...」。
+
+修法：密钥写死成**加密时那个包名**的前 16 字节 `com.didjdk.adbhe`，不再从当前包名派生。密文没变，
+钥匙就不能变。`ci/checks/check_decrypt.py` 会真编译 `z3/a.java`、在本机 JVM 上解 6 条已知密文，
+明文必须逐字对上；`check_java` 另外盯住「不许再出现 `getPackageName()`」。
+
+> 再改包名时：**密钥这一处不能跟着改**。密文是原发行版生成的，只有 `com.didjdk.adbh(e)` 能解开。

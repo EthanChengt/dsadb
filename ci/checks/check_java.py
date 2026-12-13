@@ -26,6 +26,9 @@ ECJ_URL = f"https://repo1.maven.org/maven2/org/eclipse/jdt/ecj/{ECJ_VERSION}/ecj
 
 RECOVERED = ROOT / "java-recovered"
 STUBS = ROOT / "ci" / "java-stubs"
+# 原发行包的应用 ID。密文（adb / scrcpy_server / server / c.apk 等）都是用它派生的
+# AES 密钥加密的，改名后必须继续用它的前 16 字节解密。
+ORIGINAL_APP_ID = "com.didjdk.adbhelper"
 SYNTAX_ERRORS = ("Syntax error", "Unterminated", "Unexpected end", "Invalid escape")
 
 ANCHORS = {
@@ -175,6 +178,21 @@ def main() -> int:
         text = path.read_text(errors="ignore")
         for label, pattern in anchors:
             rep.check(bool(re.search(pattern, text)), f"锚点保留：{label}（{path.name}）")
+
+    # 解密密钥回归：密文由原发行版生成，密钥只能是原应用 ID 的前 16 字节。
+    # 曾经为了「包名短于 16 位不越界」改成按 getPackageName() 派生长度、补零，
+    # 结果改名成 adb.tool 后所有密文全成乱码：adb 拷不出来、shell 里跑乱码命令，
+    # 启动页永远停在「启动adb服务...」。这条断言盯住它别再回去。
+    za = RECOVERED / "c" / "c" / "a" / "z3" / "a.java"
+    if za.is_file():
+        text = za.read_text(errors="ignore")
+        expected = ORIGINAL_APP_ID[:16]
+        rep.check(f'"{expected}"' in text, f"解密密钥固定为原应用 ID 前 16 字节（{expected}）")
+        code = re.sub(r"/\*.*?\*/", "", text, flags=re.S)
+        code = "\n".join(line.split("//")[0] for line in code.splitlines())
+        rep.check("getPackageName()" not in code, "解密密钥不再从当前包名派生")
+    else:
+        rep.check(False, "z3/a.java 存在", "缺失")
 
     for f in sorted(RECOVERED.rglob("*.java")):
         ok, why = balanced(f.read_text(errors="ignore"))

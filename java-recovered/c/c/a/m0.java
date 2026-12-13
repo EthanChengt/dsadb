@@ -71,17 +71,29 @@ public final class m0 implements Handler.Callback {
                 act.w = false;                      // 2d520
                 // 2d544..2dc84：切成 [输出][whoami] 两段，输出铺到控制台、提示符用红色
                 String[] parts = all.split(act.q);  // 2d724
+                boolean hasWho = false;
+                String who = "";
                 if (parts.length >= 2) {
                     act.N.append(parts[0]);         // 2d86c
-                    String who = parts[1];          // 2d8bc / 2d8e4
-                    who = who.substring(0, who.length() - 1);   // 2d9fc
+                    who = parts[1];                 // 2d8bc / 2d8e4
+                    // 2d9fc 是 substring(0, len-1)，去掉 echo 带回的换行。
+                    // D() 末尾那条「echo <标记><标记>」哨兵切出来 parts[1] 是空串，
+                    // 照抄就成了 substring(0, -1)，真机上抛
+                    // StringIndexOutOfBoundsException，整个进程被 CrashHandler 收掉。
+                    if (who.endsWith("\n")) {
+                        who = who.substring(0, who.length() - 1);
+                    }
                     who = who.replace("0|", "");    // 2da88
-                    String prompt = who.contains("root") ? "# " : "$ ";  // 2db14 / 2db3c
-                    act.N.append(act.z(prompt, 0)); // 2dc48 / 317d8
+                    hasWho = !who.isEmpty();
+                    if (hasWho) {
+                        String prompt = who.contains("root") ? "# " : "$ ";  // 2db14 / 2db3c
+                        act.N.append(act.z(prompt, 0)); // 2dc48 / 317d8
+                    }
                 }
                 act.S.delete(0, act.S.length());    // 2f790 那条共用清缓冲尾块
-                // 首次认出 shell 身份时的一次性动作（t 挡住，只跑一次）：2f640 / 307cc
-                if (!act.t) {
+                // 首次认出 shell 身份时的一次性动作（t 挡住，只跑一次）：2f640 / 307cc。
+                // 没有 whoami 段（哨兵）就不猜身份，等真正的命令回来再判。
+                if (hasWho && !act.t) {
                     act.t = true;                   // 3081c
                     if (all.contains("#")) {        // 308bc 输出里有 root 提示符
                         act.v = true;               // 30934
@@ -157,10 +169,12 @@ public final class m0 implements Handler.Callback {
             String[] parts = snapshot.split(act.q); // 2f2ac
             if (parts.length >= 2) {
                 String who = parts[1];              // 2f344
-                who = who.substring(0, who.length() - 1);   // 2f45c
+                if (who.endsWith("\n")) {           // 2f45c，同 2d9fc，空段不能进 substring
+                    who = who.substring(0, who.length() - 1);
+                }
                 who = who.replace("0|", "");        // 2f4e8
                 String prompt = who.contains("root") ? "# " : "$ ";  // 2f574 / 2f5c8
-                if (!act.t) {                       // 2f640
+                if (!who.isEmpty() && !act.t) {     // 2f640，哨兵没有 whoami 段，不猜身份
                     act.t = true;                   // 3081c
                     if (snapshot.contains("#")) {   // 308bc
                         act.v = true;               // 30934

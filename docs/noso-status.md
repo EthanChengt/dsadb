@@ -384,3 +384,21 @@ CI 新增 `noso` job：`ci/fetch-tools.sh` → `ci/build-noso.sh` → `check_apk
 （`com.didjdk.adbhelper.AppPickerActivity$a` 的 `$` 无法写成源码嵌套类，改用 `Class.forName`）。
 
 审计已接进 `ci/verify.sh` 与 CI 的 `静态校验` job，之后修改还原源码会被同一把尺子量。
+
+## 真机反馈：启动页卡死 + `c.c.a.m0` 抛 -1
+
+两次真机现象是**两个独立问题**，都已处理：
+
+1. **启动页停在「启动adb服务...」** —— 改应用 ID 后 AES 密钥跟着变了，密文全解成乱码，
+   `adb` 没被复制出来、`start-server` 没真跑起来，见 `docs/package-rename.md` 第 3 节。
+   修在 `java-recovered/c/c/a/z3/a.java`：密钥固定为 `com.didjdk.adbhe`。
+2. **`StringIndexOutOfBoundsException: String index out of range: -1`，
+   `at c.c.a.m0.handleMessage`** —— `FastbootActivity.D()` 末尾会打一条哨兵 `echo <标记><标记>`
+   （`analysis/calls/FastbootActivity_D__.txt` 的 `bc224`/`bc2b4` 两次读字段 `q` 可证）。
+   这条命令的输出是 `qq\n`，按标记 split 得到 `["", "", "\n"]`，`parts[1]` 是空串；而 2d9fc 的
+   `substring(0, who.length() - 1)` 在空串上就是 `substring(0, -1)`，直接把进程交给 `g3`
+   崩溃处理器。修在 `java-recovered/c/c/a/m0.java`：只在真的以换行结尾时去尾，且没有 whoami 段
+   （哨兵）时不猜身份、不打提示符，等真正的命令回来再判 root。
+
+顺带确认：`q`/`r` 不是写死的哨兵，是 `new c.c.a.z3.f()` 生成的 10 位随机小写串，每个 Activity 实例各一套，
+所以不能靠「找到固定标记」来绕过切分。
