@@ -81,11 +81,13 @@ public class r3 extends Thread implements Runnable {
             while (this.c.available() > 0) {
                 int len = this.c.available();
                 byte[] buf = new byte[len];
-                this.c.read(buf);
-                for (int k = 0; k < len; k++) {
+                int n = this.c.read(buf);
+                // 0x42270 的 cmp w24,w25 用的是 read() 的返回值：available() 常常大于实际读到的字节数，
+                // 按 available() 拷贝会把缓冲区尾部的 0 也塞进 f，ls 输出里就混进 NUL，切词全乱。
+                for (int k = 0; k < n; k++) {
                     this.f.add(Byte.valueOf(buf[k]));
                 }
-                if (buf[len - 1] != '\n') {
+                if (n <= 0 || buf[n - 1] != '\n') {
                     continue;
                 }
                 byte[] line = new byte[this.f.size()];
@@ -101,11 +103,11 @@ public class r3 extends Thread implements Runnable {
             while (this.d.available() > 0) {
                 int len = this.d.available();
                 byte[] buf = new byte[len];
-                this.d.read(buf);
-                for (int k = 0; k < len; k++) {
+                int n = this.d.read(buf);
+                for (int k = 0; k < n; k++) {
                     this.f.add(Byte.valueOf(buf[k]));
                 }
-                if (buf[len - 1] != '\n') {
+                if (n <= 0 || buf[n - 1] != '\n') {
                     continue;
                 }
                 byte[] line = new byte[this.f.size()];
@@ -131,8 +133,11 @@ public class r3 extends Thread implements Runnable {
         try {
             while (this.c.available() > 0) {
                 byte[] buf = new byte[this.c.available()];
-                this.c.read(buf);
-                String s = new String(buf, "utf-8");
+                int n = this.c.read(buf);
+                if (n <= 0) {
+                    continue;
+                }
+                String s = new String(buf, 0, n, "utf-8");
                 Message msg = this.j.obtainMessage();
                 msg.what = 1;
                 msg.obj = "TT: stdOUT: " + s;
@@ -140,8 +145,11 @@ public class r3 extends Thread implements Runnable {
             }
             while (this.d.available() > 0) {
                 byte[] buf = new byte[this.d.available()];
-                this.d.read(buf);
-                String s = new String(buf, "utf-8");
+                int n = this.d.read(buf);
+                if (n <= 0) {
+                    continue;
+                }
+                String s = new String(buf, 0, n, "utf-8");
                 Message msg = this.j.obtainMessage();
                 msg.what = 2;
                 msg.obj = "TT: stdErr: " + s;

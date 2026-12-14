@@ -334,8 +334,10 @@ public final class ConnectImpl {
         ProgressDialog dlg = new ProgressDialog(act);
         dlg.setMessage(act.getString(0x7f110102));
         dlg.show();
+        // 0x7ccf8：mov w9,#1; sub w8,w9,(-lastIndexOf)  →  substring(0, idx + 1)
+        // 前缀必须带结尾的点：c.c.a.m 里是 prefix + i（不补点），少了这一点就变成 192.168.1 + 7 = 192.168.17
         int idx = s.lastIndexOf(".");
-        String prefix = s.substring(0, idx);
+        String prefix = s.substring(0, idx + 1);
         new Thread(new c.c.a.m(act, prefix, s, dlg)).start();
     }
 

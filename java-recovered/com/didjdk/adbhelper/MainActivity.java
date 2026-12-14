@@ -303,6 +303,21 @@ public class MainActivity extends c.c.a.y2 {
             this.I.b.onChanged();
             this.I.a.notifyChanged();
         }
+
+        // 页签图标：setupWithViewPager 建出来的 tab 没有文本也没有图标，图标只由 z(i) 一个一个补
+        // （全工程唯一调用 TabLayout$g.a(Drawable) 的地方）。只走 z(z) 的话，只有当前页签有图标，
+        // 其余页签是空白——这里按 H.b 里的图标表把每个页签都补一遍。
+        if (this.B != null && this.H != null) {
+            int tabCount = this.H.b();
+            for (int i = 0; i < tabCount; i++) {
+                com.google.android.material.tabs.TabLayout.g tab = this.B.g(i);
+                if (tab == null || tab.f == null) {
+                    continue;
+                }
+                tab.a(Smu.icon(tab.f.getContext(), ((Integer) this.H.b.get(i)).intValue()));
+            }
+        }
+
         z(this.z);
     }
 

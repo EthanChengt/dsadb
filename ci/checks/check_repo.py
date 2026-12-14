@@ -153,6 +153,34 @@ def main() -> int:
     if killer:
         rep.note(f"本地留着 {len(killer)} 个 libSignatureKiller.so（不入库，无引用）")
 
+    # 语义锚点：这四处都是「按机器码一对一核过、但写错了不报错只在真机上表现成怪现象」的地方。
+    # 每条对应一次真机反馈，改动时必须同步这里的判断。
+    def src(rel: str) -> str:
+        p = ROOT / "java-recovered" / rel
+        return p.read_text(errors="ignore") if p.is_file() else ""
+
+    connect_impl = src("com/didjdk/adbhelper/ConnectImpl.java")
+    rep.check("s.substring(0, idx + 1)" in connect_impl,
+              "扫描局域网：前缀带结尾的点",
+              "C() 里必须是 substring(0, idx+1)；少了 +1 会扫 192.168.17 这种不存在的网段，永远扫不到")
+
+    adapter = src("com/didjdk/adbhelper/ConnectActivity$b.java")
+    rep.check('findViewById(0x7f090275)' in adapter and "setText(item.c)" in adapter
+              and '"USB"' in adapter,
+              "设备列表行：上行型号 / 下行地址",
+              "0x7f090275=qb 写上 item.c（型号），0x7f090274=qa 写 item.a 或 \"USB\"；写反会显示成 TextView 占位符")
+
+    chan = src("c/c/a/r3.java")
+    rep.check("this.c.read(buf)" in chan and "for (int k = 0; k < n; k++)" in chan
+              and "for (int k = 0; k < len; k++)" not in chan,
+              "命令通道：按 read() 返回值取字节",
+              "按 available() 拷贝会把缓冲区尾部的 0 塞进流里，文件页解析出的名称/大小/时间会随刷新乱跳")
+
+    main_src = src("com/didjdk/adbhelper/MainActivity.java")
+    rep.check("TabLayout.g tab = this.B.g(i)" in main_src,
+              "主界面：所有页签都补图标",
+              "只靠 z(z) 的话只有当前页签有图标，其余页签是空白")
+
     return rep.finish()
 
 
