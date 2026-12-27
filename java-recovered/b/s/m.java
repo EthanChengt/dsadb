@@ -51,7 +51,7 @@ public class m {
      * 把 raw 资源里的可执行文件（adb / fastboot / scrcpy_server）落到 filesDir 下。
      * [高] 0x1133c..0x11bc0：new File(getFilesDir().getAbsolutePath(), name)
      *      -> exists() -> getResources().openRawResource(rawId) -> new FileOutputStream(file)
-     *      -> 逐字节 read()/write() 复制 -> flush -> close
+     *      -> 读取时逐字节异或 88 后写出 -> flush -> close
      * 参数 force 为 true 时即使文件已存在也重写；异常时打印并返回 false。
      * （原实现里 chmod 由调用方 b.s.m.g 处理，这里只负责写出文件。）
      */
@@ -64,9 +64,14 @@ public class m {
             if (!file.exists() || force) {
                 in = ctx.getResources().openRawResource(rawId);
                 out = new FileOutputStream(file);
-                int c;
-                while ((c = in.read()) > 0) {
-                    out.write(c);
+                // 资源按字节异或 88 存放；读到 -1 才算结束（数据里有 0 字节）
+                byte[] buf = new byte[4096];
+                int n;
+                while ((n = in.read(buf)) != -1) {
+                    for (int i = 0; i < n; i++) {
+                        buf[i] ^= 88;
+                    }
+                    out.write(buf, 0, n);
                 }
                 out.flush();
             }

@@ -74,7 +74,7 @@ public class ConnectActivity extends c.c.a.y2 {
         ConnectImpl.onDestroy(this);
     }
     public void onBackPressed() {
-        super.onBackPressed();
+        // 不调 super：否则第一次按返回就直接退出。真正后退由 ConnectImpl 里的分发器完成
         ConnectImpl.onBackPressed(this);
     }
     public boolean onCreateOptionsMenu(Menu menu) {

@@ -32,10 +32,15 @@ ORIGINAL_APP_ID = "com.didjdk.adbhelper"
 SYNTAX_ERRORS = ("Syntax error", "Unterminated", "Unexpected end", "Invalid escape")
 
 ANCHORS = {
+    "b/s/m.java": [
+        ("raw 资源异或 88 解码", r"\^=\s*88"),
+    ],
     "com/didjdk/adbhelper/ConnectActivity$d.java": [
         ("USB 授权结果", r'getBooleanExtra\("permission"'),
     ],
     "com/didjdk/adbhelper/ConnectImpl.java": [
+        ("server 取自 R.raw.d", r'0x7f100003[^\n]*"pWWFjud4"'),
+        ("c.apk 取自 R.raw.a", r'0x7f100000[^\n]*"tS6WiOk="'),
         ("onDestroy 自杀", r"killProcess\("),
         ("AOA 三元组", r"getInterfaceClass\(\)\s*==\s*255"),
         ("home 菜单分支", r"android\.R\.id\.home"),
@@ -143,11 +148,13 @@ def balanced(src: str) -> tuple[bool, str]:
 def main() -> int:
     rep = Report("check_java")
     jar = resolve_ecj()
-    if not jar:
-        return rep.finish()
+    # 拿不到 ecj 时记为失败（不能假通过），但不依赖编译器的检查照常执行
+    rep.check(jar is not None, "ecj 可用", "" if jar else "编译检查未执行")
 
     r3 = RECOVERED / "c" / "c" / "a" / "r3.java"
-    if r3.is_file():
+    if jar is None:
+        pass
+    elif r3.is_file():
         rc, out = run_ecj(jar, [str(r3.relative_to(ROOT))])
         errs = parse_errors(out)
         rep.check(rc == 0 and not errs, "r3 真编译（ecj + 类桩）0 error", "" if not errs else f"{len(errs)} 个错误，首个：{errs[0][2][:80]}")
@@ -155,7 +162,9 @@ def main() -> int:
         rep.check(False, "r3.java 存在", "缺失")
 
     ca = RECOVERED / "com" / "didjdk" / "adbhelper" / "ConnectActivity.java"
-    if ca.is_file():
+    if jar is None:
+        pass
+    elif ca.is_file():
         rc, out = run_ecj(jar, [str(ca.relative_to(ROOT))])
         errs = parse_errors(out)
         syntax = [e for e in errs if e[2].startswith(SYNTAX_ERRORS) or any(p in e[2] for p in SYNTAX_ERRORS)]

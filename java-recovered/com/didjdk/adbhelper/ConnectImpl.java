@@ -111,8 +111,8 @@ public final class ConnectImpl {
     if (Smu.g(act, force, act.t.a("t2SV"), act.t.a("t2SV"))
             && Smu.g(act, force, act.t.a("pWOFm/Jzj6+Jbl4tig=="),
                     act.t.a("pWOFm/Jzj6+Jbl4tig=="))
-            && b.s.m.h(act, force, 0, act.t.a("pWWFjud4"))
-            && b.s.m.h(act, force, 0, act.t.a("tS6WiOk="))
+            && b.s.m.h(act, force, 0x7f100003 /* R.raw.d */, act.t.a("pWWFjud4"))
+            && b.s.m.h(act, force, 0x7f100000 /* R.raw.a */, act.t.a("tS6WiOk="))
             && Smu.g(act, force, "fastboot", "fastboot")) {
         sp.edit().putInt("app_version", 15).apply();
     }
